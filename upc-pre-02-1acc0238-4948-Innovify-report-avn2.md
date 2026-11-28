@@ -4858,11 +4858,12 @@ Esta sección presenta los elementos de optimización para motores de búsqueda 
 
 | Página | Title | Meta Description | Keywords |
 |---|---|---|---|
-| Home (`index.html`) | SkillSwap \| Verificación de Habilidades con IA | SkillSwap verifica tus habilidades con IA: sube tus certificados, recibe una ruta de certificación personalizada y demuestra lo que sabes. | verificación de habilidades, inteligencia artificial, certificaciones, ruta de aprendizaje, estudiantes universitarios, SkillSwap, Perú, empleabilidad |
-| Sobre Nosotros (`aboutUs.html`) | SkillSwap \| Sobre Nosotros | Conoce a Innovify, el equipo detrás de SkillSwap, nuestra misión, visión y las personas que hacen posible la red interuniversitaria más grande del Perú. | — |
-| Alianzas (`partnerships.html`) | SkillSwap \| Alianzas Institucionales | Afilia tu universidad a SkillSwap y ofrece a tus estudiantes verificación de habilidades con IA y certificaciones confiables. | — |
-| Registro (`signup.html`) | SkillSwap \| Registro | Regístrate en SkillSwap, sube tus certificados y deja que la IA arme tu ruta de certificación. | — |
-| Iniciar Sesión (`login.html`) | SkillSwap \| Verificación de Habilidades con IA | Inicia sesión en SkillSwap y sigue tu ruta de certificación de habilidades generada por IA. | — |
+| Home (`index.html`) | SkillSwap \| Verificación de Habilidades con IA | SkillSwap es la app para Android que certifica tus habilidades: declara tu meta, sube tus certificados, sigue tu ruta y rinde quizzes generados por IA. Gratis para empezar. | verificación de habilidades, inteligencia artificial, certificaciones, ruta de aprendizaje, estudiantes universitarios, SkillSwap, Perú, empleabilidad |
+| Sobre Nosotros (`aboutUs.html`) | SkillSwap \| Sobre Nosotros | Conoce a Innovify, el equipo detrás de SkillSwap, nuestra misión, visión y las personas que hacen posible la red interuniversitaria más grande del Perú. | SkillSwap, Innovify, sobre nosotros, about us, equipo, team, misión, visión, mission, vision |
+| Alianzas (`partnerships.html`) | SkillSwap \| Alianzas Institucionales | Afilia tu universidad a SkillSwap y ofrece a tus estudiantes verificación de habilidades con IA y certificaciones confiables. | alianzas universitarias, university partnerships, afiliación, affiliation, SkillSwap, universidades, Perú |
+| Registro (`signup.html`) | SkillSwap \| Registro | Regístrate en SkillSwap, sube tus certificados y deja que la IA arme tu ruta de certificación. | registro, sign up, SkillSwap, correo institucional .edu.pe, certificados, certificates |
+| Iniciar Sesión (`login.html`) | SkillSwap \| La Red Interuniversitaria Más Grande del Perú | Inicia sesión en SkillSwap y sigue tu ruta de certificación de habilidades generada por IA. | iniciar sesión, log in, SkillSwap, cuenta, account, correo institucional |
+| Términos y Condiciones (`terms.html`) | SkillSwap \| Términos y Condiciones | Términos y Condiciones de Uso de SkillSwap: servicio, cuentas, SkillCredits, verificación humana, datos personales (Ley 29733) y nuestro compromiso ético. | términos y condiciones, terms and conditions, SkillSwap, privacidad, privacy, Ley 29733, SkillCredits, ética profesional |
 
 *Nota.* Elaboración propia.
 
