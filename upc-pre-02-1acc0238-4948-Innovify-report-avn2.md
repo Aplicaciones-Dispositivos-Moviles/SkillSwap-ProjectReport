@@ -80,6 +80,7 @@ Noviembre 2026
 | **v.17.AV2** | 12/11/2026 | Alberca Saavedra, Víctor Manuel | Se actualizaron las versiones de las aplicaciones (app nativa 1.3 y app Flutter 1.0.1) y su distribución mediante GitHub Releases en 2.5.3, 4.1.4, 4.2.2.8 (Tabla 33, procedimientos y Figuras 155 y 156) y el Anexo A, que ahora incluye los enlaces de descarga directa de los dos APK; se actualizó la descripción del Landing Page en 4.2.2.8 (descarga directa, términos y condiciones, idioma y accesibilidad); y se agregó la Figura 160 con los gráficos de contribuciones de los repositorios. |
 | **v.18.TB2** | 25/11/2026 | Alberca Saavedra, Víctor Manuel | Se corrigió la **Carátula**, con la relación de integrantes sin líneas de separación, según la plantilla; se actualizaron las versiones de las aplicaciones a 1.4 (Estudiante) y 1.0.2 (Verificador) en 2.5.3.3, 4.1.4, 4.2.2.8, las Conclusiones y el Anexo A; se agregó la sección **4.2.3 Sprint 3**, con el Sprint Planning 3 (29/11/2026, 15:00, Google Meet), la matriz de líderes y colaboradores, el Sprint Backlog 3 y la estructura de las evidencias del Sprint Review, con las Figuras 161 a 166 y las Tablas 34 a 36, y la evidencia de despliegue de las versiones 1.4 y 1.0.2; y se agregaron las secciones TB2 de **Project Report Collaboration Insights** y **Student Outcome**. |
 | **v.19.TB2** | 25/11/2026 | Alberca Saavedra, Víctor Manuel | Se completó la sección **4.2.3 Sprint 3** con los datos reales de la aplicación Flutter del Verificador: el Sprint Backlog 3 (T78 a T82, 37 horas), los commits (Tabla 37) y las pruebas (Tabla 38) de los PR #16 a #19, la matriz de líderes y colaboradores, las evidencias del Sprint Review y los analíticos de colaboración; se completó la sección TB2 de **Project Report Collaboration Insights** con los commits por integrante y se actualizó la recomendación 2 de las **Conclusiones**. |
+| **v.20.TB2** | 02/12/2026 | Alberca Saavedra, Víctor Manuel | Se agregó el enlace del video del Sprint 3 en 4.2.3.6 y se corrigió el formato de las figuras: cada imagen tiene ahora su propio número, título y nota inmediatamente debajo. Se separaron las figuras de 4.2.2.9 (Figuras 160 a 163), 4.2.3.6 (Figuras 167 a 171) y 4.2.3.8 (Figuras 172 y 173), y las capturas de Project Report Collaboration Insights (AV2 y TB2) llevan cada una su nota; las figuras siguientes se renumeraron y se actualizó el índice de figuras. |
 
 <div style="page-break-after: always;"></div>
 
@@ -162,11 +163,13 @@ Durante el desarrollo de la entrega AV2, el equipo mantiene el esquema de colabo
   <img src="images-doc/github-contribuciones-informe-av2.png" alt="Gráfico de contribuciones del repositorio del Project Report durante AV2" width="900">
 </p>
 
+*Nota.* Gráfico de contribuciones (GitHub Insights → Contributors) de la rama `main` del repositorio del Project Report, tomado al cierre del AV2, después de integrar `develop` en `main`, con los commits de cada integrante por semana. Elaboración propia.
+
 <p align="center">
   <img src="images-doc/github-commits-informe-av2.png" alt="Historial de commits del repositorio del Project Report durante AV2" width="900">
 </p>
 
-*Nota.* Las capturas corresponden a GitHub Insights (Contributors y Commits) de la rama `main` del repositorio del Project Report, tomadas al cierre del AV2, después de integrar `develop` en `main`. La primera muestra el gráfico de contribuciones, con los commits de cada integrante por semana, y la segunda, el historial de commits del período. Elaboración propia.
+*Nota.* Historial de commits (GitHub Insights → Commits) de la rama `main` del repositorio del Project Report durante el AV2. Elaboración propia.
 
 ### TB2
 
@@ -181,11 +184,13 @@ Durante el desarrollo de la entrega TB2, el equipo mantiene el esquema de colabo
   <img src="images-doc/github-contribuciones-informe-tb2.png" alt="Gráfico de contribuciones del repositorio del Project Report durante TB2" width="900">
 </p>
 
+*Nota.* Gráfico de contribuciones (GitHub Insights → Contributors) de la rama `main` del repositorio del Project Report, tomado al cierre del TB2, después de integrar `develop` en `main`, con los commits de cada integrante por semana. Elaboración propia.
+
 <p align="center">
   <img src="images-doc/github-commits-informe-tb2.png" alt="Historial de commits del repositorio del Project Report durante TB2" width="900">
 </p>
 
-*Nota.* Las capturas corresponden a GitHub Insights (Contributors y Commits) de la rama `main` del repositorio del Project Report, tomadas al cierre del TB2, después de integrar `develop` en `main`. La primera muestra el gráfico de contribuciones, con los commits de cada integrante por semana, y la segunda, el historial de commits del período. Elaboración propia.
+*Nota.* Historial de commits (GitHub Insights → Commits) de la rama `main` del repositorio del Project Report durante el TB2. Elaboración propia.
 
 
 
@@ -6750,27 +6755,45 @@ En el período, los cinco repositorios suman 196 commits sin merge: 159 de Alber
 
 **Figura 160**
 
-*Gráficos de contribuciones de los repositorios durante el Sprint 2*
+*Gráfico de contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2*
 
 <p align="center">
   <img src="images-doc/github-insights-contributors-backend.png" alt="Contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2" width="900">
 </p>
 
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-WebServices-Java` (backend), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 161**
+
+*Gráfico de contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2*
+
 <p align="center">
   <img src="images-doc/github-insights-contributors-app-nativa.png" alt="Contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2" width="900">
 </p>
+
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp` (aplicación nativa del Estudiante), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 162**
+
+*Gráfico de contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2*
 
 <p align="center">
   <img src="images-doc/github-insights-contributors-flutter.png" alt="Contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2" width="900">
 </p>
 
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp-Flutter` (aplicación Flutter del Verificador), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 163**
+
+*Gráfico de contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2*
+
 <p align="center">
   <img src="images-doc/github-insights-contributors-landing.png" alt="Contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2" width="900">
 </p>
 
-*Nota.* Gráficos de Insights → Contributors de los cuatro repositorios, del 10 de octubre al 11 de noviembre de 2026. De arriba abajo: `SkillSwap-WebServices-Java`, `SkillSwap-MobileApp`, `SkillSwap-MobileApp-Flutter` y `SkillSwap-LandingPage`. Elaboración propia.
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-LandingPage` (Landing Page), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
 
-En estas imágenes se presenta, para cada repositorio, el gráfico de contribuciones con los commits de cada integrante por semana durante el período del Sprint 2. La primera corresponde al backend, la segunda a la aplicación nativa del Estudiante, la tercera a la aplicación Flutter del Verificador y la cuarta al Landing Page. Los totales de commits y de Pull Requests de cada repositorio se detallan en la lista anterior; el repositorio del informe se evidencia en la sección Project Report Collaboration Insights (AV2).
+Las Figuras 160 a 163 presentan, para cada repositorio, el gráfico de contribuciones con los commits de cada integrante por semana durante el período del Sprint 2: la Figura 160 corresponde al backend, la 161 a la aplicación nativa del Estudiante, la 162 a la aplicación Flutter del Verificador y la 163 al Landing Page. Los totales de commits y de Pull Requests de cada repositorio se detallan en la lista anterior; el repositorio del informe se evidencia en la sección Project Report Collaboration Insights (AV2).
 
 
 ### 4.2.3. Sprint 3
@@ -6800,7 +6823,7 @@ El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es complet
 
 *Nota.* Historias del Sprint 3: US39, US34 y US35 (Verificador, pantallas). Elaboración propia.
 
-**Figura 161**
+**Figura 164**
 
 *Reunión de Sprint Planning 3*
 
@@ -6832,7 +6855,7 @@ En el Sprint 3 las cinco tasks pertenecen a un solo aspecto, la aplicación móv
 
 El Sprint Backlog 3 reúne las cinco tasks que completan la aplicación Flutter del Verificador. El tablero del Sprint 3 se gestiona en el mismo tablero de Trello del Product Backlog.
 
-**Figura 162**
+**Figura 165**
 
 *Sprint Backlog 3 en Trello*
 
@@ -6902,7 +6925,7 @@ El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verific
 
 *Nota.* Las 29 pruebas de estos tres commits y una prueba más en `widget_test.dart` suman las 30 pruebas nuevas del Sprint 3. Elaboración propia.
 
-**Figura 163**
+**Figura 166**
 
 *Resultado de las pruebas de la aplicación Flutter del Verificador en el Sprint 3*
 
@@ -6914,35 +6937,59 @@ El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verific
 
 #### 4.2.3.6. Execution Evidence for Sprint Review
 
-Esta sección presenta las vistas principales implementadas en el Sprint 3, ejecutadas en un dispositivo físico con el backend en AWS, junto con el video que muestra la navegación lograda: [Link del video]()
+Esta sección presenta las vistas principales implementadas en el Sprint 3, ejecutadas en un dispositivo físico con el backend en AWS, junto con el video que muestra la navegación lograda: [Link del video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201924127_upc_edu_pe/IQCpUuDISz-NRZOYhbsO3I33AbdE144Jd7tp1R8l93dZqK0?e=0F7Tci&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
 
-**Figura 164**
+**Figura 167**
 
-*Pantallas del Verificador incorporadas en el Sprint 3*
+*Pantalla de disputas pendientes del Verificador*
 
 <p align="center">
   <img src="images-doc/app-verificador-disputas-pendientes.png" alt="Pantalla de disputas pendientes del Verificador" width="300">
 </p>
 
+*Nota.* Lista de disputas pendientes asignadas al Verificador senior (T79) en la aplicación Flutter, ejecutada en un dispositivo físico. Elaboración propia.
+
+**Figura 168**
+
+*Evidencia y resolución de una disputa en la aplicación del Verificador*
+
 <p align="center">
-  <img src="images-doc/app-verificador-detalle-disputa.png" alt="Evidencia y resolución de una disputa en la app del Verificador" width="300">
+  <img src="images-doc/app-verificador-detalle-disputa.png" alt="Evidencia y resolución de una disputa en la aplicación del Verificador" width="300">
 </p>
+
+*Nota.* Detalle de una disputa con su evidencia y el registro de la resolución con notas (T80), en la aplicación Flutter del Verificador. Elaboración propia.
+
+**Figura 169**
+
+*Pantalla de certificados sospechosos del Verificador*
 
 <p align="center">
   <img src="images-doc/app-verificador-certificados-sospechosos.png" alt="Pantalla de certificados sospechosos del Verificador" width="300">
 </p>
 
+*Nota.* Certificado sospechoso con las acciones verificar y rechazar (T81), en la aplicación Flutter del Verificador senior. Elaboración propia.
+
+**Figura 170**
+
+*Pantalla del plazo de actividad del Verificador*
+
 <p align="center">
   <img src="images-doc/app-verificador-plazo-actividad.png" alt="Pantalla del plazo de actividad del Verificador" width="300">
 </p>
 
+*Nota.* Pantalla donde el Verificador senior consulta y define el plazo de revisión de cada plan (T78). Elaboración propia.
+
+**Figura 171**
+
+*Identidad visual de la aplicación del Verificador*
+
 <p align="center">
-  <img src="images-doc/app-verificador-identidad-visual.png" alt="Pantalla de bienvenida e inicio de sesión del Verificador con la nueva identidad visual" width="300">
+  <img src="images-doc/app-verificador-identidad-visual.png" alt="Identidad visual de la aplicación del Verificador" width="300">
 </p>
 
-*Nota.* De arriba abajo: disputas pendientes, evidencia y resolución de una disputa, certificado sospechoso con las acciones verificar y rechazar, plazo de actividad, y pantalla de bienvenida e inicio de sesión con el logo de SkillSwap y la marca Verifier. Elaboración propia.
+*Nota.* Pantalla de bienvenida e inicio de sesión con el logo de SkillSwap y la marca Verifier (T82). Elaboración propia.
 
-En estas imágenes se presentan las tres pantallas del rol senior que completan la aplicación del Verificador (T78 a T81) y su nueva identidad visual (T82).
+Las Figuras 167 a 171 presentan las tres pantallas del rol senior que completan la aplicación del Verificador (T78 a T81) y su nueva identidad visual (T82).
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -6954,19 +7001,25 @@ El 13 de noviembre de 2026, después del cierre del AV2, se publicaron nuevas ve
 
 Los cambios del Sprint 3 (las tres pantallas del rol senior y la identidad visual) están integrados en `develop` de `SkillSwap-MobileApp-Flutter` desde el 25 de noviembre de 2026 y se publican al integrar `develop` en `main`; hasta entonces la versión publicada de la aplicación del Verificador sigue siendo la 1.0.2.
 
-**Figura 165**
+**Figura 172**
 
-*Releases de las versiones 1.4 y 1.0.2 en GitHub Releases*
+*Release 1.4 de la aplicación del Estudiante en GitHub Releases*
 
 <p align="center">
   <img src="images-doc/github-release-estudiante-v1-4.png" alt="Release 1.4 de la app del Estudiante en GitHub Releases" width="900">
 </p>
 
+*Nota.* Release de la versión 1.4 con el archivo `skillswap-student.apk` en el repositorio `SkillSwap-MobileApp`. Elaboración propia.
+
+**Figura 173**
+
+*Release 1.0.2 de la aplicación del Verificador en GitHub Releases*
+
 <p align="center">
   <img src="images-doc/github-release-verificador-v1-0-2.png" alt="Release 1.0.2 de la app del Verificador en GitHub Releases" width="900">
 </p>
 
-*Nota.* Release de la versión 1.4 con el archivo `skillswap-student.apk` en `SkillSwap-MobileApp` (arriba) y release de la versión 1.0.2 con el archivo `skillswap-verificador.apk` en `SkillSwap-MobileApp-Flutter` (abajo). Elaboración propia.
+*Nota.* Release de la versión 1.0.2 con el archivo `skillswap-verificador.apk` en el repositorio `SkillSwap-MobileApp-Flutter`. Elaboración propia.
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
@@ -6978,7 +7031,7 @@ Esta sección presenta los analíticos de colaboración del Sprint 3. Se cuentan
 
 El Sprint 3 estuvo concentrado en la aplicación del Verificador y lo ejecutó Alberca Saavedra, Víctor Manuel en un solo día, con cuatro Pull Requests integrados en `develop`.
 
-**Figura 166**
+**Figura 174**
 
 *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*
 
@@ -7099,7 +7152,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 6:37
 
-**Figura 167**
+**Figura 175**
 
 *Entrevista de validación 1: Personas que quieren aprender*
 
@@ -7126,7 +7179,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:53
 
-**Figura 168**
+**Figura 176**
 
 *Entrevista de validación 2: Personas que quieren aprender*
 
@@ -7153,7 +7206,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:04
 
-**Figura 169**
+**Figura 177**
 
 *Entrevista de validación 3: Personas que quieren aprender*
 
@@ -7183,7 +7236,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:56
 
-**Figura 170**
+**Figura 178**
 
 *Entrevista de validación 1: Personas que validan el conocimiento*
 
@@ -7209,7 +7262,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:00
 
-**Figura 171**
+**Figura 179**
 
 *Entrevista de validación 2: Personas que validan el conocimiento*
 
@@ -7235,7 +7288,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:18
 
-**Figura 172**
+**Figura 180**
 
 *Entrevista de validación 3: Personas que validan el conocimiento*
 
@@ -7309,7 +7362,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** En `index.html` los dos botones de la barra de navegación están dentro de un enlace a `index.html`, por lo que desde la página de inicio no se llega a `login.html` ni a `signup.html`. Además, un botón dentro de un enlace es un elemento interactivo anidado, que los lectores de pantalla pueden anunciar dos veces.
 
-**Figura 173**
+**Figura 181**
 
 *Captura del problema #1*
 
@@ -7328,7 +7381,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it usable?
 * **Problema:** Los cuatro llamados a la acción de la página (el del encabezado y los de las secciones «Sobre nosotros», «Por qué SkillSwap» y «Así se ve una ruta») enlazan a `index.html`, es decir, recargan la misma página, y la página no ofrece un enlace para descargar o instalar la aplicación (US44).
 
-**Figura 174**
+**Figura 182**
 
 *Captura del problema #2*
 
@@ -7347,7 +7400,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Ayuda para reconocer, diagnosticar y recuperarse de errores
 * **Problema:** La pantalla `Login` de la app nativa solo ofrece ingresar y crear una cuenta, y la de la app Flutter solo pide usuario y contraseña. Quien olvidó su contraseña no tiene cómo volver a entrar. El backend tampoco expone un endpoint de restablecimiento de contraseña.
 
-**Figura 175**
+**Figura 183**
 
 *Captura del problema #3*
 
@@ -7365,7 +7418,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Prevención de errores
 * **Problema:** En la pantalla de la ruta, «Salir» está junto a «Mi billetera» y ejecuta el cierre de sesión de inmediato. Un toque accidental borra la sesión guardada y obliga a volver a ingresar. En la app Flutter, el ícono de cerrar sesión de la pantalla de casos tampoco pide confirmación.
 
-**Figura 176**
+**Figura 184**
 
 *Captura del problema #4*
 
@@ -7383,7 +7436,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** El botón de la ruta se llama «Mi billetera» y abre la pantalla del perfil, que además tiene los botones «Mi plan» y «Mis intereses». Quien busca su plan o sus intereses no sospecha que están bajo ese nombre.
 
-**Figura 177**
+**Figura 185**
 
 *Captura del problema #5*
 
@@ -7401,7 +7454,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Visibilidad del estado del sistema
 * **Problema:** Catorce pantallas muestran sus errores de red y sus confirmaciones con `Toast` (40 usos). Desaparecen en pocos segundos y no se pueden releer, por ejemplo si falla el envío del certificado o el registro. En la app Flutter, el inicio de sesión y las pantallas de revisión de casos, disponibilidad, reevaluación, supervisión y compartir un logro usan `SnackBar`, que también se cierra solo.
 
-**Figura 178**
+**Figura 186**
 
 *Captura del problema #6*
 
@@ -7419,7 +7472,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Offer choice
 * **Problema:** El tema de la app nativa y el de la app Flutter (`AppTheme.light()`) no ofrecen modo oscuro, por lo que las personas que lo prefieren, o lo necesitan por sensibilidad a la luz, no pueden cambiarlo.
 
-**Figura 179**
+**Figura 187**
 
 *Captura del problema #7*
 
@@ -7437,7 +7490,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Provide comparable experience
 * **Problema:** El Landing Page ofrece el cambio ES/EN, mientras que los textos de la aplicación están escritos en el código y el archivo `strings.xml` solo tiene una cadena, así que una persona que elige inglés en el sitio encuentra la aplicación solo en español. Las pantallas de la app Flutter también tienen sus textos escritos en español dentro del código.
 
-**Figura 180**
+**Figura 188**
 
 *Captura del problema #8*
 
@@ -7455,7 +7508,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Control y libertad del usuario
 * **Problema:** Si la cuenta no tiene el rol de Verificador, la pantalla de casos solo indica que debe completar un nodo en la app del Estudiante y habilitarse, y ofrece «Volver a revisar». La app Flutter no permite habilitarse y el segmento de Verificadores usa solo esa app, por lo que quien no tiene la cuenta ya habilitada no puede continuar.
 
-**Figura 181**
+**Figura 189**
 
 *Captura del problema #9*
 
@@ -7582,7 +7635,7 @@ El video está dirigido a quienes visitan el Landing Page y quieren conocer el m
 * **URL en YouTube (incrustado en el Landing Page):** [https://youtu.be/-XpgJySK29A](https://youtu.be/-XpgJySK29A)
 * **Duración:** 01:30
 
-**Figura 182**
+**Figura 190**
 
 *Cuadro del video About the Product*
 
@@ -7616,7 +7669,7 @@ El video presenta al equipo Innovify a través del testimonio ante cámara de ca
 * **URL en YouTube (incrustado en el Landing Page, página Sobre nosotros):** [https://youtu.be/_XDtUMnAASU](https://youtu.be/_XDtUMnAASU)
 * **Duración:** 07:26
 
-**Figura 183**
+**Figura 191**
 
 *Cuadro del video About the Team*
 
@@ -7984,30 +8037,38 @@ Figura 156. *Release de la app Flutter del Verificador en GitHub Releases*<br>
 Figura 157. *App nativa del Estudiante instalada en un dispositivo físico*<br>
 Figura 158. *Landing Page publicado y verificado en el Sprint 2*<br>
 Figura 159. *Historial de commits de los repositorios durante el Sprint 2*<br>
-Figura 160. *Gráficos de contribuciones de los repositorios durante el Sprint 2*<br>
-Figura 161. *Reunión de Sprint Planning 3*<br>
-Figura 162. *Sprint Backlog 3 en Trello*<br>
-Figura 163. *Resultado de las pruebas de la aplicación Flutter del Verificador en el Sprint 3*<br>
-Figura 164. *Pantallas del Verificador incorporadas en el Sprint 3*<br>
-Figura 165. *Releases de las versiones 1.4 y 1.0.2 en GitHub Releases*<br>
-Figura 166. *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*<br>
-Figura 167. *Entrevista de validación 1: Personas que quieren aprender*<br>
-Figura 168. *Entrevista de validación 2: Personas que quieren aprender*<br>
-Figura 169. *Entrevista de validación 3: Personas que quieren aprender*<br>
-Figura 170. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
-Figura 171. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
-Figura 172. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
-Figura 173. *Captura del problema #1*<br>
-Figura 174. *Captura del problema #2*<br>
-Figura 175. *Captura del problema #3*<br>
-Figura 176. *Captura del problema #4*<br>
-Figura 177. *Captura del problema #5*<br>
-Figura 178. *Captura del problema #6*<br>
-Figura 179. *Captura del problema #7*<br>
-Figura 180. *Captura del problema #8*<br>
-Figura 181. *Captura del problema #9*<br>
-Figura 182. *Cuadro del video About the Product*<br>
-Figura 183. *Cuadro del video About the Team*<br>
+Figura 160. *Gráfico de contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2*<br>
+Figura 161. *Gráfico de contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2*<br>
+Figura 162. *Gráfico de contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2*<br>
+Figura 163. *Gráfico de contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2*<br>
+Figura 164. *Reunión de Sprint Planning 3*<br>
+Figura 165. *Sprint Backlog 3 en Trello*<br>
+Figura 166. *Resultado de las pruebas de la aplicación Flutter del Verificador en el Sprint 3*<br>
+Figura 167. *Pantalla de disputas pendientes del Verificador*<br>
+Figura 168. *Evidencia y resolución de una disputa en la aplicación del Verificador*<br>
+Figura 169. *Pantalla de certificados sospechosos del Verificador*<br>
+Figura 170. *Pantalla del plazo de actividad del Verificador*<br>
+Figura 171. *Identidad visual de la aplicación del Verificador*<br>
+Figura 172. *Release 1.4 de la aplicación del Estudiante en GitHub Releases*<br>
+Figura 173. *Release 1.0.2 de la aplicación del Verificador en GitHub Releases*<br>
+Figura 174. *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*<br>
+Figura 175. *Entrevista de validación 1: Personas que quieren aprender*<br>
+Figura 176. *Entrevista de validación 2: Personas que quieren aprender*<br>
+Figura 177. *Entrevista de validación 3: Personas que quieren aprender*<br>
+Figura 178. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
+Figura 179. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
+Figura 180. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
+Figura 181. *Captura del problema #1*<br>
+Figura 182. *Captura del problema #2*<br>
+Figura 183. *Captura del problema #3*<br>
+Figura 184. *Captura del problema #4*<br>
+Figura 185. *Captura del problema #5*<br>
+Figura 186. *Captura del problema #6*<br>
+Figura 187. *Captura del problema #7*<br>
+Figura 188. *Captura del problema #8*<br>
+Figura 189. *Captura del problema #9*<br>
+Figura 190. *Cuadro del video About the Product*<br>
+Figura 191. *Cuadro del video About the Team*<br>
 
 ## Anexo A. Enlaces de Acceso a la Solución
 
