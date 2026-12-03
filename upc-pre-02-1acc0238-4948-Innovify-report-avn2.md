@@ -6804,7 +6804,7 @@ Las Figuras 160 a 163 presentan, para cada repositorio, el gráfico de contribuc
 
 #### 4.2.3.1. Sprint Planning 3
 
-El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es completar la aplicación Flutter del Verificador con las tres pantallas del rol senior que seguían pendientes al cierre del Sprint 2: el plazo de actividad (US39), las disputas pendientes (US34) y los certificados sospechosos (US35), cuyo backend se entregó en el Sprint 1. Por eso las tres historias no suman Story Points nuevos, como las pantallas de historias con backend ya entregado en el Sprint 2. A ellas se suma la identidad visual de la aplicación (ícono, pantalla de lanzamiento, pantalla de bienvenida y logo en el inicio de sesión). El Sprint Planning 3 se realiza el 29 de noviembre de 2026 a las 15:00, por Google Meet, con los cinco integrantes; las cinco tasks se desarrollaron antes de la reunión, el 25 de noviembre de 2026, y la reunión las formaliza y revisa el cierre del proyecto.
+El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es completar la aplicación Flutter del Verificador con las tres pantallas del rol senior que seguían pendientes al cierre del Sprint 2: el plazo de actividad (US39), las disputas pendientes (US34) y los certificados sospechosos (US35), cuyo backend se entregó en el Sprint 1. Por eso las tres historias no suman Story Points nuevos, como las pantallas de historias con backend ya entregado en el Sprint 2. A ellas se suma la identidad visual de la aplicación (ícono, pantalla de lanzamiento, pantalla de bienvenida y logo en el inicio de sesión). El Sprint Planning 3 se realiza el 29 de noviembre de 2026 a las 15:00, por Google Meet, con los cinco integrantes; las cinco tasks se desarrollaron antes de la reunión, el 25 de noviembre de 2026, y la reunión las formaliza y revisa el cierre del proyecto. Después de la reunión, el 2 y el 3 de diciembre de 2026, el Sprint 3 incorporó dos frentes más: las mejoras que necesitaba la resolución de certificados sospechosos (el motivo del rechazo visible al Estudiante y la comparación con los certificados ya registrados, T83 a T85) y los requisitos de internacionalización, accesibilidad y Términos y Condiciones del enunciado en las dos aplicaciones (T86 a T93), que en el Sprint 2 habían quedado pendientes (recomendación 7 de Conclusiones).
 
 **Tabla 34**
 
@@ -6825,7 +6825,7 @@ El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es complet
 | Sprint 3 Velocity | 0 SP (las historias US34, US35 y US39 ya sumaron sus Story Points en el Sprint 1) |
 | Sum of Story Points | 0 SP |
 
-*Nota.* Historias del Sprint 3: US39, US34 y US35 (Verificador, pantallas). Elaboración propia.
+*Nota.* Historias del Sprint 3: US39, US34 y US35 (Verificador, pantallas) y, después de la reunión, US16 y US01 (Estudiante, mejoras en la aplicación nativa), además de la internacionalización y la accesibilidad de las dos aplicaciones, que no corresponden a una historia del Product Backlog. Ninguna suma Story Points nuevos. Elaboración propia.
 
 **Figura 164**
 
@@ -6839,7 +6839,7 @@ El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es complet
 
 #### 4.2.3.2. Aspect Leaders and Collaborators
 
-En el Sprint 3 las cinco tasks pertenecen a un solo aspecto, la aplicación móvil del Verificador, y están a cargo de Alberca Saavedra, Víctor Manuel, que figura como líder. En los demás aspectos el Sprint 3 no agrega tasks, por lo que se mantienen los líderes del Sprint 2.
+En el Sprint 3, las cinco tasks de las pantallas del Verificador senior y de su identidad visual (T78 a T82) se reparten una por integrante, porque se trabajaron en sesiones conjuntas del equipo (4.2.3.4). Komatsu Dueñas, David lidera la aplicación del Estudiante y la del Verificador, porque tiene a su cargo la internacionalización, la accesibilidad y los Términos y Condiciones de las dos aplicaciones (T86 a T93); Alberca Saavedra, Víctor Manuel lidera Moderation & Disputes, por los cambios del backend en la resolución de certificados sospechosos (T83 y T84), y el despliegue, por la publicación de la versión 1.5 de la app del Estudiante. En los demás aspectos el Sprint 3 no agrega tasks, por lo que se mantienen los líderes del Sprint 2.
 
 **Tabla 35**
 
@@ -6847,17 +6847,17 @@ En el Sprint 3 las cinco tasks pertenecen a un solo aspecto, la aplicación móv
 
 | Team Member (Last Name, First Name) | GitHub Username | Learning Path Engine | Assessment & Peer Review | Moderation & Disputes | Reputation & Recognition | App móvil: Estudiante | App móvil: Verificador | Despliegue | Landing Page |
 |---|---|---|---|---|---|---|---|---|---|
-| Alberca Saavedra, Víctor Manuel | Agnizzz | | | | | | L | | |
-| Becerra Ninahuanca, Luis Angel | blafyy | | | | | | | | |
-| Lopez Montalvo, Kevin Edu | lopescamos | | | | | | | | |
-| Komatsu Dueñas, David | dakoduz | | | | | | | | |
-| Sulca Sánchez, Piero Angel | psulca | | | | | | | | |
+| Alberca Saavedra, Víctor Manuel | Agnizzz | | | L | | C | C | L | |
+| Becerra Ninahuanca, Luis Angel | blafyy | | | | | | C | | |
+| Lopez Montalvo, Kevin Edu | lopescamos | | | | | | C | | |
+| Komatsu Dueñas, David | dakoduz | | | | | L | L | | |
+| Sulca Sánchez, Piero Angel | psulca | | | | | | C | | |
 
-*Nota.* L = Leader, C = Collaborator. La matriz se deriva de la asignación de tasks del Sprint Backlog 3 (4.2.3.3): las cinco tasks (37 horas) son de Alberca Saavedra, Víctor Manuel en la aplicación del Verificador. Elaboración propia.
+*Nota.* L = Leader, C = Collaborator. La matriz se deriva de la asignación de tasks del Sprint Backlog 3 (4.2.3.3): cada integrante tiene una de las tasks T78 a T82 de la aplicación del Verificador; Alberca Saavedra, Víctor Manuel tiene además T83 a T85 (backend, aplicación del Verificador y aplicación del Estudiante) y la publicación de la versión 1.5, y Komatsu Dueñas, David, T86 a T93 (aplicación del Estudiante y aplicación del Verificador). Elaboración propia.
 
 #### 4.2.3.3. Sprint Backlog 3
 
-El Sprint Backlog 3 reúne las cinco tasks que completan la aplicación Flutter del Verificador. El tablero del Sprint 3 se gestiona en el mismo tablero de Trello del Product Backlog.
+El Sprint Backlog 3 reúne 16 tasks: las cinco que completan la aplicación Flutter del Verificador (T78 a T82), repartidas una por integrante; las tres que mejoran la resolución de certificados sospechosos en el backend y en las dos aplicaciones (T83 a T85); y las ocho de internacionalización, accesibilidad y Términos y Condiciones de las dos aplicaciones (T86 a T93). El tablero del Sprint 3 se gestiona en el mismo tablero de Trello del Product Backlog.
 
 **Figura 165**
 
@@ -6867,7 +6867,7 @@ El Sprint Backlog 3 reúne las cinco tasks que completan la aplicación Flutter 
   <img src="images-doc/sprint-3-trello-backlog.png" alt="Sprint Backlog 3 en Trello" width="900">
 </p>
 
-*Nota.* Lista Sprint 3 del tablero del Product Backlog en Trello. URL público del Board: [https://trello.com/b/sTMGwnPf/skillswap-product-backlog](https://trello.com/b/sTMGwnPf/skillswap-product-backlog). Elaboración propia.
+*Nota.* Lista Sprint 3 del tablero del Product Backlog en Trello; la captura es anterior a las tasks T83 a T93. URL público del Board: [https://trello.com/b/sTMGwnPf/skillswap-product-backlog](https://trello.com/b/sTMGwnPf/skillswap-product-backlog). Elaboración propia.
 
 **Tabla 36**
 
@@ -6878,12 +6878,23 @@ El Sprint Backlog 3 reúne las cinco tasks que completan la aplicación Flutter 
 | **User Story** | | **Work-Item / Task** | | | | | |
 | Id | Title | Id | Title | Description | Estimation (Hours) | Assigned To | Status |
 | US39 | Definición del plazo de actividad de los Verificadores | T78 | Pantalla del plazo de actividad | Pantalla del Verificador senior (Flutter) para consultar y definir el plazo de revisión de cada plan, con validación del rango y sus pruebas; el backend se entregó en el Sprint 1 | 8 | Alberca Saavedra, Víctor Manuel | Done |
-| US34 | Consulta de disputas pendientes | T79 | Pantalla de disputas pendientes | Lista de disputas pendientes y resueltas asignadas al Verificador senior, con su bloc, modelo, repositorio y pruebas; el backend se entregó en el Sprint 1 | 8 | Alberca Saavedra, Víctor Manuel | Done |
-| US34 | Consulta de disputas pendientes | T80 | Evidencia y resolución de una disputa | Lectura de la evidencia de una disputa y registro de su resolución con notas validadas (`DisputeDetailBloc`); el backend se entregó en el Sprint 1 | 8 | Alberca Saavedra, Víctor Manuel | Done |
-| US35 | Resolución de certificados sospechosos | T81 | Pantalla de certificados sospechosos | Pantalla del Verificador senior para verificar o rechazar un certificado sospechoso y sus pruebas; el backend se entregó en el Sprint 1 | 8 | Alberca Saavedra, Víctor Manuel | Done |
-| — | Identidad visual de la aplicación del Verificador | T82 | Marca de la aplicación del Verificador | Ícono de la aplicación, pantalla de lanzamiento, pantalla de bienvenida y logo de SkillSwap con Verifier en el inicio de sesión | 5 | Alberca Saavedra, Víctor Manuel | Done |
+| US34 | Consulta de disputas pendientes | T79 | Pantalla de disputas pendientes | Lista de disputas pendientes y resueltas asignadas al Verificador senior, con su bloc, modelo, repositorio y pruebas; el backend se entregó en el Sprint 1 | 8 | Becerra Ninahuanca, Luis Angel | Done |
+| US34 | Consulta de disputas pendientes | T80 | Evidencia y resolución de una disputa | Lectura de la evidencia de una disputa y registro de su resolución con notas validadas (`DisputeDetailBloc`); el backend se entregó en el Sprint 1 | 8 | Sulca Sánchez, Piero Angel | Done |
+| US35 | Resolución de certificados sospechosos | T81 | Pantalla de certificados sospechosos | Pantalla del Verificador senior para verificar o rechazar un certificado sospechoso y sus pruebas; el backend se entregó en el Sprint 1 | 8 | Komatsu Dueñas, David | Done |
+| — | Identidad visual de la aplicación del Verificador | T82 | Marca de la aplicación del Verificador | Ícono de la aplicación, pantalla de lanzamiento, pantalla de bienvenida y logo de SkillSwap con Verifier en el inicio de sesión | 5 | Lopez Montalvo, Kevin Edu | Done |
+| US16 | Consulta del estado de verificación | T83 | Motivo del rechazo de un certificado | Backend: guarda en el certificado rechazado las observaciones del Verificador senior que resolvió su disputa (migración V24) y las expone como `resolutionNotes` (PR #43); app nativa: muestra al Estudiante por qué se rechazó su certificado (PR #29); con pruebas | 6 | Alberca Saavedra, Víctor Manuel | Done |
+| US35 | Resolución de certificados sospechosos | T84 | Certificados coincidentes y comparación del titular | Backend: busca los certificados de otras cuentas con el mismo archivo, número de certificado o código de verificación y los agrega, con la comparación del nombre del titular, a la evidencia de la disputa (PR #45); app Flutter: muestra los datos que no se leyeron, la comparación del titular y los certificados ya registrados (PR #20); con pruebas | 8 | Alberca Saavedra, Víctor Manuel | Done |
+| US39 | Definición del plazo de actividad de los Verificadores | T85 | Plazo de revisión en la app del Estudiante | App nativa: muestra en el plan del Estudiante el plazo de revisión definido por el Verificador senior (PR #29), con pruebas | 4 | Alberca Saavedra, Víctor Manuel | Done |
+| — | Internacionalización de la aplicación del Estudiante | T86 | Recursos de texto en_US y es_419 | `res/values` en inglés, por defecto, y `res/values-b+es+419` en español latinoamericano (714 cadenas y 10 plurales), textos de los ViewModels desde los recursos, encabezado `Accept-Language` en las peticiones al backend e idioma por aplicación en Android 13 o superior | 6 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización de la aplicación del Estudiante | T87 | Traducción de las pantallas del Estudiante | Inicio de sesión, perfil, intereses y billetera; meta, confirmación de la habilidad, ruta y nodos; carga y lista de certificados; quiz, resultado, caso de verificación, miniproyecto y demostración final; plan y sus límites, con fechas en el formato del idioma | 8 | Komatsu Dueñas, David | In Review |
+| US01 | Registro con correo institucional | T88 | Términos y Condiciones en el registro | Casilla obligatoria para aceptar los Términos y Condiciones y la Política de Privacidad, con enlaces a sus páginas del Landing Page; el botón para crear la cuenta se habilita solo cuando el Estudiante los acepta (validación en la aplicación) | 4 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización de la aplicación del Estudiante | T89 | Pruebas de localización de la app del Estudiante | `LocalizationTest` (cada cadena en inglés tiene su traducción, con los mismos marcadores) y pruebas de los textos traducidos y de la aceptación de los términos: 11 pruebas nuevas | 4 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T90 | Configuración de l10n de la app del Verificador | `flutter_localizations` con archivos ARB en inglés (plantilla e idioma por defecto), `es_419` y `es` (332 mensajes), nombre de la app traducido y encabezado `Accept-Language` según el idioma del teléfono | 4 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T91 | Traducción de los bounded contexts del Verificador | Componentes compartidos, fechas y errores de red; IAM, Assessment & Peer Review, Moderation & Disputes (incluidas las pantallas del Sprint 3), Recognition & Incentives y Reputation, con sus BLoCs y etiquetas del dominio | 8 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T92 | Accesibilidad de la app del Verificador | `semanticLabel`, tooltips, `Semantics` para el lector de pantalla y áreas táctiles de 48 dp en las mismas pantallas | 6 | Komatsu Dueñas, David | In Review |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T93 | Pruebas de l10n de la app del Verificador | `l10n_test.dart` (inglés por defecto) y textos `es_419` en las pruebas del dominio y de los BLoCs | 4 | Komatsu Dueñas, David | In Review |
 
-*Nota.* Las 5 tasks suman 37 horas de estimación y, al 25 de noviembre de 2026, las 5 están en Done. T82 no corresponde a una historia del Product Backlog: es la identidad visual de la aplicación. Elaboración propia.
+*Nota.* Las 16 tasks suman 99 horas de estimación. Al 3 de diciembre de 2026, T78 a T85 están en Done, integradas en `develop` y en `main`; T86 a T93 están en In Review: sus commits están en las ramas `feature/student-i18n-terms` de `SkillSwap-MobileApp` y `feature/verifier-i18n-a11y` de `SkillSwap-MobileApp-Flutter`, a la espera de su Pull Request hacia `develop`, y pasan a Done al integrarse. T82 y T86 a T93, salvo T88, no corresponden a una historia del Product Backlog: son la identidad visual de la aplicación y los requisitos de internacionalización y accesibilidad del enunciado. Las tasks T78 a T82 se trabajaron en sesiones conjuntas del equipo (4.2.3.4). Elaboración propia.
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
