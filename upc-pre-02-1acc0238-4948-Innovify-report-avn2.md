@@ -2066,7 +2066,7 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | :---: | :---: | :--- | :---: | :---: |
 | 1 | US41 | Propuesta de valor para estudiantes | 2 | Sprint 1 |
 | 2 | US43 | Consulta de planes y precios | 2 | Sprint 1 |
-| 3 | US44 | Descarga de la aplicación | 1 | Sprint 1 |
+| 3 | US44 | Descarga de la aplicación | 1 | Sprint 1 (+ Sprint 2: Landing Page) |
 | 4 | US42 | Información para futuros Verificadores | 2 | Sprint 1 |
 | 5 | US45 | Consulta de preguntas frecuentes | 1 | Sprint 1 |
 | 6 | TS05 | Endpoints de generación y consulta de rutas | 5 | Sprint 1 |
@@ -2082,25 +2082,25 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | 16 | TS07 | Endpoints de registro de intentos | 3 | Sprint 1 |
 | 17 | US18 | Resolución del quiz con calificación en el servidor | 3 | Sprint 1 |
 | 18 | US20 | Identificación del sub-tema débil | 5 | Sprint 2 |
-| 19 | US05 | Suscripción al plan mensual | 5 | Sprint 1 |
+| 19 | US05 | Suscripción al plan mensual | 5 | Sprint 1 (+ Sprint 2: app nativa) |
 | 20 | US09 | Reconocimiento de habilidades ya certificadas | 3 | Sprint 1 |
 | 21 | US14 | Detección de certificados duplicados | 3 | Sprint 1 |
 | 22 | TS04 | Endpoints de consulta de certificados | 2 | Sprint 1 |
-| 23 | US16 | Consulta del estado de verificación | 3 | Sprint 1 |
+| 23 | US16 | Consulta del estado de verificación | 3 | Sprint 1 (+ Sprint 3: app nativa) |
 | 24 | TS08 | Endpoints de gestión de casos de verificación | 5 | Sprint 1 |
 | 25 | US24 | Asignación automática de casos por disponibilidad | 8 | Sprint 1 |
-| 26 | US25 | Revisión del caso con notas de rúbrica | 5 | Sprint 1 |
+| 26 | US25 | Revisión del caso con notas de rúbrica | 5 | Sprint 1 (+ Sprint 2: app Flutter) |
 | 27 | US22 | Habilitación como Verificador | 5 | Sprint 1 |
-| 28 | US23 | Gestión de disponibilidad | 2 | Sprint 1 |
-| 29 | US26 | Aporte de evidencia adicional | 2 | Sprint 1 |
+| 28 | US23 | Gestión de disponibilidad | 2 | Sprint 1 (+ Sprint 2: app Flutter) |
+| 29 | US26 | Aporte de evidencia adicional | 2 | Sprint 1 (+ Sprint 2: app nativa) |
 | 30 | TS01 | Endpoint de registro de usuarios | 3 | Sprint 1 |
-| 31 | US01 | Registro con correo institucional | 3 | Sprint 1 |
+| 31 | US01 | Registro con correo institucional | 3 | Sprint 1 (+ Sprint 3: app nativa) |
 | 32 | TS02 | Endpoint de autenticación con JWT | 2 | Sprint 1 |
 | 33 | US02 | Inicio de sesión | 2 | Sprint 1 |
 | 34 | US19 | Entrega de un miniproyecto | 8 | Sprint 2 |
 | 35 | TS10 | Endpoints de gestión de disputas | 5 | Sprint 1 |
-| 36 | US34 | Consulta de disputas pendientes | 3 | Sprint 1 |
-| 37 | US35 | Resolución de certificados sospechosos | 3 | Sprint 1 |
+| 36 | US34 | Consulta de disputas pendientes | 3 | Sprint 1 (+ Sprint 3: app Flutter) |
+| 37 | US35 | Resolución de certificados sospechosos | 3 | Sprint 1 (+ Sprint 3: backend y app Flutter) |
 | 38 | US27 | Apelación de la decisión del Verificador | 3 | Sprint 1 |
 | 39 | US36 | Revisión de casos apelados | 3 | Sprint 1 |
 | 40 | US37 | Reevaluación de un resultado aprobado | 3 | Sprint 2 |
@@ -2109,10 +2109,10 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | 43 | US31 | Consulta de billetera e historial | 2 | Sprint 1 |
 | 44 | US33 | Compartir logros en LinkedIn | 3 | Sprint 2 |
 | 45 | US38 | Suspensión de un Verificador con baja confiabilidad | 3 | Sprint 2 |
-| 46 | US39 | Definición del plazo de actividad de los Verificadores | 3 | Sprint 1 |
+| 46 | US39 | Definición del plazo de actividad de los Verificadores | 3 | Sprint 1 (+ Sprint 3: app Flutter y app nativa) |
 | 47 | US40 | Consulta de métricas de la plataforma | 5 | Sprint 2 |
-| 48 | US32 | Canje de SkillCredits en la tienda | 3 | Sprint 1 |
-| 49 | US04 | Configuración del perfil de intereses | 2 | Sprint 1 |
+| 48 | US32 | Canje de SkillCredits en la tienda | 3 | Sprint 1 (+ Sprint 2: app Flutter) |
+| 49 | US04 | Configuración del perfil de intereses | 2 | Sprint 1 (+ Sprint 2: app nativa) |
 | 50 | US07 | Confirmación de la habilidad interpretada | 3 | Sprint 2 |
 | 51 | US10 | Consulta de la ruta sin conexión | 5 | Sprint 2 |
 | 52 | US21 | Conservación del avance ante pérdida de conexión | 5 | Sprint 2 |
@@ -2123,7 +2123,11 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | 57 | TS12 | Despliegue del backend en producción | 5 | Sprint 1 |
 
 
-*Nota.* Elaboración propia.
+*Nota.* La columna Sprint indica el Sprint en el que se completó la historia y se sumaron sus Story Points; entre paréntesis, el Sprint posterior en el que se agregaron sus pantallas o mejoras en las aplicaciones, el backend o el Landing Page, que no suman Story Points nuevos. Elaboración propia.
+
+El Sprint 3 (4.2.3) no agrega historias nuevas al Product Backlog ni Story Points: completa en la aplicación Flutter las pantallas del Verificador senior de US34 (disputas pendientes), US35 (certificados sospechosos, con la comparación con los certificados ya registrados, que también requirió cambios en el backend) y US39 (plazo de actividad, que la aplicación nativa ahora muestra al Estudiante en su plan); en la aplicación nativa, explica al Estudiante por qué se rechazó su certificado (US16) y exige aceptar los Términos y Condiciones y la Política de Privacidad al registrarse (US01); y agrega a las dos aplicaciones la internacionalización (inglés por defecto y español latinoamericano) y, en la aplicación Flutter, la accesibilidad.
+
+Con el Sprint 3, las 14 historias del Verificador tienen una pantalla en la aplicación Flutter: US23 (disponibilidad), US24 (lista de casos asignados automáticamente por el backend), US25 (revisión del caso con la rúbrica), US30 y US31 (saldo e historial de SkillCredits, que se actualizan al resolver un caso), US32 (tienda de beneficios), US33 (logro compartible), US36 (casos apelados, marcados como «Apelado por el Estudiante» en la revisión), US37 (reevaluación), US38 (supervisión y suspensión de Verificadores) y US40 (métricas), entregadas hasta el Sprint 2, y US34, US35 y US39, entregadas en el Sprint 3. Las 31 historias del Estudiante y del visitante se completaron en la aplicación nativa y en el Landing Page hasta el Sprint 2, y las 12 Technical Stories, en el backend.
 
 El Product Backlog se gestiona en Trello, en un tablero público con una lista por Sprint (la lista Sprint 2 se muestra en la Figura 141, en 4.2.2.3). Cada tarjeta conserva el orden, el identificador, el título y los Story Points de la tabla anterior, e incluye en su descripción la historia, la prioridad, el usuario y el Epic.
 
@@ -2834,7 +2838,7 @@ Es importante resaltar que tanto la aplicación Android nativa como la aplicaci�
 
 El Deployment Diagram bajo el enfoque C4 Model muestra la distribución física de los contenedores de SkillSwap sobre la infraestructura de hardware y los entornos de ejecución, evidenciando cómo se despliega la solución en un ambiente real. El Landing Page, al ser un sitio web estático independiente de la aplicación móvil, no forma parte de este diagrama.
 
-- **Dispositivos móviles de usuario final:** El dispositivo Android del Estudiante (Android 10 o superior) aloja la Aplicación Android Nativa (Kotlin/Jetpack Compose, versión 1.4), distribuida como APK desde **GitHub Releases** y con **Firebase App Distribution**, y el del Verificador, la Aplicación Cross-Platform (Flutter, dirigida a Android, versión 1.0.2), que se instala como APK descargado desde **GitHub Releases**. En el dispositivo del Estudiante se ejecuta además **ML Kit**, de forma on-device, para la extracción de datos de los certificados, sin requerir una llamada a un servicio en la nube para dicho procesamiento, y una base de datos local SQLite conserva la ruta para consultarla sin conexión y las respuestas del quiz pendientes de reenvío; en ambos se usa la autenticación biométrica del sistema operativo (`BiometricPrompt` en la app nativa y `local_auth` en la app Flutter).
+- **Dispositivos móviles de usuario final:** El dispositivo Android del Estudiante (Android 10 o superior) aloja la Aplicación Android Nativa (Kotlin/Jetpack Compose; la versión 1.5 es la última publicada en **GitHub Releases**, el 2 de diciembre de 2026), distribuida como APK desde **GitHub Releases** y también con **Firebase App Distribution**, y el del Verificador, la Aplicación Cross-Platform (Flutter, dirigida a Android; la versión 1.0.2 es la última publicada en GitHub Releases), que se instala como APK descargado desde **GitHub Releases**. En el dispositivo del Estudiante se ejecuta además **ML Kit**, de forma on-device, para la extracción de datos de los certificados, sin requerir una llamada a un servicio en la nube para dicho procesamiento, y una base de datos local SQLite conserva la ruta para consultarla sin conexión y las respuestas del quiz pendientes de reenvío; en ambos se usa la autenticación biométrica del sistema operativo (`BiometricPrompt` en la app nativa y `local_auth` en la app Flutter).
 - **Servidor en la nube (AWS):** una instancia **Amazon EC2** `t3.small` (Ubuntu Server 24.04 LTS, región `us-east-1`, con IP elástica) ejecuta con **Docker Compose** tres contenedores definidos en el `docker-compose.yml` del backend: `caddy` (Caddy 2), único punto de entrada por los puertos 80 y 443, que publica el dominio `skillswap-innovify.duckdns.org` con HTTPS automático y reenvía las peticiones a la API; `app`, con el backend de Web Services RESTful (Java 21 / Spring Boot sobre la imagen `eclipse-temurin:21-jre`), donde se ejecuta la lógica de negocio de los ocho Bounded Contexts en un único servicio y se exponen los endpoints documentados con OpenAPI/Swagger, consumidos indistintamente por las dos aplicaciones móviles; y `db`, con una única instancia de **PostgreSQL 16** compartida por los ocho Bounded Contexts, sin puertos publicados, a la que solo accede la API por la red interna de Docker. El dominio se resuelve con **DuckDNS**. El Landing Page es informativo y no consume la API.
 - **Servicios externos en la nube:** Servicio de almacenamiento (Cloudinary) para los archivos de los certificados, **Brevo (Email API)** para el envío del correo de verificación del correo institucional, **Firebase Cloud Messaging** para las notificaciones push al dispositivo del Estudiante, la **Gemini API** para interpretar la meta del Estudiante sobre el catálogo interno de habilidades, generar las preguntas de los quizzes y evaluar de forma preliminar los miniproyectos, y **Google Play Billing (vía RevenueCat)** para el cobro recurrente de la suscripción mensual: el backend verifica la compra con RevenueCat y recibe sus cambios mediante un webhook. Esta última integración está preparada, pero el cobro está simulado mientras el servidor no tenga una clave de producción de RevenueCat (4.1.4), y la aplicación solicita el plan al backend sin un SDK de pagos.
 
@@ -2848,7 +2852,7 @@ Las aplicaciones se comunican con el servidor mediante HTTPS (el certificado lo 
   <img src="images-doc/SkillSwapDeployment.svg" alt="Deployment Diagram - Mobile" width="900">
 </p>
 
-*Nota.* Diagrama de despliegue que muestra la distribución física de la solución desde el 31 de octubre de 2026: el dispositivo Android del Estudiante, con la aplicación nativa (distribuida con GitHub Releases y Firebase App Distribution), ML Kit on-device y la base de datos local SQLite; el dispositivo Android del Verificador, con la aplicación Flutter instalada como APK desde GitHub Releases; la instancia EC2 `t3.small` de AWS con Docker Compose y sus contenedores Caddy (HTTPS en `skillswap-innovify.duckdns.org`), API Spring Boot y PostgreSQL 16; y los servicios externos DuckDNS, GitHub Releases, Firebase App Distribution, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat). Las líneas discontinuas marcan la integración con RevenueCat, cuyo cobro está simulado. El despliegue anterior en Render, usado en el Sprint 1, se describe en 4.2.1.8. Elaborado en PlantUML. Elaboración propia.
+*Nota.* Diagrama de despliegue que muestra la distribución física de la solución desde el 31 de octubre de 2026: el dispositivo Android del Estudiante, con la aplicación nativa (versión 1.5 en GitHub Releases; también se distribuye con Firebase App Distribution), ML Kit on-device y la base de datos local SQLite; el dispositivo Android del Verificador, con la aplicación Flutter (versión 1.0.2) instalada como APK desde GitHub Releases; la instancia EC2 `t3.small` de AWS con Docker Compose y sus contenedores Caddy (HTTPS en `skillswap-innovify.duckdns.org`), API Spring Boot y PostgreSQL 16; y los servicios externos DuckDNS, GitHub Releases, Firebase App Distribution, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat). Las líneas discontinuas marcan la integración con RevenueCat, cuyo cobro está simulado. El despliegue anterior en Render, usado en el Sprint 1, se describe en 4.2.1.8. Elaborado en PlantUML. Elaboración propia.
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
@@ -5245,7 +5249,7 @@ El despliegue abarca los tres productos digitales de la solución:
 
 - **Web Services:** desde el 31 de octubre de 2026, una instancia **Amazon EC2** (`t3.small`, región `us-east-1`) con **Docker Compose**: el contenedor del backend, **PostgreSQL 16** y **Caddy** como proxy inverso con HTTPS automático, publicados en `https://skillswap-innovify.duckdns.org`. Hasta esa fecha, y durante el Sprint 1, el backend y su base de datos estuvieron en **Render** (plan gratuito), hasta que la base de datos gratuita expiró. El detalle del cambio está en 4.2.2.8.
 - **Landing Page:** sitio estático (HTML5/CSS3/JavaScript) publicado con **GitHub Pages** desde la rama `main` del repositorio `SkillSwap-LandingPage`.
-- **Aplicaciones móviles:** la app nativa del Estudiante (Kotlin / Jetpack Compose, versión 1.4) y la app Flutter del Verificador (versión 1.0.2) se distribuyen como APK mediante **GitHub Releases**, con descarga directa desde el Landing Page; la app del Estudiante también se distribuye con **Firebase App Distribution**, en el proyecto `skillswap-moviles`, mediante subida manual a un grupo de probadores llamado `equipo`. Las dos apps consumen el backend desplegado en AWS: la nativa desde su versión 1.2 y la Flutter desde el PR #7 de su repositorio (9 de noviembre de 2026). El procedimiento y las evidencias están en 4.2.2.8.
+- **Aplicaciones móviles:** la app nativa del Estudiante (Kotlin / Jetpack Compose, versión 1.5, publicada el 2 de diciembre de 2026) y la app Flutter del Verificador (versión 1.0.2, la última publicada; los cambios del Sprint 3 están integrados en `main` desde el 2 de diciembre de 2026, pero aún no tienen un release) se distribuyen como APK mediante **GitHub Releases**, con descarga directa desde el Landing Page; la app del Estudiante también se distribuye con **Firebase App Distribution**, en el proyecto `skillswap-moviles`, mediante subida manual a un grupo de probadores llamado `equipo`. Las dos apps consumen el backend desplegado en AWS: la nativa desde su versión 1.2 y la Flutter desde el PR #7 de su repositorio (9 de noviembre de 2026). El procedimiento y las evidencias están en 4.2.2.8.
 
 El Landing Page es un sitio estático independiente de la aplicación móvil, por lo que no se incluye en el Deployment Diagram de este apartado.
 
@@ -5302,7 +5306,7 @@ El Landing Page es un sitio estático independiente de la aplicación móvil, po
   <img src="images-doc/SkillSwapDeployment.svg" alt="Deployment Diagram de SkillSwap" width="900">
 </p>
 
-*Nota.* Aplicaciones Android nativa (v1.2, distribuida con Firebase App Distribution) y cross-platform (instalada como APK) como clientes de la API por HTTPS; instancia EC2 `t3.small` de AWS con Docker Compose, donde Caddy publica `skillswap-innovify.duckdns.org` con HTTPS y reenvía las peticiones al contenedor de la API Spring Boot (JRE 21), que usa el contenedor de PostgreSQL 16 por la red interna; y los servicios externos DuckDNS, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat, con el cobro simulado). Es el mismo diagrama de la Figura 74; el procedimiento de despliegue en AWS está en 4.2.2.8. Elaboración propia.
+*Nota.* Aplicaciones Android nativa (versión 1.5 en GitHub Releases; también se distribuye con Firebase App Distribution) y cross-platform (versión 1.0.2, instalada como APK desde GitHub Releases) como clientes de la API por HTTPS; instancia EC2 `t3.small` de AWS con Docker Compose, donde Caddy publica `skillswap-innovify.duckdns.org` con HTTPS y reenvía las peticiones al contenedor de la API Spring Boot (JRE 21), que usa el contenedor de PostgreSQL 16 por la red interna; y los servicios externos DuckDNS, GitHub Releases, Firebase App Distribution, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat, con el cobro simulado). Es el mismo diagrama de la Figura 74; el procedimiento de despliegue en AWS está en 4.2.2.8. Elaboración propia.
 
 ---
 
