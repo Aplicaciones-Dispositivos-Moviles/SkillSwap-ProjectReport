@@ -7,13 +7,13 @@ AddRelTag("simulated", $lineStyle = DashedLine(), $legendText = "Integración pr
 LAYOUT_WITH_LEGEND()
 
 Deployment_Node(studentDevice, "Dispositivo Android del Estudiante", "Android 10+ (API 29)"){
-    Container(androidApp, "Android Native App v1.2", "Kotlin / Jetpack Compose", "Cliente móvil nativo del Estudiante, con acceso biométrico (BiometricPrompt). Distribuido como APK con Firebase App Distribution.")
+    Container(androidApp, "Android Native App v1.5", "Kotlin / Jetpack Compose", "Cliente móvil nativo del Estudiante, con acceso biométrico (BiometricPrompt). Distribuido como APK con GitHub Releases y Firebase App Distribution.")
     Container(mlKitSdk, "ML Kit Text Recognition", "On-device SDK", "Lee institución, curso y fecha del certificado en el dispositivo; la app los envía al backend en el multipart.")
     ContainerDb(studentLocalDb, "Base de datos local", "SQLite (SQLiteOpenHelper)", "Ruta para consulta sin conexión y respuestas del quiz pendientes de reenvío.")
 }
 
 Deployment_Node(verifierDevice, "Dispositivo Android del Verificador", "Android"){
-    Container(flutterApp, "Cross-Platform App v1.0.0", "Flutter / Dart (Android)", "Cliente móvil del Verificador y del Verificador senior, con confirmación biométrica (local_auth). Instalado como APK; aún no se distribuye con Firebase App Distribution.")
+    Container(flutterApp, "Cross-Platform App v1.0.2", "Flutter / Dart (Android)", "Cliente móvil del Verificador y del Verificador senior, con confirmación biométrica (local_auth). Instalado como APK desde GitHub Releases.")
 }
 
 Deployment_Node(aws, "Amazon Web Services", "us-east-1 (N. Virginia)"){
@@ -34,7 +34,8 @@ Deployment_Node(aws, "Amazon Web Services", "us-east-1 (N. Virginia)"){
 
 Deployment_Node(externalCloud, "Servicios Externos en la Nube", "SaaS"){
     System_Ext(duckDns, "DuckDNS", "Resuelve skillswap-innovify.duckdns.org a la IP elástica")
-    System_Ext(appDistribution, "Firebase App Distribution", "Distribuye el APK de la app nativa (v1.2) al grupo de probadores")
+    System_Ext(githubReleases, "GitHub Releases", "Publica el APK de cada versión de las dos apps; el Landing Page enlaza al último release")
+    System_Ext(appDistribution, "Firebase App Distribution", "Distribuye el APK de la app nativa al grupo de probadores")
     System_Ext(cloudStorage, "Cloudinary", "Archivos de certificados")
     System_Ext(emailService, "Brevo (Email API)", "Correo de verificación")
     System_Ext(pushService, "Firebase Cloud Messaging", "Entrega las notificaciones push al dispositivo")
@@ -44,6 +45,8 @@ Deployment_Node(externalCloud, "Servicios Externos en la Nube", "SaaS"){
 
 Rel(androidApp, mlKitSdk, "Invoca localmente", "SDK call")
 Rel(androidApp, studentLocalDb, "Lee/Escribe", "SQLite")
+Rel(githubReleases, androidApp, "Descarga el APK", "HTTPS")
+Rel(githubReleases, flutterApp, "Descarga el APK", "HTTPS")
 Rel(appDistribution, androidApp, "Instala y actualiza el APK", "HTTPS")
 
 Rel(androidApp, duckDns, "Resuelve el dominio", "DNS")
