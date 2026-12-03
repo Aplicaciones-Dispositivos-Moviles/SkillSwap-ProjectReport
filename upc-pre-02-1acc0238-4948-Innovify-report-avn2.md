@@ -6865,7 +6865,7 @@ El Sprint Backlog 3 reúne 16 tasks: las cinco que completan la aplicación Flut
 *Sprint Backlog 3 en Trello*
 
 <p align="center">
-  <img src="images-doc/sprint-3-trello-backlog.png" alt="Sprint Backlog 3 en Trello" width="900">
+  <img src="images-doc/sprint-3-trello-backlog.png" alt="Sprint Backlog 3 en Trello" width="300">
 </p>
 
 *Nota.* Lista Sprint 3 del tablero del Product Backlog en Trello, con las 16 tasks del Sprint Backlog 3 (Tabla 36): T78 a T85 completadas y T86 a T93 en revisión. URL público del Board: [https://trello.com/b/sTMGwnPf/skillswap-product-backlog](https://trello.com/b/sTMGwnPf/skillswap-product-backlog). Elaboración propia.
