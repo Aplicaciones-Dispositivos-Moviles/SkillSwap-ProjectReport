@@ -6898,7 +6898,12 @@ El Sprint Backlog 3 reúne 16 tasks: las cinco que completan la aplicación Flut
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
-El Sprint 3 solo modifica el repositorio `SkillSwap-MobileApp-Flutter`: el backend, la aplicación nativa y el Landing Page no registran commits desde el 13 de noviembre de 2026. Cada task se desarrolló en una rama de feature, con commits bajo Conventional Commits y un Pull Request hacia `develop`: `feature/verifier-review-deadline` (PR #16, T78), `feature/verifier-disputes` (PR #17, T79), `feature/verifier-suspicious-certificates` (PR #18, T80 y T81) y `feature/verifier-app-branding` (PR #19, T82). Los cuatro se integraron el 25 de noviembre de 2026, entre las 13:13 y las 14:20 (UTC−5).
+El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page no registra commits desde el 13 de noviembre de 2026. Cada task se desarrolló en una rama de feature o de fix, con commits bajo Conventional Commits y un Pull Request hacia `develop`:
+
+* **SkillSwap-MobileApp-Flutter:** `feature/verifier-review-deadline` (PR #16, T78), `feature/verifier-disputes` (PR #17, T79), `feature/verifier-suspicious-certificates` (PR #18, T80 y T81) y `feature/verifier-app-branding` (PR #19, T82), integrados el 25 de noviembre de 2026 entre las 13:13 y las 14:20 (UTC−5); y `feature/verifier-evidence-clarity` (PR #20, T84), integrado el 2 de diciembre de 2026 y llevado a `main` con el PR #21.
+* **SkillSwap-WebServices-Java:** `feature/credential-verification-resolution-notes` (PR #43, T83) y `feature/moderation-disputes-certificate-matches` (PR #45, T84), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #44 y #46.
+* **SkillSwap-MobileApp:** `fix/student-review-deadline` (PR #29, T83 y T85) y `chore/student-release-1-5` (PR #31, versión 1.5), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #30 y #32.
+* **Ramas en revisión (3 de diciembre de 2026):** `feature/student-i18n-terms` de `SkillSwap-MobileApp` (7 commits, T86 a T89) y `feature/verifier-i18n-a11y` de `SkillSwap-MobileApp-Flutter` (9 commits, T90 a T93), publicadas en GitHub y pendientes de su Pull Request hacia `develop`.
 
 **Tabla 37**
 
@@ -6921,12 +6926,40 @@ El Sprint 3 solo modifica el repositorio `SkillSwap-MobileApp-Flutter`: el backe
 | SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `0d700a4` | feat(branding): add the SkillSwap launcher icon, launch screen and app name | Ícono de la aplicación, pantalla de lanzamiento y nombre de la app del Verificador. | 2026-11-25 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `6fbe77e` | feat(branding): show a Verifier splash screen while the session is restored | `splash_view`: pantalla de bienvenida mientras se restaura la sesión. | 2026-11-25 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `b0978ea` | feat(branding): use the SkillSwap logo with Verifier on the login screen | Logo de SkillSwap con la marca Verifier en la pantalla de inicio de sesión. | 2026-11-25 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `5de4cf6` | feat(credential-verification): keep the reviewer's notes on a rejected certificate | El certificado rechazado al resolver su disputa conserva las observaciones del Verificador senior (hasta 500 caracteres); migración V24 (`certificates.resolution_notes`). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `126ecef` | feat(credential-verification): store the rejection reason when a certificate dispute is resolved | El motivo que el Estudiante recibe en la notificación push queda guardado en el certificado rechazado. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `cc2416e` | feat(credential-verification): expose resolutionNotes in the certificate resource | `CertificateResource` incluye `resolutionNotes` para que la app del Estudiante explique el rechazo. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `7cee134` | feat(credential-verification): find the certificates of other accounts that a certificate duplicates | `findMatchesExcludingOwner`: certificados de otras cuentas con el mismo hash de archivo, número de certificado o código de verificación. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `4b978f7` | feat(credential-verification): expose certificate matches and the holder name comparison to reviewers | Hasta cinco certificados coincidentes, sin datos de sus dueños, y `holderNameComparison` (Match, Mismatch o NotComparable). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `65c1271` | feat(moderation-disputes): let the reviewer compare a disputed certificate with the one already registered | `GET /api/v1/disputes/{id}/evidence` agrega `matches` y `certificate.holderNameComparison` (US35). | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `03a0ba4` | feat(moderation): read the matching certificates and the holder comparison | Lectura de `matches` y `holderNameComparison` en la evidencia de la disputa. | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `5153287` | feat(moderation): show unread data, holder comparison and already registered certificates | La pantalla del certificado sospechoso muestra los datos no leídos, la comparación del titular y los certificados ya registrados. | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `4b74adf` | fix(subscription): muestra el plazo de revisión definido por el verificador senior | El plan del Estudiante muestra el plazo de revisión definido por el Verificador senior (T85). | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `9c8ad07` | feat(credential-verification): explica por qué se rechazó un certificado | Mis certificados muestra el motivo del rechazo (`resolutionNotes`) (T83). | 2026-12-02 |
+| SkillSwap-MobileApp | chore/student-release-1-5 | `eccb234` | chore(release): sube la versión a 1.5 con código 5 | Versión 1.5 (código de versión 5) de la app del Estudiante. | 2026-12-02 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `fcc9120` | feat(shared): add en-US default and es-419 string resources | Inglés por defecto en `res/values` y español latinoamericano en `res/values-b+es+419`; `Accept-Language` e idioma por aplicación en Android 13 o superior. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `29fa664` | feat(iam): show sign-in, profile, interests and wallet in the phone's language | Pantallas de IAM y billetera traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `1b9c4b2` | feat(learning-path): translate the goal, skill confirmation, path and node screens | Pantallas de Learning Path Engine traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `a482443` | feat(credential-verification): translate the certificate upload and my certificates | Pantallas de Credential Verification traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `8ade9c4` | feat(assessment): translate the quiz, result, verification case, mini-project and final demonstration | Pantallas de Assessment & Peer Review y de la demostración final traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `c017107` | feat(subscription): translate my plan, its limits and the plan limit card | Pantallas de Subscription & Billing traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `e632ce4` | feat(iam): require accepting the terms and privacy policy at sign-up | Casilla obligatoria de Términos y Condiciones y Política de Privacidad, con enlaces al Landing Page (T88). | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `0e53d84` | build(l10n): add flutter_localizations with English default and es_419 ARB files | `flutter_localizations`, ARB en inglés (por defecto), `es_419` y `es`, y `Accept-Language` según el idioma del teléfono. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `e5665e1` | feat(l10n): translate the launcher name | Nombre de la aplicación traducido. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `1d028da` | feat(shared): translate shared components, dates and network errors with screen reader labels | Componentes compartidos, fechas y errores de red, con etiquetas para el lector de pantalla. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `93a1e6c` | feat(iam): translate the sign-in screen and make its fields accessible | Inicio de sesión traducido y accesible. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `0acc17d` | feat(assessment): translate cases, rubric, reevaluation and activity deadline with semantics | Casos, rúbrica, reevaluación y plazo de actividad, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `43d2b57` | feat(moderation): translate disputes and suspicious certificates with semantics | Disputas y certificados sospechosos, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7819575` | feat(recognition): translate SkillCredits, benefits store and share achievement with semantics | SkillCredits, tienda de beneficios y logro compartible, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7afac4d` | feat(reputation): translate metrics and Verifier supervision with semantics | Métricas y supervisión de Verificadores, con `Semantics`. | 2026-12-03 |
 
-*Nota.* Los 15 commits son de Alberca Saavedra, Víctor Manuel. Los cuatro commits de merge de los Pull Requests no se listan. Elaboración propia.
+*Nota.* Los commits de las pruebas (`ada3b65`, `3281c1c` y `5a27007`) se listan en la Tabla 38. Los commits de merge de los Pull Requests no se listan. Los commits del 25 de noviembre y del 2 de diciembre de 2026 se registraron desde la cuenta de Alberca Saavedra, Víctor Manuel, y los del 3 de diciembre de 2026, desde la cuenta de Komatsu Dueñas, David. Elaboración propia.
+
+**Sesiones conjuntas del Sprint 3.** Las tasks T78 a T82 de la aplicación del Verificador se trabajaron en sesiones conjuntas de los cinco integrantes, en una misma computadora, y sus commits se registraron desde la cuenta de GitHub de Alberca Saavedra, Víctor Manuel (`Agnizzz`). Por eso el historial de Git atribuye esos 15 commits a una sola cuenta, mientras que el Sprint Backlog 3 (Tabla 36) asigna una de esas tasks a cada integrante. Las tasks T83 a T85 son de Alberca Saavedra, Víctor Manuel, y las tasks T86 a T93, de Komatsu Dueñas, David, cada una registrada desde la cuenta de su autor.
 
 #### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
-El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verificador: pasa de 66 a 96 pruebas en `develop`, contadas como `test`, `blocTest` y `testWidgets` en la carpeta `test`. Cubren el modelo y el bloc del plazo de actividad, y el modelo, el repositorio y los blocs de las disputas y de su resolución. El backend no cambia en este sprint, por lo que se mantiene la suite del Sprint 2 (4.2.2.5).
+El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verificador con los PR #16 a #19: pasa de 66 a 96 pruebas en `develop`, contadas como `test`, `blocTest` y `testWidgets` en la carpeta `test`. Cubren el modelo y el bloc del plazo de actividad, y el modelo, el repositorio y los blocs de las disputas y de su resolución. El 2 de diciembre de 2026 se agregaron 7 pruebas más en la aplicación Flutter (PR #20), 2 en la aplicación nativa (PR #29) y 16 en el backend (PR #43 y #45). Al 3 de diciembre de 2026, sobre `develop`, `flutter test` ejecuta 103 pruebas, todas aprobadas; `./gradlew testDebugUnitTest` ejecuta las 89 pruebas unitarias de la aplicación nativa sin fallos; y `./mvnw test`, sin Docker, ejecuta 2843 pruebas del backend sin fallos, de las cuales 585 se omiten porque las de integración y persistencia requieren Docker (Testcontainers). En las ramas en revisión, la aplicación nativa llega a 100 pruebas (11 nuevas) y la aplicación Flutter a 112 (9 nuevas, en neto), todas aprobadas.
 
 **Tabla 38**
 
@@ -6937,8 +6970,14 @@ El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verific
 | SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `0c3cfce` | test(assessment): cover the review deadline model and bloc | Pruebas: `bloc_test.dart` y `domain_test.dart` (8 pruebas nuevas). | 2026-11-25 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `8b81083` | test(moderation): cover the dispute model, repository and bloc | Pruebas: `bloc_test.dart`, `domain_test.dart` y `moderation_repository_impl_test.dart` (9 pruebas nuevas). | 2026-11-25 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `6f99ece` | test(moderation): cover the dispute evidence and resolution | Pruebas: `bloc_test.dart`, `domain_test.dart` y `moderation_repository_impl_test.dart` (12 pruebas nuevas). | 2026-11-25 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `5de4cf6`, `126ecef` y `cc2416e` | feat(credential-verification): … | Pruebas de las observaciones del certificado rechazado y de su recurso (7 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `7cee134`, `4b978f7` y `65c1271` | feat(credential-verification) / feat(moderation-disputes): … | Pruebas de la búsqueda de certificados coincidentes, de la comparación del titular y de la evidencia de la disputa (9 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `3281c1c` | test(moderation): cover the certificate matches and the unread fields | Pruebas de los certificados coincidentes y de los datos no leídos (7 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `ada3b65` | test: cubre el plazo por política y el motivo del certificado rechazado | Pruebas del plazo de revisión y del motivo del rechazo (2 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `fcc9120` a `e632ce4` | feat(…): … | `LocalizationTest`, pruebas de los textos traducidos de cada bounded context y de la aceptación de los términos en `SignUpValidatorTest` (11 pruebas nuevas). | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `5a27007` | test(l10n): check es_419 texts in domain and bloc tests and cover the English default | `l10n_test.dart` (inglés por defecto, `es_419` para cualquier español, `Accept-Language` y textos del login) y textos `es_419` en las pruebas del dominio y de los blocs (9 pruebas nuevas, en neto). | 2026-12-03 |
 
-*Nota.* Las 29 pruebas de estos tres commits y una prueba más en `widget_test.dart` suman las 30 pruebas nuevas del Sprint 3. Elaboración propia.
+*Nota.* Las 29 pruebas de los tres primeros commits y una prueba más en `widget_test.dart` suman las 30 pruebas nuevas de los PR #16 a #19. Las filas siguientes corresponden al 2 y al 3 de diciembre de 2026; las pruebas del backend se cuentan como métodos `@Test` nuevos. Elaboración propia.
 
 **Figura 166**
 
@@ -7008,13 +7047,18 @@ Las Figuras 167 a 171 presentan las tres pantallas del rol senior que completan 
 
 #### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
-El Sprint 3 no agrega ni modifica endpoints: las nuevas pantallas consumen los servicios que el backend entregó en el Sprint 1 y que ya figuran en Swagger UI (`skillswap-innovify.duckdns.org/swagger-ui/index.html`): `GET /api/v1/disputes`, `GET /api/v1/disputes/{id}/evidence` y `PATCH /api/v1/disputes/{id}/resolve` de Moderation & Disputes, y `GET` y `PUT /api/v1/review-deadline-policies` de Assessment & Peer Review. La Figura 152 de 4.2.2.7 los documenta.
+El Sprint 3 no agrega endpoints: las nuevas pantallas consumen los servicios que el backend entregó en el Sprint 1 y que ya figuran en Swagger UI (`skillswap-innovify.duckdns.org/swagger-ui/index.html`): `GET /api/v1/disputes`, `GET /api/v1/disputes/{id}/evidence` y `PATCH /api/v1/disputes/{id}/resolve` de Moderation & Disputes, y `GET` y `PUT /api/v1/review-deadline-policies` de Assessment & Peer Review. La Figura 152 de 4.2.2.7 los documenta. El 2 de diciembre de 2026 cambiaron dos respuestas: `GET /api/v1/disputes/{id}/evidence` (`DisputeEvidenceResource`) agrega la lista `matches` (`CertificateMatchResource`) y, en el certificado, `holderNameComparison` (T84); y el recurso del certificado del Estudiante agrega `resolutionNotes` (T83). Al 3 de diciembre de 2026, la especificación OpenAPI publicada en AWS (`/v3/api-docs`) ya incluye `CertificateMatchResource`.
 
 #### 4.2.3.8. Software Deployment Evidence for Sprint Review
 
 El 13 de noviembre de 2026, después del cierre del AV2, se publicaron nuevas versiones de las dos aplicaciones. La versión 1.4 de la app nativa del Estudiante (código de versión 4, etiqueta `v1.4` del repositorio `SkillSwap-MobileApp`) incorpora las correcciones de experiencia de usuario del PR #26: el aviso que explica al Estudiante por qué se reabrió un nodo tras una reevaluación, los movimientos de SkillCredits en español, el Verificador asignado a la demostración mostrado por su nombre de usuario, el mensaje que indica que hace falta internet cuando un quiz no puede abrirse sin conexión, el contenido desplazable que ya no invade la barra de estado y la marca de los campos que faltan en el certificado. La versión 1.0.2 de la app Flutter del Verificador (etiqueta `v1.0.2` del repositorio `SkillSwap-MobileApp-Flutter`) incluye las correcciones del PR #13: el saludo con el primer nombre del Verificador y los movimientos de SkillCredits en español, con el signo correcto. Las dos se distribuyen como APK mediante GitHub Releases, con descarga directa desde el Landing Page, y el backend sigue desplegado en AWS (4.2.2.8).
 
-Los cambios del Sprint 3 (las tres pantallas del rol senior y la identidad visual) están integrados en `develop` de `SkillSwap-MobileApp-Flutter` desde el 25 de noviembre de 2026 y se publican al integrar `develop` en `main`; hasta entonces la versión publicada de la aplicación del Verificador sigue siendo la 1.0.2.
+El 2 de diciembre de 2026 se publicaron los demás cambios del Sprint 3:
+
+* **Backend:** los PR #43 y #45 (T83 y T84) llegaron a `main` con los PR #44 y #46 y se desplegaron en AWS; al 3 de diciembre de 2026, la especificación OpenAPI publicada (`/v3/api-docs`) incluye `CertificateMatchResource`.
+* **Aplicación nativa del Estudiante:** la versión 1.5 (código de versión 5, etiqueta `v1.5`), con el motivo del rechazo del certificado y el plazo de revisión en el plan (T83 y T85), se publicó en GitHub Releases el 2 de diciembre de 2026 con el archivo `skillswap-student.apk`; el Landing Page la descarga desde el enlace del último release, aunque su tarjeta todavía muestra la etiqueta v1.3.
+* **Aplicación Flutter del Verificador:** las pantallas del rol senior, la identidad visual (PR #16 a #19) y la comparación de certificados (PR #20) están en `main` desde el PR #21 (2 de diciembre de 2026), pero aún no tienen un release: la última versión publicada en GitHub Releases sigue siendo la 1.0.2, del 13 de noviembre de 2026.
+* **Internacionalización, accesibilidad y Términos y Condiciones (T86 a T93):** están en las ramas `feature/student-i18n-terms` y `feature/verifier-i18n-a11y`; se publicarán en una nueva versión de cada aplicación después de integrarse en `develop` y en `main`.
 
 **Figura 172**
 
@@ -7038,13 +7082,15 @@ Los cambios del Sprint 3 (las tres pantallas del rol senior y la identidad visua
 
 #### 4.2.3.9. Team Collaboration Insights during Sprint
 
-Esta sección presenta los analíticos de colaboración del Sprint 3. Se cuentan los commits sin merge de la rama `develop` entre el 13 de noviembre de 2026 (tras el cierre del AV2) y el 25 de noviembre de 2026, y los Pull Requests integrados en ese período:
+Esta sección presenta los analíticos de colaboración del Sprint 3. Se cuentan los commits sin merge entre el 13 de noviembre de 2026 (tras el cierre del AV2) y el 3 de diciembre de 2026: los de la rama `develop` y los de las dos ramas en revisión, con los Pull Requests integrados en ese período:
 
-* **SkillSwap-MobileApp-Flutter (app del Verificador):** 15 commits en los PR #16 a #19, todos de Alberca Saavedra, Víctor Manuel: el plazo de actividad (T78), las disputas pendientes y su resolución (T79 y T80), los certificados sospechosos (T81) y la identidad visual (T82). Los cambios suman 55 archivos modificados, 1967 líneas agregadas y 79 eliminadas, incluidas las 30 pruebas nuevas.
-* **SkillSwap-WebServices-Java, SkillSwap-MobileApp y SkillSwap-LandingPage:** sin commits en el período; el backend y las dos aplicaciones quedaron con las versiones 1.4 y 1.0.2 del 13 de noviembre de 2026.
-* **SkillSwap-ProjectReport:** 12 commits sin merge en los PR #116 a #122, que se detallan en la sección Project Report Collaboration Insights (TB2).
+* **SkillSwap-MobileApp-Flutter (app del Verificador):** 15 commits en los PR #16 a #19 (25 de noviembre de 2026): el plazo de actividad (T78), las disputas pendientes y su resolución (T79 y T80), los certificados sospechosos (T81) y la identidad visual (T82), trabajados en sesiones conjuntas del equipo y registrados desde la cuenta de Alberca Saavedra, Víctor Manuel (4.2.3.4); suman 55 archivos modificados, 1967 líneas agregadas y 79 eliminadas, incluidas las 30 pruebas nuevas. Después, 3 commits de Alberca Saavedra, Víctor Manuel en el PR #20 (T84, 2 de diciembre de 2026), llevado a `main` con el PR #21, y 9 commits de Komatsu Dueñas, David en la rama `feature/verifier-i18n-a11y` (T90 a T93, 3 de diciembre de 2026), en revisión.
+* **SkillSwap-MobileApp (app del Estudiante):** 4 commits de Alberca Saavedra, Víctor Manuel en los PR #29 y #31 (T83, T85 y la versión 1.5, 2 de diciembre de 2026), llevados a `main` con los PR #30 y #32, y 7 commits de Komatsu Dueñas, David en la rama `feature/student-i18n-terms` (T86 a T89, 3 de diciembre de 2026), en revisión.
+* **SkillSwap-WebServices-Java:** 6 commits de Alberca Saavedra, Víctor Manuel en los PR #43 y #45 (T83 y T84, 2 de diciembre de 2026), llevados a `main` con los PR #44 y #46.
+* **SkillSwap-LandingPage:** sin commits en el período.
+* **SkillSwap-ProjectReport:** los commits del informe se detallan en la sección Project Report Collaboration Insights (TB2).
 
-El Sprint 3 estuvo concentrado en la aplicación del Verificador y lo ejecutó Alberca Saavedra, Víctor Manuel en un solo día, con cuatro Pull Requests integrados en `develop`.
+El Sprint 3 se concentró en completar la aplicación del Verificador, en sesiones conjuntas del equipo, y luego en las mejoras de la resolución de certificados sospechosos en el backend y en las dos aplicaciones, y en la internacionalización, la accesibilidad y los Términos y Condiciones de las dos aplicaciones.
 
 **Figura 174**
 
@@ -7054,7 +7100,7 @@ El Sprint 3 estuvo concentrado en la aplicación del Verificador y lo ejecutó A
   <img src="images-doc/github-insights-contributors-flutter-tb2.png" alt="Contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 3" width="900">
 </p>
 
-*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp-Flutter`, desde el 13 de noviembre de 2026. Elaboración propia.
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp-Flutter`, desde el 13 de noviembre de 2026; no incluye la rama en revisión del 3 de diciembre de 2026, y como GitHub cuenta los commits por cuenta, los de las sesiones conjuntas aparecen a nombre de Alberca Saavedra, Víctor Manuel (4.2.3.4). Elaboración propia.
 
 ## 4.3. Validation Interviews
 
