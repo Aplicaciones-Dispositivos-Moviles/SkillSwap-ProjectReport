@@ -86,6 +86,7 @@ Noviembre 2026
 | **v.23.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se reemplazó la Figura 172 por el release 1.5 de la app del Estudiante en GitHub Releases, con su nota, y se agregó el **Student Outcome** de TB2 de Alberca Saavedra, Víctor Manuel; Becerra Ninahuanca, Luis Angel; y Sulca Sánchez, Piero Angel. |
 | **v.24.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se reorganizó la columna «Acciones realizadas» del **Student Outcome**: ahora se agrupa por entrega (AV1, TB1, AV2 y TB2) y, dentro de cada una, aparecen los cinco integrantes en orden alfabético; los textos no se modificaron. |
 | **v.25.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se actualizó la app del Estudiante a la versión 1.6 (código de versión 6, 3 de diciembre de 2026, con la internacionalización y los Términos y Condiciones): se reemplazó la Figura 172 por el release 1.6 con su nota y se actualizaron 2.5.3.3, 4.1.4, 4.2.3.3, 4.2.3.4 (Tabla 37), 4.2.3.8, 4.2.3.9, el Anexo A y el **Student Outcome** de TB2 de Alberca Saavedra, Víctor Manuel. |
+| **v.26.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se agregó la Figura 173 (tarjeta de descarga del Landing Page con la versión 1.6 de la app del Estudiante), con lo que las Figuras 173 a 191 pasan a ser las Figuras 174 a 192, y se actualizaron 4.2.3.4 (Tabla 37 con los commits del Landing Page), 4.2.3.8 y 4.2.3.9. |
 
 <div style="page-break-after: always;"></div>
 
@@ -6905,11 +6906,12 @@ El Sprint Backlog 3 reúne 16 tasks: las cinco que completan la aplicación Flut
 
 #### 4.2.3.4. Development Evidence for Sprint Review
 
-El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page no registra commits desde el 13 de noviembre de 2026. Cada task se desarrolló en una rama de feature o de fix, con commits bajo Conventional Commits y un Pull Request hacia `develop`:
+El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page solo actualiza las versiones de la tarjeta de descarga. Cada task se desarrolló en una rama de feature o de fix, con commits bajo Conventional Commits y un Pull Request hacia `develop`:
 
 * **SkillSwap-MobileApp-Flutter:** `feature/verifier-review-deadline` (PR #16, T78), `feature/verifier-disputes` (PR #17, T79), `feature/verifier-suspicious-certificates` (PR #18, T80 y T81) y `feature/verifier-app-branding` (PR #19, T82), integrados el 25 de noviembre de 2026 entre las 13:13 y las 14:20 (UTC−5); y `feature/verifier-evidence-clarity` (PR #20, T84), integrado el 2 de diciembre de 2026 y llevado a `main` con el PR #21.
 * **SkillSwap-WebServices-Java:** `feature/credential-verification-resolution-notes` (PR #43, T83) y `feature/moderation-disputes-certificate-matches` (PR #45, T84), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #44 y #46.
 * **SkillSwap-MobileApp:** `fix/student-review-deadline` (PR #29, T83 y T85) y `chore/student-release-1-5` (PR #31, versión 1.5), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #30 y #32; después, `chore/student-release-1-6` (PR #34, versión 1.6), integrado el 3 de diciembre de 2026 y llevado a `main` con el PR #35.
+* **SkillSwap-LandingPage:** `feature/landing-version-v1.5` (PR #21, versión, tamaño y Android mínimo de las APK centralizados en `APP_INFO`) y `feature/landing-version-v1.6` (PR #23, versión 1.6 de la app del Estudiante), integrados el 3 de diciembre de 2026 y llevados a `main` con el PR #24.
 * **Internacionalización, accesibilidad y Términos y Condiciones:** `feature/student-i18n-terms` de `SkillSwap-MobileApp` (PR #33, 7 commits, T86 a T89) y `feature/verifier-i18n-a11y` de `SkillSwap-MobileApp-Flutter` (PR #22, 9 commits, T90 a T93), integrados en `develop` el 3 de diciembre de 2026, a las 18:16 y a las 18:15 (UTC−5), respectivamente. El de la app del Estudiante llegó a `main` con el PR #35 y se publicó en la versión 1.6; el de la app del Verificador todavía no se lleva a `main`.
 
 **Tabla 37**
@@ -6952,6 +6954,8 @@ El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page no regis
 | SkillSwap-MobileApp | feature/student-i18n-terms | `c017107` | feat(subscription): translate my plan, its limits and the plan limit card | Pantallas de Subscription & Billing traducidas. | 2026-12-03 |
 | SkillSwap-MobileApp | feature/student-i18n-terms | `e632ce4` | feat(iam): require accepting the terms and privacy policy at sign-up | Casilla obligatoria de Términos y Condiciones y Política de Privacidad, con enlaces al Landing Page (T88). | 2026-12-03 |
 | SkillSwap-MobileApp | chore/student-release-1-6 | `757e421` | chore(release): sube la versión a 1.6 con código 6 | Versión 1.6 (código de versión 6) de la app del Estudiante, con la internacionalización y los Términos y Condiciones. | 2026-12-03 |
+| SkillSwap-LandingPage | feature/landing-version-v1.5 | `fdffc3c` | feat(landing): centralizar versión, tamaño y Android mínimo de las APK en APP_INFO | La versión, el tamaño y el Android mínimo de cada APK se definen en un solo objeto `APP_INFO`. | 2026-12-03 |
+| SkillSwap-LandingPage | feature/landing-version-v1.6 | `0a19eec` | fix(landing): actualizar la versión de la app del Estudiante a v1.6 | La tarjeta de descarga del Estudiante muestra la versión 1.6 y 81 MB. | 2026-12-03 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `0e53d84` | build(l10n): add flutter_localizations with English default and es_419 ARB files | `flutter_localizations`, ARB en inglés (por defecto), `es_419` y `es`, y `Accept-Language` según el idioma del teléfono. | 2026-12-03 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `e5665e1` | feat(l10n): translate the launcher name | Nombre de la aplicación traducido. | 2026-12-03 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `1d028da` | feat(shared): translate shared components, dates and network errors with screen reader labels | Componentes compartidos, fechas y errores de red, con etiquetas para el lector de pantalla. | 2026-12-03 |
@@ -6961,7 +6965,7 @@ El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page no regis
 | SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7819575` | feat(recognition): translate SkillCredits, benefits store and share achievement with semantics | SkillCredits, tienda de beneficios y logro compartible, con `Semantics`. | 2026-12-03 |
 | SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7afac4d` | feat(reputation): translate metrics and Verifier supervision with semantics | Métricas y supervisión de Verificadores, con `Semantics`. | 2026-12-03 |
 
-*Nota.* Los commits de las pruebas (`ada3b65`, `3281c1c` y `5a27007`) se listan en la Tabla 38. Los commits de merge de los Pull Requests no se listan. Los commits del 25 de noviembre y del 2 de diciembre de 2026 se registraron desde la cuenta de Alberca Saavedra, Víctor Manuel, y los del 3 de diciembre de 2026 (PR #33 de `SkillSwap-MobileApp` y PR #22 de `SkillSwap-MobileApp-Flutter`), desde la cuenta de Komatsu Dueñas, David, salvo el de la versión 1.6 de la app del Estudiante (`757e421`), de Alberca Saavedra, Víctor Manuel. Elaboración propia.
+*Nota.* Los commits de las pruebas (`ada3b65`, `3281c1c` y `5a27007`) se listan en la Tabla 38. Los commits de merge de los Pull Requests no se listan. Los commits del 25 de noviembre y del 2 de diciembre de 2026 se registraron desde la cuenta de Alberca Saavedra, Víctor Manuel, y los del 3 de diciembre de 2026 (PR #33 de `SkillSwap-MobileApp` y PR #22 de `SkillSwap-MobileApp-Flutter`), desde la cuenta de Komatsu Dueñas, David, salvo el de la versión 1.6 de la app del Estudiante (`757e421`) y los del Landing Page (`fdffc3c` y `0a19eec`), de Alberca Saavedra, Víctor Manuel. Elaboración propia.
 
 **Sesiones conjuntas del Sprint 3.** Las tasks T78 a T82 de la aplicación del Verificador se trabajaron en sesiones conjuntas de los cinco integrantes, en una misma computadora, y sus commits se registraron desde la cuenta de GitHub de Alberca Saavedra, Víctor Manuel (`Agnizzz`). Por eso el historial de Git atribuye esos 15 commits a una sola cuenta, mientras que el Sprint Backlog 3 (Tabla 36) asigna una de esas tasks a cada integrante. Las tasks T83 a T85 son de Alberca Saavedra, Víctor Manuel, y las tasks T86 a T93, de Komatsu Dueñas, David, cada una registrada desde la cuenta de su autor.
 
@@ -7064,7 +7068,7 @@ El 13 de noviembre de 2026, después del cierre del AV2, se publicaron nuevas ve
 El 2 de diciembre de 2026 se publicaron los demás cambios del Sprint 3:
 
 * **Backend:** los PR #43 y #45 (T83 y T84) llegaron a `main` con los PR #44 y #46 y se desplegaron en AWS; al 3 de diciembre de 2026, la especificación OpenAPI publicada (`/v3/api-docs`) incluye `CertificateMatchResource`.
-* **Aplicación nativa del Estudiante:** la versión 1.6 (código de versión 6, etiqueta `v1.6`) se publicó en GitHub Releases el 3 de diciembre de 2026 con el archivo `skillswap-student.apk`: muestra la app en inglés (por defecto) o en español latinoamericano según el idioma del teléfono, exige aceptar los Términos y Condiciones y la Política de Privacidad para crear la cuenta y conserva, desde la versión 1.5 (T83 y T85), el motivo del rechazo del certificado y el plazo de revisión en el plan. Se instala sobre la 1.5 sin perder la sesión. El Landing Page la descarga desde el enlace del último release, aunque su tarjeta todavía muestra la etiqueta v1.3.
+* **Aplicación nativa del Estudiante:** la versión 1.6 (código de versión 6, etiqueta `v1.6`) se publicó en GitHub Releases el 3 de diciembre de 2026 con el archivo `skillswap-student.apk`: muestra la app en inglés (por defecto) o en español latinoamericano según el idioma del teléfono, exige aceptar los Términos y Condiciones y la Política de Privacidad para crear la cuenta y conserva, desde la versión 1.5 (T83 y T85), el motivo del rechazo del certificado y el plazo de revisión en el plan. Se instala sobre la 1.5 sin perder la sesión. El Landing Page la descarga desde el enlace del último release y su tarjeta de descarga ya muestra la versión 1.6 (Figura 173).
 * **Aplicación Flutter del Verificador:** las pantallas del rol senior, la identidad visual (PR #16 a #19) y la comparación de certificados (PR #20) están en `main` desde el PR #21 (2 de diciembre de 2026), pero aún no tienen un release: la última versión publicada en GitHub Releases sigue siendo la 1.0.2, del 13 de noviembre de 2026.
 * **Internacionalización, accesibilidad y Términos y Condiciones (T86 a T93):** los de la app del Estudiante (PR #33 de `SkillSwap-MobileApp`) llegaron a `main` con el PR #35 y se publicaron en la versión 1.6; los de la app del Verificador (PR #22 de `SkillSwap-MobileApp-Flutter`) están integrados en `develop` desde el 3 de diciembre de 2026, pero todavía no pasan a `main` ni tienen un release: la última versión publicada en GitHub Releases sigue siendo la 1.0.2. Se publicarán en una nueva versión de la app del Verificador al integrar `develop` en `main`.
 
@@ -7079,6 +7083,16 @@ El 2 de diciembre de 2026 se publicaron los demás cambios del Sprint 3:
 *Nota.* Release de la versión 1.6 (etiqueta `v1.6`, Latest) con el archivo `skillswap-student.apk` de 81 MB en el repositorio `SkillSwap-MobileApp`, publicado el 3 de diciembre de 2026: la app se muestra en inglés (por defecto) o en español latinoamericano según el idioma del teléfono, y para crear la cuenta hay que aceptar los Términos y Condiciones y la Política de Privacidad. Elaboración propia.
 
 **Figura 173**
+
+*Tarjeta de descarga del Landing Page con la versión 1.6 de la aplicación del Estudiante*
+
+<p align="center">
+  <img src="images-doc/landing-descarga-estudiante-v1-6.png" alt="Tarjeta de descarga del Landing Page con la versión 1.6 de la app del Estudiante" width="900">
+</p>
+
+*Nota.* Tarjeta de descarga de la app del Estudiante en el Landing Page publicado en GitHub Pages (versión en español), capturada el 3 de diciembre de 2026 después de actualizarla: muestra «APK · Android 10+ · v1.6 · 81 MB» y el botón «Descargar APK», que descarga el archivo del último release. Antes de esta actualización la tarjeta mostraba la versión 1.3. Elaboración propia.
+
+**Figura 174**
 
 *Release 1.0.2 de la aplicación del Verificador en GitHub Releases*
 
@@ -7095,12 +7109,12 @@ Esta sección presenta los analíticos de colaboración del Sprint 3. Se cuentan
 * **SkillSwap-MobileApp-Flutter (app del Verificador):** 15 commits en los PR #16 a #19 (25 de noviembre de 2026): el plazo de actividad (T78), las disputas pendientes y su resolución (T79 y T80), los certificados sospechosos (T81) y la identidad visual (T82), trabajados en sesiones conjuntas del equipo y registrados desde la cuenta de Alberca Saavedra, Víctor Manuel (4.2.3.4); suman 55 archivos modificados, 1967 líneas agregadas y 79 eliminadas, incluidas las 30 pruebas nuevas. Después, 3 commits de Alberca Saavedra, Víctor Manuel en el PR #20 (T84, 2 de diciembre de 2026), llevado a `main` con el PR #21, y 9 commits de Komatsu Dueñas, David en el PR #22 (`feature/verifier-i18n-a11y`, T90 a T93), integrado en `develop` el 3 de diciembre de 2026.
 * **SkillSwap-MobileApp (app del Estudiante):** 5 commits de Alberca Saavedra, Víctor Manuel en los PR #29, #31 y #34 (T83, T85 y las versiones 1.5 y 1.6, 2 y 3 de diciembre de 2026), llevados a `main` con los PR #30, #32 y #35, y 7 commits de Komatsu Dueñas, David en el PR #33 (`feature/student-i18n-terms`, T86 a T89), integrado en `develop` el 3 de diciembre de 2026 y llevado a `main` con el PR #35.
 * **SkillSwap-WebServices-Java:** 6 commits de Alberca Saavedra, Víctor Manuel en los PR #43 y #45 (T83 y T84, 2 de diciembre de 2026), llevados a `main` con los PR #44 y #46.
-* **SkillSwap-LandingPage:** sin commits en el período.
+* **SkillSwap-LandingPage:** 2 commits de Alberca Saavedra, Víctor Manuel en los PR #21 y #23 (3 de diciembre de 2026): la versión, el tamaño y el Android mínimo de las APK en `APP_INFO`, y la tarjeta del Estudiante en la versión 1.6; llevados a `main` con el PR #24.
 * **SkillSwap-ProjectReport:** los commits del informe se detallan en la sección Project Report Collaboration Insights (TB2).
 
 El Sprint 3 se concentró en completar la aplicación del Verificador, en sesiones conjuntas del equipo, y luego en las mejoras de la resolución de certificados sospechosos en el backend y en las dos aplicaciones, y en la internacionalización, la accesibilidad y los Términos y Condiciones de las dos aplicaciones.
 
-**Figura 174**
+**Figura 175**
 
 *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*
 
@@ -7221,7 +7235,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 6:37
 
-**Figura 175**
+**Figura 176**
 
 *Entrevista de validación 1: Personas que quieren aprender*
 
@@ -7248,7 +7262,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:53
 
-**Figura 176**
+**Figura 177**
 
 *Entrevista de validación 2: Personas que quieren aprender*
 
@@ -7275,7 +7289,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:04
 
-**Figura 177**
+**Figura 178**
 
 *Entrevista de validación 3: Personas que quieren aprender*
 
@@ -7305,7 +7319,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:56
 
-**Figura 178**
+**Figura 179**
 
 *Entrevista de validación 1: Personas que validan el conocimiento*
 
@@ -7331,7 +7345,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:00
 
-**Figura 179**
+**Figura 180**
 
 *Entrevista de validación 2: Personas que validan el conocimiento*
 
@@ -7357,7 +7371,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:18
 
-**Figura 180**
+**Figura 181**
 
 *Entrevista de validación 3: Personas que validan el conocimiento*
 
@@ -7431,7 +7445,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** En `index.html` los dos botones de la barra de navegación están dentro de un enlace a `index.html`, por lo que desde la página de inicio no se llega a `login.html` ni a `signup.html`. Además, un botón dentro de un enlace es un elemento interactivo anidado, que los lectores de pantalla pueden anunciar dos veces.
 
-**Figura 181**
+**Figura 182**
 
 *Captura del problema #1*
 
@@ -7450,7 +7464,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it usable?
 * **Problema:** Los cuatro llamados a la acción de la página (el del encabezado y los de las secciones «Sobre nosotros», «Por qué SkillSwap» y «Así se ve una ruta») enlazan a `index.html`, es decir, recargan la misma página, y la página no ofrece un enlace para descargar o instalar la aplicación (US44).
 
-**Figura 182**
+**Figura 183**
 
 *Captura del problema #2*
 
@@ -7469,7 +7483,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Ayuda para reconocer, diagnosticar y recuperarse de errores
 * **Problema:** La pantalla `Login` de la app nativa solo ofrece ingresar y crear una cuenta, y la de la app Flutter solo pide usuario y contraseña. Quien olvidó su contraseña no tiene cómo volver a entrar. El backend tampoco expone un endpoint de restablecimiento de contraseña.
 
-**Figura 183**
+**Figura 184**
 
 *Captura del problema #3*
 
@@ -7487,7 +7501,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Prevención de errores
 * **Problema:** En la pantalla de la ruta, «Salir» está junto a «Mi billetera» y ejecuta el cierre de sesión de inmediato. Un toque accidental borra la sesión guardada y obliga a volver a ingresar. En la app Flutter, el ícono de cerrar sesión de la pantalla de casos tampoco pide confirmación.
 
-**Figura 184**
+**Figura 185**
 
 *Captura del problema #4*
 
@@ -7505,7 +7519,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** El botón de la ruta se llama «Mi billetera» y abre la pantalla del perfil, que además tiene los botones «Mi plan» y «Mis intereses». Quien busca su plan o sus intereses no sospecha que están bajo ese nombre.
 
-**Figura 185**
+**Figura 186**
 
 *Captura del problema #5*
 
@@ -7523,7 +7537,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Visibilidad del estado del sistema
 * **Problema:** Catorce pantallas muestran sus errores de red y sus confirmaciones con `Toast` (40 usos). Desaparecen en pocos segundos y no se pueden releer, por ejemplo si falla el envío del certificado o el registro. En la app Flutter, el inicio de sesión y las pantallas de revisión de casos, disponibilidad, reevaluación, supervisión y compartir un logro usan `SnackBar`, que también se cierra solo.
 
-**Figura 186**
+**Figura 187**
 
 *Captura del problema #6*
 
@@ -7541,7 +7555,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Offer choice
 * **Problema:** El tema de la app nativa y el de la app Flutter (`AppTheme.light()`) no ofrecen modo oscuro, por lo que las personas que lo prefieren, o lo necesitan por sensibilidad a la luz, no pueden cambiarlo.
 
-**Figura 187**
+**Figura 188**
 
 *Captura del problema #7*
 
@@ -7559,7 +7573,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Provide comparable experience
 * **Problema:** El Landing Page ofrece el cambio ES/EN, mientras que los textos de la aplicación están escritos en el código y el archivo `strings.xml` solo tiene una cadena, así que una persona que elige inglés en el sitio encuentra la aplicación solo en español. Las pantallas de la app Flutter también tienen sus textos escritos en español dentro del código.
 
-**Figura 188**
+**Figura 189**
 
 *Captura del problema #8*
 
@@ -7577,7 +7591,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Control y libertad del usuario
 * **Problema:** Si la cuenta no tiene el rol de Verificador, la pantalla de casos solo indica que debe completar un nodo en la app del Estudiante y habilitarse, y ofrece «Volver a revisar». La app Flutter no permite habilitarse y el segmento de Verificadores usa solo esa app, por lo que quien no tiene la cuenta ya habilitada no puede continuar.
 
-**Figura 189**
+**Figura 190**
 
 *Captura del problema #9*
 
@@ -7704,7 +7718,7 @@ El video está dirigido a quienes visitan el Landing Page y quieren conocer el m
 * **URL en YouTube (incrustado en el Landing Page):** [https://youtu.be/-XpgJySK29A](https://youtu.be/-XpgJySK29A)
 * **Duración:** 01:30
 
-**Figura 190**
+**Figura 191**
 
 *Cuadro del video About the Product*
 
@@ -7738,7 +7752,7 @@ El video presenta al equipo Innovify a través del testimonio ante cámara de ca
 * **URL en YouTube (incrustado en el Landing Page, página Sobre nosotros):** [https://youtu.be/_XDtUMnAASU](https://youtu.be/_XDtUMnAASU)
 * **Duración:** 07:26
 
-**Figura 191**
+**Figura 192**
 
 *Cuadro del video About the Team*
 
@@ -8119,25 +8133,26 @@ Figura 169. *Pantalla de certificados sospechosos del Verificador*<br>
 Figura 170. *Pantalla del plazo de actividad del Verificador*<br>
 Figura 171. *Identidad visual de la aplicación del Verificador*<br>
 Figura 172. *Release 1.6 de la aplicación del Estudiante en GitHub Releases*<br>
-Figura 173. *Release 1.0.2 de la aplicación del Verificador en GitHub Releases*<br>
-Figura 174. *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*<br>
-Figura 175. *Entrevista de validación 1: Personas que quieren aprender*<br>
-Figura 176. *Entrevista de validación 2: Personas que quieren aprender*<br>
-Figura 177. *Entrevista de validación 3: Personas que quieren aprender*<br>
-Figura 178. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
-Figura 179. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
-Figura 180. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
-Figura 181. *Captura del problema #1*<br>
-Figura 182. *Captura del problema #2*<br>
-Figura 183. *Captura del problema #3*<br>
-Figura 184. *Captura del problema #4*<br>
-Figura 185. *Captura del problema #5*<br>
-Figura 186. *Captura del problema #6*<br>
-Figura 187. *Captura del problema #7*<br>
-Figura 188. *Captura del problema #8*<br>
-Figura 189. *Captura del problema #9*<br>
-Figura 190. *Cuadro del video About the Product*<br>
-Figura 191. *Cuadro del video About the Team*<br>
+Figura 173. *Tarjeta de descarga del Landing Page con la versión 1.6 de la aplicación del Estudiante*<br>
+Figura 174. *Release 1.0.2 de la aplicación del Verificador en GitHub Releases*<br>
+Figura 175. *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*<br>
+Figura 176. *Entrevista de validación 1: Personas que quieren aprender*<br>
+Figura 177. *Entrevista de validación 2: Personas que quieren aprender*<br>
+Figura 178. *Entrevista de validación 3: Personas que quieren aprender*<br>
+Figura 179. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
+Figura 180. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
+Figura 181. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
+Figura 182. *Captura del problema #1*<br>
+Figura 183. *Captura del problema #2*<br>
+Figura 184. *Captura del problema #3*<br>
+Figura 185. *Captura del problema #4*<br>
+Figura 186. *Captura del problema #5*<br>
+Figura 187. *Captura del problema #6*<br>
+Figura 188. *Captura del problema #7*<br>
+Figura 189. *Captura del problema #8*<br>
+Figura 190. *Captura del problema #9*<br>
+Figura 191. *Cuadro del video About the Product*<br>
+Figura 192. *Cuadro del video About the Team*<br>
 
 ## Anexo A. Enlaces de Acceso a la Solución
 
