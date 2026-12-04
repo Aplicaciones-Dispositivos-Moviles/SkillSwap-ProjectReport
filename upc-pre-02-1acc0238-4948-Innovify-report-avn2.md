@@ -4981,7 +4981,7 @@ Para la publicación de la aplicación móvil en Google Play se definieron los s
 | App Title | SkillSwap: Valida tus habilidades |
 | App Subtitle (descripción corta) | Convierte tus certificados en habilidades verificadas con IA y revisión de pares. |
 | App Keywords | verificación de habilidades, certificados, ruta de aprendizaje, quiz con IA, empleabilidad, estudiantes universitarios, prácticas, Perú |
-| App Description | SkillSwap ayuda a los estudiantes universitarios a demostrar lo que saben, no solo lo que estudiaron. Declara tu meta profesional y la IA arma una ruta de certificación con tus certificados previos; valida cada habilidad con quizzes generados por IA y, si lo necesitas, con la revisión de un Verificador. Los Verificadores ganan SkillCredits por cada caso resuelto y los Verificadores senior revisan las apelaciones para cuidar la calidad del proceso. |
+| App Description | SkillSwap ayuda a los estudiantes universitarios a demostrar lo que saben, no solo lo que estudiaron. Declara tu meta profesional y la IA arma una ruta de certificación con tus certificados previos; valida cada habilidad con quizzes generados por IA y, si lo necesitas, con la revisión de un Verificador. Los Verificadores ganan SkillCredits por cada caso resuelto y los Verificadores senior resuelven los certificados sospechosos y los reportes de decisiones para cuidar la calidad del proceso. |
 | Categoría | Educación |
 
 *Nota.* Elaboración propia.
@@ -5060,7 +5060,7 @@ El Landing Page está desplegado en: [https://aplicaciones-dispositivos-moviles.
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
-Esta sección presenta el diseño visual y de interacción de las aplicaciones móviles (Android Nativo y Flutter), cubriendo las pantallas core de los dos roles: registro, suscripción e inicio de sesión, declaración de la meta, carga de certificado, consulta de la ruta de aprendizaje y resolución del quiz (Estudiante); y gestión de casos de verificación, SkillCredits y examen de ingreso (Verificador). Las apelaciones y los certificados con riesgo documental alto los revisa un Verificador senior.
+Esta sección presenta el diseño visual y de interacción de las aplicaciones móviles (Android Nativo y Flutter), cubriendo las pantallas core de los dos roles: registro, suscripción e inicio de sesión, declaración de la meta, carga de certificado, consulta de la ruta de aprendizaje y resolución del quiz (Estudiante); y gestión de casos de verificación, SkillCredits y la pantalla «Cómo ser Verificador», con los requisitos del rol (Verificador). Las apelaciones las revisa otro Verificador común; los certificados con riesgo documental alto y los reportes de decisiones, un Verificador senior.
 
 #### 3.1.4.1. Mobile Applications Wireframes
 
@@ -5130,7 +5130,7 @@ Esta sección presenta los Wireflows de la aplicación, uno por cada User Goal r
   <img src="images-doc/cap3-wireflow-05-certificado.png" alt="WF-05 - Subir y validar un certificado" width="1000">
 </p>
 
-*Nota.* User goal: Registrar su certificado de Coursera como evidencia del nodo para habilitar el quiz. Persona: Valeria Ramos (Estudiante) · US11, US12, US13, US14, US15, US16. Valeria sube la foto o el archivo y ML Kit extrae los datos en su dispositivo. Si todo es correcto, el quiz se habilita. Hay tres caminos alternativos: el archivo ya estaba registrado (duplicado), el contenido no cubre la habilidad del nodo (afinidad baja) o el análisis detecta riesgo documental y el caso pasa a un Verificador senior. Elaboración propia.
+*Nota.* User goal: Registrar su certificado de Coursera como evidencia del nodo para habilitar el quiz. Persona: Valeria Ramos (Estudiante) · US11, US12, US13, US14, US15, US16. Valeria sube la foto o el archivo y ML Kit extrae los datos en su dispositivo. Si todo es correcto, el quiz se habilita. Hay tres caminos alternativos: el archivo ya estaba registrado (duplicado), el contenido no cubre la habilidad del nodo (afinidad baja) o el análisis detecta riesgo documental y el caso pasa a un Verificador senior. Con las reglas finales de negocio, un certificado de riesgo bajo que cubre la habilidad completa el nodo, uno de riesgo medio lo revisa un Verificador común como un caso y solo uno de riesgo alto pasa a un Verificador senior (US15). Elaboración propia.
 
 **Figura 112**
 
@@ -5140,7 +5140,7 @@ Esta sección presenta los Wireflows de la aplicación, uno por cada User Goal r
   <img src="images-doc/cap3-wireflow-06-quiz.png" alt="WF-06 - Rendir el quiz de un nodo" width="1000">
 </p>
 
-*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber qué reforzar. Persona: Valeria Ramos (Estudiante) · US17, US18, US20, US21. Con el certificado validado, Valeria rinde el quiz de cinco preguntas. Si responde correctamente al menos cuatro (80%), aprueba y ve su diagnóstico por sub-tema. Si pierde la conexión, sus respuestas se guardan en el dispositivo y se sincronizan al volver. Si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre el caso SK-2057 para un Verificador. Elaboración propia.
+*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber qué reforzar. Persona: Valeria Ramos (Estudiante) · US17, US18, US20, US21. Con el certificado validado, Valeria rinde el quiz de cinco preguntas. Si responde correctamente al menos cuatro (80%), aprueba y ve su diagnóstico por sub-tema. Si pierde la conexión, sus respuestas se guardan en el dispositivo y se sincronizan al volver. Si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre el caso SK-2057 para un Verificador; puede volver a intentarlo, con preguntas nuevas y sin límite de intentos, tras una espera de 24 horas (plan gratuito) o 4 horas (plan mensual). Elaboración propia.
 
 **Figura 113**
 
@@ -5174,7 +5174,7 @@ Esta sección presenta los mock-ups de alta fidelidad de la aplicación, resulta
   <img src="images-doc/cap3-mobile-mockups-verificador.png" alt="Mock-ups de la aplicación móvil - Verificador" width="1000">
 </p>
 
-*Nota.* Pantallas del Verificador. El acceso al rol se habilita al completar en la propia ruta el nodo de la habilidad; el home prioriza los casos por urgencia del plazo y aplica revisión ciega ("Estudiante anónimo") para reducir el sesgo; la revisión del caso combina la evidencia, el puntaje preliminar de la IA con su nivel de confianza y una rúbrica de 4 niveles que sirve de guía para la decisión, que el Verificador registra como aprobación o rechazo con sus observaciones; y la billetera muestra los SkillCredits ganados, su historial y la tienda de beneficios, que ofrece cuatro beneficios canjeables: la insignia (200 SkillCredits), el certificado de contribución (300 SkillCredits), la ruta avanzada (500 SkillCredits) y la certificación patrocinada (1 500 SkillCredits). Elaboración propia.
+*Nota.* Pantallas del Verificador. La pantalla 04b «Cómo ser Verificador» muestra al Estudiante que aún no es Verificador los requisitos reales del rol: completar toda su ruta y aprobar la demostración final con 70 o más, con lo que queda habilitado en todas las habilidades de esa ruta; no existe un examen de ingreso. El home prioriza los casos por urgencia del plazo y aplica revisión ciega ("Estudiante anónimo") para reducir el sesgo; la revisión del caso combina la evidencia, el puntaje preliminar de la IA con su nivel de confianza y una rúbrica de 4 niveles que sirve de guía para la decisión, que el Verificador registra como aprobación o rechazo con sus observaciones; y la billetera muestra los SkillCredits ganados, su historial y la tienda de beneficios, que ofrece cuatro beneficios canjeables: la insignia (200 SkillCredits), el certificado de contribución (300 SkillCredits), la ruta avanzada (500 SkillCredits) y la certificación patrocinada (1 500 SkillCredits). Elaboración propia.
 
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
@@ -5208,7 +5208,7 @@ Esta sección presenta los User Flows de la aplicación, uno por cada User Goal 
   <img src="images-doc/cap3-userflow-03-subir-certificado.png" alt="User Flow para subir y validar un certificado" width="1000">
 </p>
 
-*Nota.* User goal: Registrar su certificado para que la plataforma lo valide y le habilite el quiz del nodo (Estudiante · US11 a US16). Desde el nodo disponible, el Estudiante toma una foto o sube el archivo y la verificación avanza de forma automática. Si el certificado es validado, se habilita el quiz. Las rutas alternativas cubren un archivo ya usado (duplicado), un certificado que no cubre la habilidad del nodo (afinidad baja, con opción de subir otro) y un riesgo documental alto, que deriva el certificado a revisión manual de un Verificador senior. Elaboración propia.
+*Nota.* User goal: Registrar su certificado para que la plataforma lo valide y le habilite el quiz del nodo (Estudiante · US11 a US16). Desde el nodo disponible, el Estudiante toma una foto o sube el archivo y la verificación avanza de forma automática. Si el certificado es validado, se habilita el quiz. Las rutas alternativas cubren un archivo ya usado (duplicado), un certificado que no cubre la habilidad del nodo (afinidad baja, con opción de subir otro) y un riesgo documental alto, que deriva el certificado a revisión manual de un Verificador senior. Con las reglas finales de negocio, un certificado de riesgo bajo que cubre la habilidad completa el nodo y uno de riesgo medio lo revisa un Verificador común como un caso (US15). Elaboración propia.
 
 **Figura 119**
 
@@ -5218,7 +5218,7 @@ Esta sección presenta los User Flows de la aplicación, uno por cada User Goal 
   <img src="images-doc/cap3-userflow-04-rendir-quiz.png" alt="User Flow para rendir el quiz de un nodo" width="1000">
 </p>
 
-*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber exactamente qué reforzar (Estudiante · US17, US18, US20, US21). Con el certificado validado, el Estudiante rinde el quiz. Si pierde la conexión, sus respuestas se guardan en el dispositivo y el quiz continúa al recuperarla. El quiz tiene cinco preguntas: si responde correctamente al menos cuatro (80%), aprueba el nodo; si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre automáticamente un caso de revisión asignado a un Verificador. Elaboración propia.
+*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber exactamente qué reforzar (Estudiante · US17, US18, US20, US21). Con el certificado validado, el Estudiante rinde el quiz. Si pierde la conexión, sus respuestas se guardan en el dispositivo y el quiz continúa al recuperarla. El quiz tiene cinco preguntas: si responde correctamente al menos cuatro (80%), aprueba el nodo; si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre automáticamente un caso de revisión asignado a un Verificador; puede volver a intentarlo, sin límite de intentos, tras una espera de 24 horas (plan gratuito) o 4 horas (plan mensual). Elaboración propia.
 
 **Figura 120**
 
