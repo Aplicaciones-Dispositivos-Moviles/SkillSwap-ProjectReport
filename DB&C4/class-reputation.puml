@@ -7,7 +7,7 @@ left to right direction
 
 ' Fuente: SkillSwap-WebServices-Java, reputation. Rango por casos resueltos: Bronce 0-29,
 ' Plata 30-99, Oro >= 100. Verificador senior: confiabilidad >= 90 y (rango Oro o fundador).
-' Cada sanción resta 25 a la confiabilidad (ApplySanctionCommand, desde un reporte Sanctioned).
+' Cada sanción resta 25 a la confiabilidad (ReputationContextFacade.applySanction, en la misma transacción que la resolución de un reporte Sanctioned).
 !startsub BODY
 package "Reputation" {
     class VerifierReliability <<Aggregate Root>> {

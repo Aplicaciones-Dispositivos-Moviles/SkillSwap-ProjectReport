@@ -38,10 +38,6 @@ package "Moderation & Disputes" {
         +isUserReport(): boolean
     }
 
-    class VerifierSanctioned <<Domain Event>> {
-        +disputeId: int
-        +verifierUserId: int
-    }
 
     enum DisputeSourceType {
         CERTIFICATE_REVIEW
@@ -91,7 +87,6 @@ package "Moderation & Disputes" {
     Dispute --> DisputeStatus
     Dispute --> DisputeOutcome
     Dispute ..> DisputeResolutionValidator
-    Dispute ..> VerifierSanctioned : SANCTIONED
     DisputeReviewerSelector ..> ReviewerCandidate
     DisputeReviewerSelector ..> ReviewerChoice
     OutcomeNote .. DisputeResolutionValidator
