@@ -2,12 +2,13 @@
 !pragma layout smetana
 !include https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Component.puml
 
+AddRelTag("simulated", $lineStyle = DashedLine(), $textColor = "#b06a00", $lineColor = "#b06a00", $legendText = "Integración preparada; hoy el cobro es simulado (sin clave de producción)")
 LAYOUT_WITH_LEGEND()
 
 Container_Ext(androidApp, "Android Native App", "Kotlin / Jetpack Compose")
 Container_Ext(flutterApp, "Cross-Platform App", "Flutter / Dart")
 ContainerDb_Ext(mainDB, "SkillSwap Database", "PostgreSQL 16")
-System_Ext(revenueCat, "Google Play Billing (vía RevenueCat)", "Cobro de la suscripción mensual; RevenueCat valida la compra y notifica sus cambios")
+System_Ext(revenueCat, "RevenueCat (Google Play Billing)", "Cobro de la suscripción mensual. Integración preparada; hoy el cobro es simulado")
 
 Container_Boundary(subscriptionBC, "Subscription & Billing Bounded Context") {
     Component(subscriptionsController, "SubscriptionsController", "Java Class", "RESTful API Controller: plan vigente, suscribirse y cancelar")
@@ -16,8 +17,8 @@ Container_Boundary(subscriptionBC, "Subscription & Billing Bounded Context") {
     Component(subscriptionQueryService, "SubscriptionQueryService", "Java Class", "Suscripción vigente y límites del plan")
     Component(expirationScheduler, "SubscriptionExpirationScheduler", "Java Class", "Vence periódicamente las suscripciones cuyo periodo pagado terminó")
     Component(paymentGateway, "PaymentGateway", "Java Interface", "Puerto: verifyPurchase y cancelRenewal")
-    Component(revenueCatAdapter, "RevenueCatGatewayAdapter", "Java Class", "Adaptador de PaymentGateway hacia la API REST de RevenueCat")
-    Component(simulatedAdapter, "SimulatedPaymentGatewayAdapter", "Java Class", "Adaptador en memoria para desarrollo y demostraciones")
+    Component(revenueCatAdapter, "RevenueCatGatewayAdapter", "Java Class", "Adaptador hacia la API REST de RevenueCat; se activa con REVENUECAT_API_KEY")
+    Component(simulatedAdapter, "SimulatedPaymentGatewayAdapter", "Java Class", "Adaptador activo hoy (cobro simulado): aprueba la compra sin pasarela de pago")
     Component(subscriptionRepository, "SubscriptionRepository", "Java Interface", "Interface persistencia (subscriptions)")
     Component(webhookEventRepository, "ProcessedWebhookEventRepository", "Java Interface", "Interface persistencia (processed_webhook_events)")
     Component(subscriptionContextFacade, "SubscriptionContextFacade", "Java Class", "Punto de entrada interno: PlanLimitsView del plan vigente")
@@ -29,7 +30,7 @@ Component_Ext(assessmentCommandService, "AssessmentAttemptCommandService / Revie
 
 Rel(androidApp, subscriptionsController, "Request HTTP a Subscription & Billing")
 Rel(flutterApp, subscriptionsController, "Request HTTP a Subscription & Billing")
-Rel(revenueCat, webhookController, "Notifica compras, renovaciones, cancelaciones y vencimientos", "Webhook HTTPS")
+Rel(revenueCat, webhookController, "Notifica compras, renovaciones, cancelaciones y vencimientos", "Webhook HTTPS", $tags = "simulated")
 
 Rel(subscriptionsController, subscriptionCommandService, "Usa")
 Rel(subscriptionsController, subscriptionQueryService, "Usa")
@@ -37,9 +38,9 @@ Rel(webhookController, subscriptionCommandService, "ProcessRevenueCatEventComman
 Rel(expirationScheduler, subscriptionCommandService, "ExpireSubscriptionCommand")
 
 Rel(subscriptionCommandService, paymentGateway, "Verifica la compra / cancela la renovación")
-Rel(revenueCatAdapter, paymentGateway, "Implementa")
-Rel(simulatedAdapter, paymentGateway, "Implementa")
-Rel(revenueCatAdapter, revenueCat, "Consulta el entitlement / cancela la renovación", "HTTPS")
+Rel(revenueCatAdapter, paymentGateway, "Implementa (preparado)")
+Rel(simulatedAdapter, paymentGateway, "Implementa (activo)")
+Rel(revenueCatAdapter, revenueCat, "Consulta el entitlement / cancela la renovación", "HTTPS", $tags = "simulated")
 
 Rel(subscriptionCommandService, subscriptionRepository, "Usa")
 Rel(subscriptionCommandService, webhookEventRepository, "Registra el event_id (idempotencia)")
