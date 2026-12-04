@@ -3121,7 +3121,7 @@ Estos componentes aseguran que la lógica de negocio de Identity & Access se eje
 *C4 Model: Component Diagram del Bounded Context Identity & Access*
 
 <p align="center">
-  <img src="images-doc/IdentityComponent.svg" alt="Component Diagram - Identity & Access" width="1000">
+  <img src="images-doc/SkillSwapComponentIdentityAccess.png" alt="Component Diagram - Identity & Access" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre `AuthenticationController` y `UsersController`, los Command/Query Services, `EmailVerificationIssuer` y los puertos `EmailSender` (Brevo) y `PushNotificationSender` (Firebase Cloud Messaging), evidenciando las relaciones con los demás Bounded Contexts: el evento `UserRegistered`, con el que Recognition & Incentives crea la billetera inicial; la consulta del catálogo de habilidades de Learning Path Engine para normalizar los intereses, y las fachadas `IamContextFacade` y `UserNotificationsContextFacade`, que Credential Verification usa para comparar el titular del certificado y notificar su resultado. La biometría se valida en el dispositivo. Elaboración propia.
@@ -3362,10 +3362,10 @@ Estos componentes aseguran que la lógica de negocio de Credential Verification 
 *C4 Model: Component Diagram del Bounded Context Credential Verification*
 
 <p align="center">
-  <img src="images-doc/CredentialVerificationComponent.svg" alt="Component Diagram - Credential Verification" width="1000">
+  <img src="images-doc/SkillSwapComponentCredentialVerification.png" alt="Component Diagram - Credential Verification" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre el Controller, el Command/Query Service y los adaptadores de Persistencia, extracción OCR (ML Kit on-device) y almacenamiento de archivos (Cloudinary), evidenciando la escalación de certificados en estado SUSPICIOUS hacia Moderation & Disputes y la solicitud entrante de certificados verificados desde Learning Path Engine. Elaboración propia.
+*Nota.* Se detalla la segregación entre el Controller, el Command/Query Service, los servicios de dominio que puntúan el riesgo y los adaptadores de Persistencia y almacenamiento de archivos (Cloudinary); el OCR corre en el dispositivo con ML Kit y llega como campos del formulario. Se evidencia el enrutamiento del certificado por riesgo, la escalación de certificados en estado SUSPICIOUS hacia Moderation & Disputes y la solicitud entrante de certificados verificados desde Learning Path Engine. Elaboración propia.
 
 #### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3657,10 +3657,10 @@ En ambos adaptadores de `SkillTaxonomyMatcher`, el catálogo de habilidades es l
 *C4 Model: Component Diagram del Bounded Context Learning Path Engine*
 
 <p align="center">
-  <img src="images-doc/LearningPathEngineComponent.svg" alt="Component Diagram - Learning Path Engine" width="1000">
+  <img src="images-doc/SkillSwapComponentLearningPathEngine.png" alt="Component Diagram - Learning Path Engine" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `LearningPath` y `AssessmentBlueprint`, el Command/Query Service, el componente interno `SkillTaxonomy Matcher` (representado como un único componente; corresponde al puerto `SkillTaxonomyMatcher` descrito en 2.6.3.4, que solo selecciona habilidades del catálogo interno) y el adaptador de generación de preguntas `GeminiQuestionGenerator` hacia la Gemini API, evidenciando la solicitud de certificados verificados hacia Credential Verification, la notificación entrante de certificados verificados desde ese mismo Bounded Context, y las solicitudes entrantes de Assessment & Peer Review (blueprint del nodo y notificación de nodo demostrado), la consulta de los límites de rutas del plan a `SubscriptionContextFacade` y `EnforcePlanLimitsEventHandler`, que pausa las rutas activas adicionales al recibir `SubscriptionExpired`. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `LearningPath` y `AssessmentBlueprint`, el Command/Query Service, los adaptadores hacia la Gemini API (interpretación de la meta con el puerto `SkillTaxonomyMatcher` descrito en 2.6.3.4, que solo selecciona habilidades del catálogo interno, y generación de preguntas y miniproyectos) y los adaptadores por palabras clave que los respaldan, evidenciando la solicitud de certificados verificados hacia Credential Verification, la notificación entrante de certificados verificados desde ese mismo Bounded Context, y las solicitudes entrantes de Assessment & Peer Review (blueprint del nodo y notificación de nodo demostrado), la consulta de los límites de rutas del plan a `SubscriptionContextFacade` y `EnforcePlanLimitsEventHandler`, que pausa las rutas activas adicionales al recibir `SubscriptionExpired`. Elaboración propia.
 
 #### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -4006,10 +4006,10 @@ Los casos de verificación no integran ningún servicio de almacenamiento de arc
 *C4 Model: Component Diagram del Bounded Context Assessment & Peer Review*
 
 <p align="center">
-  <img src="images-doc/AssessmentPeerReviewComponent.svg" alt="Component Diagram - Assessment & Peer Review" width="1000">
+  <img src="images-doc/SkillSwapComponentAssessmentPeerReview.png" alt="Component Diagram - Assessment & Peer Review" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `AssessmentAttempt`, `VerificationCase` y `VerifierProfile`, el Command/Query Service y el componente interno `VerifierMatcher`, evidenciando la solicitud del blueprint hacia Learning Path Engine vía `LearningPathContextFacade`, la publicación de los eventos de dominio consumidos por Reputation y Recognition & Incentives, la exposición de `VerifierProfileContextFacade` para que Reputation sincronice la confiabilidad del Verificador y la consulta del cupo de escalamientos y del plazo de revisión del plan a `SubscriptionContextFacade`. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `AssessmentAttempt`, `VerificationCase` y `VerifierProfile`, el Command/Query Service, `VerifierEnablementService` y los servicios de asignación (con `VerifierMatcher` en el dominio), evidenciando las fachadas `QuizRetryContextFacade` y `CertificateCaseContextFacade` que usa Learning Path Engine, la solicitud del blueprint hacia Learning Path Engine vía `LearningPathContextFacade`, la publicación de los eventos de dominio consumidos por Reputation y Recognition & Incentives, la exposición de `VerifierProfileContextFacade` para que Reputation sincronice la confiabilidad del Verificador y la consulta del cupo de escalamientos y del plazo de revisión del plan a `SubscriptionContextFacade`. Elaboración propia.
 
 #### 2.6.4.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -4213,7 +4213,7 @@ Este adaptador permite que Assessment & Peer Review mantenga sincronizado el `ra
 *C4 Model: Component Diagram del Bounded Context Reputation*
 
 <p align="center">
-  <img src="images-doc/ReputationComponent.svg" alt="Component Diagram - Reputation" width="1000">
+  <img src="images-doc/SkillSwapComponentReputation.png" alt="Component Diagram - Reputation" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre los Controllers de solo lectura (`VerifierReliability`, `StudentEmployability`), el Command/Query Service y el adaptador de sincronización hacia Assessment & Peer Review, evidenciando que toda escritura ocurre exclusivamente mediante eventos entrantes de Assessment & Peer Review (resolución de caso, reversión tras una apelación, aprobación automática y plazo de revisión incumplido), sin ningún endpoint de creación consumido directamente por el cliente, y la fachada `ReputationContextFacade`, que consultan Assessment & Peer Review y Moderation & Disputes para identificar a los Verificadores senior. Elaboración propia.
@@ -4408,10 +4408,10 @@ Este Bounded Context no incluye integraciones con pasarelas de pago externas: al
 *C4 Model: Component Diagram del Bounded Context Recognition & Incentives*
 
 <p align="center">
-  <img src="images-doc/WalletIncentivesComponent.svg" alt="Component Diagram - Recognition & Incentives" width="1000">
+  <img src="images-doc/SkillSwapComponentRecognitionIncentives.png" alt="Component Diagram - Recognition & Incentives" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `Wallet` y `CreditTransaction`, el Command/Query Service y el Repository, evidenciando la creación de la billetera inicial solicitada por Identity & Access al registrarse, la acreditación de SkillCredits notificada por Assessment & Peer Review tras un caso resuelto, y la confirmación de biometría consultada hacia Identity & Access antes de un canje — sin ninguna integración con pasarelas de pago externas. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `Wallet` y `CreditTransaction`, el Command/Query Service y el Repository, evidenciando la creación de la billetera inicial solicitada por Identity & Access al registrarse, la acreditación de SkillCredits notificada por Assessment & Peer Review tras un caso resuelto, y la publicación de `AdvancedPathUnlockRedeemed` hacia Learning Path Engine tras canjear una ruta avanzada, sin ninguna integración con pasarelas de pago externas. Elaboración propia.
 
 #### 2.6.6.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -4613,7 +4613,7 @@ Estas fachadas permiten que Moderation & Disputes coordine la revisión de certi
 *C4 Model: Component Diagram del Bounded Context Moderation & Disputes*
 
 <p align="center">
-  <img src="images-doc/ModerationDisputesComponent.svg" alt="Component Diagram - Moderation & Disputes" width="1000">
+  <img src="images-doc/SkillSwapComponentModerationDisputes.png" alt="Component Diagram - Moderation & Disputes" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre `DisputesController`, el Command/Query Service, `EscalateCertificateReviewEventHandler`, `PendingDisputeAssignmentScheduler` y el repositorio, evidenciando la escalación automática de los certificados en estado SUSPICIOUS publicada por Credential Verification, la selección del revisor con las fachadas de Assessment & Peer Review (Verificadores disponibles) y Reputation (Verificadores senior), y la resolución final aplicada sobre el certificado mediante `CredentialContextFacade`. Elaboración propia.
@@ -4847,7 +4847,7 @@ RevenueCat no es un procesador de pagos ni reemplaza a Google Play Billing: el c
 *C4 Model: Component Diagram del Bounded Context Subscription & Billing*
 
 <p align="center">
-  <img src="images-doc/SubscriptionBillingComponent.svg" alt="Component Diagram - Subscription & Billing" width="1000">
+  <img src="images-doc/SkillSwapComponentSubscriptionBilling.png" alt="Component Diagram - Subscription & Billing" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre `SubscriptionsController`, `RevenueCatWebhookController`, el Command/Query Service, `SubscriptionExpirationScheduler` y el puerto `PaymentGateway` con sus adaptadores `RevenueCatGatewayAdapter` y `SimulatedPaymentGatewayAdapter`, evidenciando el registro idempotente de los eventos del webhook en `processed_webhook_events`, la publicación de `SubscriptionExpired` hacia Learning Path Engine y `SubscriptionContextFacade`, por la que Learning Path Engine y Assessment & Peer Review leen los límites del plan. Hoy el adaptador activo es `SimulatedPaymentGatewayAdapter`; las relaciones con RevenueCat, en naranja y discontinuas, están preparadas y se activan con `REVENUECAT_API_KEY`. Este Bounded Context opera de forma completamente independiente de Recognition & Incentives. Elaboración propia.
