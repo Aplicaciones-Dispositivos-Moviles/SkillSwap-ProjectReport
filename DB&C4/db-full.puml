@@ -30,7 +30,7 @@ skinparam legend {
 hide circle
 hide stereotype
 
-title <size:16>SkillSwap · Diagrama de base de datos completo (PostgreSQL, Flyway V1–V10)</size>
+title <size:16>SkillSwap · Diagrama de base de datos completo (PostgreSQL, Flyway V1–V10 y reglas de negocio V25–V26)</size>
 package "Identity & Access" {
 entity "<color:#FFFFFF><b>users</b></color>" as users #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * id : integer <<PK>>
@@ -131,7 +131,9 @@ entity "<color:#FFFFFF><b>assessment_attempts</b></color>" as assessment_attempt
 entity "<color:#FFFFFF><b>verification_cases</b></color>" as verification_cases #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * id : integer <<PK>>
   --
-  * attempt_id : integer <<UK>> <<ref>>
+    attempt_id : integer <<UK*>> <<ref>>
+    submission_id : integer <<UK*>> <<ref>>
+    certificate_id : integer <<UK*>> <<ref>>
   * student_id : integer <<ref>>
     verifier_user_id : integer <<ref>>
     previous_verifier_user_id : integer <<ref>>
@@ -151,6 +153,7 @@ entity "<color:#FFFFFF><b>verification_cases</b></color>" as verification_cases 
     review_deadline_unit : varchar(20)
     deadline_missed_at : timestamptz
   * reassignment_count : integer
+    reported_at : timestamptz
 }
 entity "<color:#FFFFFF><b>verifier_profiles</b></color>" as verifier_profiles #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * id : integer <<PK>>
@@ -162,6 +165,30 @@ entity "<color:#FFFFFF><b>verifier_profiles</b></color>" as verifier_profiles #b
   * rating : double precision
   * review_count : integer
   * created_at : timestamptz
+  * founder : boolean
+}
+entity "<color:#FFFFFF><b>final_demonstrations</b></color>" as final_demonstrations #back:FFFFFF;header:2F5F8A;line:2F5F8A {
+  * id : integer <<PK>>
+  --
+  * student_id : integer <<ref>>
+  * learning_path_id : integer <<UK*>> <<ref>>
+  * skill_tag : varchar(100)
+  * verifier_user_id : integer <<ref>>
+  * modality : varchar(30)
+    scheduled_at : timestamptz
+  * started_at : timestamptz
+  * due_at : timestamptz
+  * instructions : varchar(2000)
+  * status : varchar(30)
+    video_storage_reference : varchar(300)
+    video_content_type : varchar(50)
+    video_size_bytes : bigint
+    video_submitted_at : timestamptz
+    score : integer
+    feedback : varchar(1000)
+    reviewed_at : timestamptz
+  * created_at : timestamptz
+  * updated_at : timestamptz
 }
 entity "<color:#FFFFFF><b>review_deadline_policies</b></color>" as review_deadline_policies #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * plan : varchar(20) <<PK>>
@@ -220,7 +247,7 @@ entity "<color:#FFFFFF><b>disputes</b></color>" as disputes #back:FFFFFF;header:
   * source_reference_id : integer <<UK*>> <<ref>>
     raised_by_user_id : integer <<ref>>
     respondent_user_id : integer <<ref>>
-  * reason : varchar(500)
+  * reason : varchar(1000)
   * status : varchar(20)
     outcome : varchar(20)
     resolution_notes : varchar(2000)
@@ -229,6 +256,8 @@ entity "<color:#FFFFFF><b>disputes</b></color>" as disputes #back:FFFFFF;header:
     assigned_at : timestamptz
   * raised_at : timestamptz
     resolved_at : timestamptz
+    reported_decision : varchar(20)
+    reported_notes : varchar(2000)
 }
 }
 package "Subscription & Billing" {
@@ -272,6 +301,9 @@ users ||..o{ assessment_attempts : "student_id"
 assessment_attempts ||..o| verification_cases : "attempt_id"
 users ||..o{ verification_cases : "student_id / verifier_user_id /\nprevious_verifier_user_id"
 path_nodes ||..o{ verification_cases : "path_node_id"
+certificates ||..o| verification_cases : "certificate_id"
+learning_paths ||..o{ final_demonstrations : "learning_path_id"
+users ||..o{ final_demonstrations : "student_id / verifier_user_id"
 users ||..o| verifier_profiles : "verifier_user_id"
 users ||..o{ review_deadline_policies : "updated_by_user_id"
 users ||..o| verifier_reliabilities : "verifier_user_id"
@@ -280,13 +312,14 @@ users ||..o| wallets : "wallet_owner_id"
 wallets ||--o{ credit_transactions : "wallet_id"
 verification_cases ||..o{ credit_transactions : "related_case_id"
 certificates ||..o| disputes : "source_reference_id\n(source_type = CertificateReview)"
+verification_cases ||..o| disputes : "source_reference_id\n(source_type = UserReport)"
 users ||..o{ disputes : "raised_by / respondent /\nassigned_verifier_user_id"
 users ||..o{ subscriptions : "student_id"
 legend bottom left
   <b>Notación</b>: <b>●</b> NOT NULL · <b><<PK>></b> clave primaria · <b><<FK>></b> FOREIGN KEY física ·
   <b><<ref>></b> referencia por id sin FOREIGN KEY (otro agregado o Bounded Context) · <b><<UK>></b> único (<b>UK*</b> índice único parcial)
   Línea continua: FOREIGN KEY física · Línea discontinua: referencia lógica por id
-  Esquema final de las migraciones Flyway V1–V10 (PostgreSQL). varchar = character varying · timestamptz = timestamp with time zone
+  Esquema de las migraciones Flyway V1–V10, el origen del caso y la demostración final (V14, V20, V21) y las reglas de negocio (V25, V26) (PostgreSQL). varchar = character varying · timestamptz = timestamp with time zone
 endlegend
 
 @enduml

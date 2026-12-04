@@ -6,7 +6,8 @@ skinparam dpi 110
 left to right direction
 
 ' Fuente: SkillSwap-WebServices-Java, reputation. Rango por casos resueltos: Bronce 0-29,
-' Plata 30-99, Oro >= 100. Verificador senior: rango Oro y confiabilidad >= 90.
+' Plata 30-99, Oro >= 100. Verificador senior: confiabilidad >= 90 y (rango Oro o fundador).
+' Cada sanción resta 25 a la confiabilidad (ReputationContextFacade.applySanction, en la misma transacción que la resolución de un reporte Sanctioned).
 !startsub BODY
 package "Reputation" {
     class VerifierReliability <<Aggregate Root>> {
@@ -22,6 +23,7 @@ package "Reputation" {
         +recordOverturn(calculator: VerifierReliabilityCalculator): VerifierReliability
         +applySanction(calculator: VerifierReliabilityCalculator): VerifierReliability
         +recordMissedDeadline(calculator: VerifierReliabilityCalculator): VerifierReliability
+        +isSeniorVerifier(founder: boolean): boolean
     }
 
     class StudentEmployabilityScore <<Aggregate Root>> {
@@ -50,7 +52,7 @@ package "Reputation" {
 
     class SeniorVerifierPolicy <<Domain Service>> {
         +{static} MIN_RELIABILITY: int = 90
-        +{static} isSenior(resolvedCasesCount: int, reliability: ReliabilityScore): boolean
+        +{static} isSenior(resolvedCasesCount: int, reliability: ReliabilityScore, founder: boolean): boolean
     }
 
     interface VerifierReliabilityCalculator <<Domain Service>> {
