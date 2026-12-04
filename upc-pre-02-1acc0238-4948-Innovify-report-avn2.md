@@ -3695,7 +3695,7 @@ El modelado de base de datos de Learning Path Engine pertenece a las tablas `lea
 
 #### 2.6.4.1. Domain Layer
 
-La capa de dominio de Assessment & Peer Review concentra las reglas de negocio de la ejecución de la evaluación generada por la IA, y la asignación y resolución de un Verificador cuando dicha evaluación no es aprobada, sin depender de ninguna sesión de comunicación en tiempo real entre los participantes. En esta versión, un Estudiante se habilita como Verificador de una habilidad al completar el nodo correspondiente de su ruta, y cada intento no aprobado abre un caso de verificación mientras el Estudiante tenga escalamientos disponibles en el mes según su plan; no existe un examen de ingreso ni un límite de intentos por nodo.
+La capa de dominio de Assessment & Peer Review concentra las reglas de negocio de la ejecución de la evaluación generada por la IA, y la asignación y resolución de un Verificador cuando dicha evaluación no es aprobada, sin depender de ninguna sesión de comunicación en tiempo real entre los participantes. En el diseño final, un Estudiante se habilita como Verificador al completar toda su ruta y aprobar la demostración final con 70 o más, con lo que queda habilitado en todas las habilidades de esa ruta; completar un nodo o aprobar un quiz no habilita, y no existe un examen de ingreso. Los Verificadores fundadores los registra Innovify una sola vez, directamente en la base de datos. Cada intento no aprobado abre un caso de verificación mientras el Estudiante tenga escalamientos disponibles en el mes según su plan; los intentos de quiz no tienen límite, pero tras reprobar el Estudiante espera 24 horas (plan gratuito) o 4 horas (plan mensual) antes del siguiente intento en ese nodo. Un certificado de riesgo medio vinculado a un nodo también abre un caso, de tipo certificado, que no consume un escalamiento.
 
 **1. Aggregate Root: AssessmentAttempt**
 
@@ -3715,7 +3715,7 @@ Atributos
 
 Métodos
 
-- `AssessmentAttempt(blueprintId, studentId, selectedAnswers, blueprintQuestions)` (Constructor): Calcula el `score` comparando `selectedAnswers` contra `correctAnswer` de cada pregunta del blueprint, y determina `passed` cuando el puntaje alcanza 4 de 5 (umbral fijo del dominio, sin configuración por habilidad).
+- `AssessmentAttempt(blueprintId, studentId, selectedAnswers, blueprintQuestions)` (Constructor): Calcula el `score` comparando `selectedAnswers` contra `correctAnswer` de cada pregunta del blueprint, y determina `passed` cuando el puntaje alcanza 4 de 5 (umbral fijo del dominio, sin configuración por habilidad). Antes de registrarlo, se exige que haya pasado la espera desde el último intento reprobado en ese nodo (24 horas en el plan gratuito y 4 horas en el plan mensual); si no, el intento se rechaza con `409 QuizRetryNotYetAllowed` y `retryAt`.
 
 **2. Value Object: Score**
 
@@ -3728,7 +3728,7 @@ Atributos
 
 **3. Aggregate Root: VerifierProfile**
 
-Descripción: El agregado `VerifierProfile` representa la elegibilidad de un usuario `Student` (que ya completó el nodo correspondiente de su propia ruta) para revisar casos de otros estudiantes en esa misma habilidad.
+Descripción: El agregado `VerifierProfile` representa la elegibilidad de un usuario `Student` para revisar casos de otros estudiantes en las habilidades de su perfil. Se crea al aprobarse la demostración final de su ruta, con todas las habilidades de esa ruta, o, para los Verificadores fundadores, una sola vez directamente en la base de datos.
 
 Atributos
 
@@ -3738,15 +3738,16 @@ Atributos
 | verifierUserId | int | Referencia al usuario `Student` (Identity & Access) que posee este perfil. Único. |
 | skillTags | List\<String\> | Habilidades que el Verificador está habilitado para revisar, en el orden en que las fue habilitando. |
 | available | boolean | Indica si el Verificador puede recibir nuevos casos asignados. |
-| verified | boolean | Indica si el perfil se mantiene habilitado. Un perfil revocado (`false`) no puede reactivarse habilitando una nueva habilidad. |
+| verified | boolean | Indica si el perfil se mantiene habilitado. Un perfil revocado (`false`) no se modifica al aprobarse otra demostración final. |
+| founder | boolean | Indica si es un Verificador fundador, registrado por Innovify al lanzar la plataforma (falso por defecto). Un fundador es senior mientras mantenga una confiabilidad de 90 o más. |
 | rating | double | Confiabilidad del Verificador (0 a 100), escrita exclusivamente por Reputation vía facade. |
 | reviewCount | int | Cantidad de casos resueltos, incrementado por este mismo Bounded Context al resolver un caso. |
 | createdAt | timestamp | Fecha de creación del perfil. |
 
 Métodos
 
-- `VerifierProfile(verifierUserId, skillTag)` (Constructor): Crea el perfil en estado `available` y `verified`, exigiendo que el estudiante tenga ese nodo de habilidad ya `COMPLETED` en su ruta.
-- `AddSkill(String skillTag)`: Agrega una nueva habilidad habilitada para revisar, cuando el estudiante certifica un nodo adicional. Si el perfil no existe aún, esta operación lo crea (primera llamada → `201`; llamadas siguientes → `200`).
+- `VerifierProfile(verifierUserId, skillTag)` (Constructor): Crea el perfil en estado `available` y `verified` cuando se aprueba la demostración final de la ruta del estudiante; no existe un endpoint para que el estudiante lo cree.
+- `AddSkill(String skillTag)`: Agrega una habilidad habilitada para revisar. Al aprobarse una demostración final, se agregan todas las habilidades de la ruta que el perfil aún no tenía; un perfil revocado se deja como está.
 - `SetAvailability(boolean available)`: Actualiza si el Verificador puede recibir nuevos casos.
 - `IncrementReviewCount()`: Incrementa el conteo de casos resueltos. Lo invoca este mismo Bounded Context al resolver un `VerificationCase`.
 - `UpdateRating(double rating)`: Sincroniza la confiabilidad calculada por Reputation, vía `VerifierProfileContextFacade`.
@@ -3754,7 +3755,7 @@ Métodos
 
 **4. Aggregate Root: VerificationCase**
 
-Descripción: El agregado `VerificationCase` representa el caso abierto cuando un `AssessmentAttempt` no alcanza el umbral de aprobación, gobernando su asignación a un Verificador disponible y la resolución con rúbrica estructurada.
+Descripción: El agregado `VerificationCase` representa el caso abierto cuando un `AssessmentAttempt` no alcanza el umbral de aprobación o cuando el Estudiante vincula a un nodo un certificado de riesgo medio, gobernando su asignación a un Verificador disponible y su resolución. La rúbrica de 4 niveles por criterio es una guía: la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente, pero decide el Verificador.
 
 Atributos
 
@@ -3766,7 +3767,7 @@ Atributos
 | verifierUserId | int (nullable) | Verificador asignado, nulo hasta la asignación o si no hay candidatos disponibles. |
 | pathNodeId | int | Nodo de la ruta (Learning Path Engine) al que corresponde el caso. |
 | skillTag | string | Habilidad en evaluación. |
-| caseType | enum | Tipo de caso, según la evaluación del nodo que lo originó: `QUIZ` o `MINI_PROJECT`. Determina cuántos SkillCredits recibe el Verificador al resolverlo (25 o 40). |
+| caseType | enum | Tipo de caso, según lo que lo originó: `QUIZ`, `MINI_PROJECT` o `CERTIFICATE` (certificado de riesgo medio, cuya evidencia es el archivo del certificado). Determina cuántos SkillCredits recibe el Verificador al resolverlo (25, 40 o 25). |
 | status | CaseStatus (VO) | Estado actual del caso. |
 | decision | ReviewDecision (VO, nullable) | Resultado de la revisión, nulo hasta resolverse. |
 | rubricNotes | string (nullable, 1-2000 caracteres) | Observaciones del Verificador al resolver el caso; obligatorias al resolver. |
@@ -3781,10 +3782,11 @@ Atributos
 
 Métodos
 
-- `VerificationCase(attemptId, studentId, pathNodeId, skillTag, caseType, reviewDeadline)` (Constructor): Crea el caso en estado `PENDING`, inmediatamente después de un `AssessmentAttempt` fallido, y calcula `reviewDueAt` a partir del `ReviewDeadline` del plan. Solo se acepta un caso abierto por estudiante y nodo (`409 OpenCaseAlreadyExists` si ya existe uno sin resolver).
+- `VerificationCase(attemptId, studentId, pathNodeId, skillTag, caseType, reviewDeadline)` (Constructor): Crea el caso en estado `PENDING`, inmediatamente después de un `AssessmentAttempt` fallido o al vincular a un nodo un certificado de riesgo medio (este último no consume un escalamiento del mes), y calcula `reviewDueAt` a partir del `ReviewDeadline` del plan. Solo se acepta un caso abierto por estudiante y nodo (`409 OpenCaseAlreadyExists` si ya existe uno sin resolver).
 - `assignVerifier(int verifierUserId)`: Asigna un Verificador disponible, transiciona el estado a `ASSIGNED` y registra `assignedAt`. Sin candidatos disponibles, el caso permanece `PENDING`.
 - `attachEvidence(String url)`: Registra o reemplaza la URL de evidencia aportada por el estudiante. Solo el estudiante dueño puede invocarlo, y solo mientras el caso siga abierto.
-- `resolve(ReviewDecision decision, String rubricNotes)`: Registra la decisión del Verificador asignado, transiciona el estado a `RESOLVED` y registra `resolvedAt`. Solo el Verificador asignado puede resolverlo.
+- `resolve(ReviewDecision decision, String rubricNotes)`: Registra la decisión del Verificador asignado, con notas obligatorias, transiciona el estado a `RESOLVED` y registra `resolvedAt`. Solo el Verificador asignado puede resolverlo. En un caso de tipo `CERTIFICATE`, aprobar marca el certificado como verificado y completa el nodo; rechazar lo marca como rechazado.
+- Reporte de la decisión: el Estudiante dueño de un caso `RESOLVED` puede reportarlo una sola vez, con un motivo de 1 a 1000 caracteres; el reporte abre en Moderation & Disputes una disputa `USER_REPORT` contra el Verificador que decidió (`409` si el caso no está resuelto o ya fue reportado; `403` si no es el dueño).
 - `isOverdue(Instant now)`: Indica si el caso asignado superó su `reviewDueAt` sin resolverse.
 - `recordMissedDeadline(Instant now)`: Registra el incumplimiento del plazo una sola vez por asignación.
 - `reassignAfterMissedDeadline(int newVerifierUserId, ReviewDeadline deadline, Instant now)`: Asigna el caso vencido a otro Verificador con el mismo plazo, contado desde la reasignación, e incrementa `reassignmentCount`.
@@ -3805,7 +3807,47 @@ Atributos
 |---|---|---|
 | value | enum | `APPROVED`, `REJECTED`. |
 
-**7. Aggregate Root: ReviewDeadlinePolicy**
+**7. Aggregate Root: FinalDemonstration**
+
+Descripción: El agregado `FinalDemonstration` representa la prueba integral y asíncrona que el Estudiante inicia al completar su ruta. Al iniciarla, el Estudiante ve el enunciado y empieza a correr el plazo de entrega: 3 días para el proyecto avanzado y 24 horas para el examen supervisado. No hay horarios ni sesiones en vivo: el Verificador asignado revisa el video cuando lo recibe.
+
+Atributos
+
+| Atributo | Tipo | Descripción |
+|---|---|---|
+| id | int | Identificador único de la demostración (autogenerado). |
+| studentId | int | Estudiante que inicia la demostración. |
+| learningPathId | int | Ruta completada que la demostración certifica. |
+| skillTag | string | Habilidad de la ruta en la que está habilitado el Verificador asignado. |
+| verifierUserId | int | Verificador asignado: el habilitado en alguna habilidad de la ruta, disponible y con menos carga; nunca el propio Estudiante. |
+| modality | DemonstrationModality (VO) | `AdvancedProject` (plazo de 3 días) o `SupervisedExam` (plazo de 24 horas). |
+| startedAt | timestamp | Momento en que el Estudiante presionó «Iniciar». |
+| dueAt | timestamp | Plazo de entrega del video: `startedAt` más el plazo de la modalidad. |
+| instructions | string | Enunciado fijo de la modalidad, construido a partir de las habilidades de la ruta, sin IA. |
+| status | DemonstrationStatus (VO) | Estado actual de la demostración. |
+| videoSubmittedAt | timestamp (nullable) | Momento en que el Estudiante subió el video (hasta 25 MB). |
+| score | int (nullable) | Puntaje de 0 a 100 que registra el Verificador; con 70 o más se aprueba. |
+| feedback | string (nullable, hasta 1000 caracteres) | Comentario del Verificador, obligatorio si rechaza. |
+| reviewedAt | timestamp (nullable) | Momento de la revisión. |
+
+Métodos
+
+- `FinalDemonstration(studentId, learningPathId, skillTag, verifierUserId, modality, startedAt, instructions)` (Constructor): Inicia la demostración en el momento en que el Estudiante presiona «Iniciar» y fija `dueAt` según la modalidad. Exige que la ruta esté completada y que el Verificador no sea el propio Estudiante.
+- `attachVideo(...)`: Registra el video solo mientras el momento actual no supere `dueAt`; después, el video se rechaza.
+- `expire(Instant now)`: Marca la demostración como vencida (`Expired`) cuando el plazo pasa sin video. El proceso periódico de 15 minutos o la consulta de la demostración la aplican; el Estudiante puede iniciar otra.
+- `cancel()`: Cancela la demostración mientras no se haya enviado el video.
+- `review(int score, String feedback)`: Registra el puntaje del Verificador asignado y la aprueba con 70 o más o la rechaza, con comentario obligatorio. La aprobación publica `FinalDemonstrationReviewed` con el resultado aprobado, que certifica la ruta y habilita al Estudiante como Verificador en todas las habilidades de esa ruta.
+
+**8. Value Objects: DemonstrationModality y DemonstrationStatus**
+
+Atributos
+
+| Atributo | Tipo | Descripción |
+|---|---|---|
+| DemonstrationModality.value | enum | `ADVANCED_PROJECT` (3 días), `SUPERVISED_EXAM` (24 horas). |
+| DemonstrationStatus.value | enum | `SCHEDULED` (iniciada y en espera del video), `VIDEO_SUBMITTED`, `APPROVED`, `REJECTED`, `CANCELLED`, `EXPIRED`. |
+
+**9. Aggregate Root: ReviewDeadlinePolicy**
 
 Descripción: Representa el plazo de revisión que un Verificador senior define para un plan y que se aplica a los casos abiertos desde ese momento. Sin una política definida, cada plan conserva su plazo por defecto.
 
@@ -3823,7 +3865,7 @@ Métodos
 - `ReviewDeadlinePolicy(plan, deadline, definedByUserId)` (Constructor) y `define(deadline, definedByUserId)`: Registran o actualizan el plazo del plan, validando que no supere el máximo permitido (`isValidFor`).
 - `defaultFor(String plan)`: Retorna el plazo por defecto del plan (48 horas o 5 días hábiles).
 
-**8. Domain Service: VerifierMatcher**
+**10. Domain Service: VerifierMatcher**
 
 Descripción: Encapsula el algoritmo de asignación de un Verificador disponible a un `VerificationCase`: el Estudiante no elige a su revisor, sino que el sistema lo asigna automáticamente.
 
@@ -3831,24 +3873,25 @@ Métodos
 
 - `findAvailableVerifier(String skillTag, int excludedStudentId, List<VerifierProfile> candidates)`: Filtra candidatos disponibles y verificados con el `skillTag` requerido, **excluyendo siempre al propio estudiante** que generó el caso (aunque tenga el perfil habilitado). Elige al candidato con **menos casos abiertos** en ese momento; en caso de empate, desempata por el `verifierUserId` menor (criterio determinístico). Retorna nulo si no hay candidatos, dejando el caso en `PENDING`.
 
-**9. Application Service: CaseAssignmentService**
+**11. Application Service: CaseAssignmentService**
 
 Descripción: Servicio interno de la Application Layer (`application/internal`) que orquesta la asignación inicial de un caso recién abierto, la reasignación de casos que quedaron `PENDING` sin Verificador disponible, activándose cuando un Verificador cambia su disponibilidad o habilita una nueva habilidad, y la reasignación de los casos vencidos al Verificador habilitado menos cargado, excluyendo al estudiante, al Verificador que incumplió y al que resolvió el caso antes de una apelación.
 
-**10. Domain Event: VerificationCaseDeadlineMissed**
+**12. Domain Events: VerificationCaseDeadlineMissed y FinalDemonstrationReviewed**
 
-Descripción: Se publica una sola vez por asignación cuando el Verificador asignado no resuelve el caso dentro del plazo; Reputation lo consume para descontar 5 puntos de su confiabilidad.
+Descripción: `VerificationCaseDeadlineMissed` se publica una sola vez por asignación cuando el Verificador asignado no resuelve el caso dentro del plazo; Reputation lo consume para descontar 5 puntos de su confiabilidad. `FinalDemonstrationReviewed` se publica cuando el Verificador califica una demostración final; si está aprobada (70 o más), Learning Path Engine emite la certificación de la ruta, este mismo contexto crea el `VerifierProfile` del Estudiante o le agrega las habilidades de la ruta, y le asigna de inmediato los casos pendientes de esas habilidades, y Recognition & Incentives acredita 40 SkillCredits al Verificador que la revisó.
 
-**11. Repository: AssessmentAttemptRepository, VerifierProfileRepository, VerificationCaseRepository, ReviewDeadlinePolicyRepository**
+**13. Repository: AssessmentAttemptRepository, VerifierProfileRepository, VerificationCaseRepository, FinalDemonstrationRepository, ReviewDeadlinePolicyRepository**
 
 Métodos
 
 - `findById(int id)`, `save(AssessmentAttempt attempt)` (AssessmentAttemptRepository).
 - `findByVerifierUserId(int verifierUserId)`, `findAvailableBySkillTag(String skillTag)`, `save(VerifierProfile profile)` (VerifierProfileRepository).
 - `findById(int id)`, `findByVerifierUserId(int verifierUserId)`, `findOpenByStudentAndNode(int studentId, int pathNodeId)`, `findOverdueAssignedIds(Instant now)` y `save(VerificationCase verificationCase)` (VerificationCaseRepository).
+- `findById(int id)`, `findByStudentId(int studentId)`, `findByVerifierUserId(int verifierUserId)` y `save(FinalDemonstration demonstration)` (FinalDemonstrationRepository).
 - `findByPlan(String plan)` y `save(ReviewDeadlinePolicy policy)` (ReviewDeadlinePolicyRepository).
 
-En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer Review, `AssessmentAttempt` centraliza el cálculo del puntaje sobre el blueprint generado por Learning Path Engine, mientras que `VerificationCase` gobierna el flujo de escalamiento hacia un humano cuando dicho intento no es aprobado, apoyándose en `VerifierMatcher` para la asignación algorítmica — que excluye siempre al propio estudiante y desempata de forma determinística — de un `VerifierProfile` disponible, sin recurrir a ninguna sesión de comunicación en tiempo real ni a la subida de archivos.
+En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer Review, `AssessmentAttempt` centraliza el cálculo del puntaje sobre el blueprint generado por Learning Path Engine, mientras que `VerificationCase` gobierna el flujo de escalamiento hacia un humano cuando dicho intento no es aprobado o un certificado tiene riesgo medio, y `FinalDemonstration` gobierna la demostración final con su plazo de entrega, apoyándose en `VerifierMatcher` para la asignación algorítmica — que excluye siempre al propio estudiante y desempata de forma determinística — de un `VerifierProfile` disponible, sin recurrir a ninguna sesión de comunicación en tiempo real ni a la subida de archivos.
 
 #### 2.6.4.2. Interface Layer
 
@@ -3861,7 +3904,9 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | VerificationCaseResource | DTO de salida que representa un caso con su estado, decisión, rúbrica y evidencia. Al consultar el detalle, incluye además el intento asociado y las preguntas falladas con la respuesta elegida por el estudiante (sin exponer la respuesta correcta). |
 | ResolveCaseResource | DTO de entrada con la decisión (`Approved`/`Rejected`) y las notas de rúbrica (obligatorias). |
 | AttachEvidenceResource | DTO de entrada con la URL de evidencia adjunta por el estudiante. |
-| CreateVerifierProfileResource | DTO de entrada con el `skillTag` a habilitar. |
+| ReportCaseDecisionResource | DTO de entrada con el motivo (`reason`, de 1 a 1000 caracteres) con el que el Estudiante reporta la decisión de un caso resuelto. |
+| StartFinalDemonstrationResource | DTO de entrada con la ruta completada (`learningPathId`) y la modalidad (`AdvancedProject` o `SupervisedExam`). |
+| FinalDemonstrationResource | DTO de salida con la modalidad, el estado, `startedAt`, `dueAt`, el enunciado (`instructions`), el puntaje y el comentario de una demostración final. |
 | VerifierAvailabilityResource | DTO de entrada para actualizar la disponibilidad del Verificador. |
 | DefineReviewDeadlinesResource | DTO de entrada con el plazo de revisión de cada plan (cantidad y unidad). |
 | ReviewDeadlinePolicyResource | DTO de salida con el plazo vigente de un plan, quién lo definió y cuándo. |
@@ -3870,14 +3915,20 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 
 | Nombre | Método HTTP | Ruta / Resource | Descripción |
 |---|---|---|---|
-| AssessmentAttemptsController | POST | `/api/v1/assessment-attempts` (SubmitAssessmentAttemptResource) | Registra el intento, calcula el puntaje y, si no aprueba, dispara la apertura de un `VerificationCase`. Si el estudiante agotó los escalamientos del mes, el intento igual se registra (`201`) con `planLimitReached` y no se abre caso. Solo `Student`. |
+| AssessmentAttemptsController | POST | `/api/v1/assessment-attempts` (SubmitAssessmentAttemptResource) | Registra el intento, calcula el puntaje y, si no aprueba, dispara la apertura de un `VerificationCase`. Si el estudiante agotó los escalamientos del mes, el intento igual se registra (`201`) con `planLimitReached` y no se abre caso. Durante la espera tras reprobar (24 horas en el plan gratuito, 4 horas en el mensual) responde `409 QuizRetryNotYetAllowed` con `retryAt`. Solo `Student`. |
 | AssessmentAttemptsController | GET | `/api/v1/assessment-attempts/{id}` | Retorna el resultado de un intento. Solo el estudiante dueño. |
 | VerificationCasesController | GET | `/api/v1/verification-cases` | Lista los casos **del Verificador autenticado** (no admite filtrar por otro `verifierId`). |
 | VerificationCasesController | GET | `/api/v1/verification-cases/{id}` | Retorna el detalle de un caso. Estudiante dueño o Verificador asignado. |
 | VerificationCasesController | PUT | `/api/v1/verification-cases/{id}/evidence` (AttachEvidenceResource) | Registra evidencia adicional. Solo el estudiante dueño, y solo con el caso abierto. |
 | VerificationCasesController | PATCH | `/api/v1/verification-cases/{id}/decision` (ResolveCaseResource) | Registra la decisión del Verificador asignado y resuelve el caso. |
-| VerifierProfilesController | POST | `/api/v1/verifier-profiles` (CreateVerifierProfileResource) | Habilita al estudiante como Verificador de una habilidad, o agrega una habilidad a un perfil existente. |
-| VerifierProfilesController | GET | `/api/v1/verifier-profiles/me` | Retorna el perfil de Verificador del usuario autenticado. |
+| VerificationCasesController | POST | `/api/v1/verification-cases/{id}/report` (ReportCaseDecisionResource) | Reporta la decisión de un caso resuelto y abre una disputa `USER_REPORT` contra el Verificador que decidió (US46). Solo el estudiante dueño (`403` si no lo es), una vez por caso y con el caso resuelto (`409` en otro caso). |
+| FinalDemonstrationsController | POST | `/api/v1/final-demonstrations` (StartFinalDemonstrationResource) | Inicia la demostración final de una ruta completada en ese momento: fija `startedAt` y `dueAt` (3 días o 24 horas, según la modalidad), retorna el enunciado y asigna al Verificador. Solo el estudiante dueño de la ruta. |
+| FinalDemonstrationsController | GET | `/api/v1/final-demonstrations/me` · `/assigned` · `/{id}` | Retornan las demostraciones del Estudiante, las asignadas al Verificador o el detalle de una; una demostración cuyo plazo venció sin video se muestra como `Expired`. |
+| FinalDemonstrationsController | PATCH | `/api/v1/final-demonstrations/{id}/cancel` | Cancela la demostración mientras no se haya enviado el video. Solo el estudiante dueño. |
+| FinalDemonstrationsController | POST | `/api/v1/final-demonstrations/{id}/video` (multipart) | Sube el video (hasta 25 MB) solo mientras no venza `dueAt`. Solo el estudiante dueño. |
+| FinalDemonstrationsController | GET | `/api/v1/final-demonstrations/{id}/video` | Retorna el enlace temporal del video. Estudiante dueño o Verificador asignado. |
+| FinalDemonstrationsController | PATCH | `/api/v1/final-demonstrations/{id}/review` | Registra el puntaje (0 a 100; 70 o más aprueba) y el comentario, obligatorio si rechaza. Solo el Verificador asignado. |
+| VerifierProfilesController | GET | `/api/v1/verifier-profiles/me` | Retorna el perfil de Verificador del usuario autenticado, incluido si es fundador (`founder`). El perfil no se crea por un endpoint: se crea al aprobarse la demostración final. |
 | VerifierProfilesController | PATCH | `/api/v1/verifier-profiles/me/availability` (VerifierAvailabilityResource) | Actualiza la disponibilidad del propio Verificador. |
 | ReviewDeadlinePoliciesController | GET | `/api/v1/review-deadline-policies` | Retorna el plazo de revisión vigente de cada plan a cualquier usuario autenticado. |
 | ReviewDeadlinePoliciesController | PUT | `/api/v1/review-deadline-policies` (DefineReviewDeadlinesResource) | Define el plazo de revisión de cada plan, aplicado a los casos abiertos desde ese momento: hasta 48 horas en el plan mensual y hasta 5 días hábiles en el plan gratuito (`400` fuera de rango, `403` si no es un Verificador senior). |
@@ -3893,7 +3944,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 
 **Errores (`AssessmentError`)**
 
-`InvalidAnswers`, `InvalidEvidenceUrl`, `InvalidSkillTag`, `InvalidDecision`, `InvalidAvailability`, `RubricNotesRequired`, `RubricNotesTooLong` (400) · `NotBlueprintOwner`, `NotAttemptOwner`, `NotCaseOwner`, `NotAssignedVerifier`, `NotAVerifier` (403) · `BlueprintNotFound`, `AttemptNotFound`, `CaseNotFound`, `VerifierProfileNotFound` (404) · `BlueprintOutdated`, `AttemptAlreadySubmitted`, `NodeNotAvailable`, `OpenCaseAlreadyExists`, `CaseAlreadyResolved`, `SkillNotCompleted`, `VerifierSkillAlreadyEnabled` (409) · `DatabaseError`, `InternalServerError` (500).
+`InvalidAnswers`, `InvalidEvidenceUrl`, `InvalidSkillTag`, `InvalidDecision`, `InvalidAvailability`, `RubricNotesRequired`, `RubricNotesTooLong` (400) · `NotBlueprintOwner`, `NotAttemptOwner`, `NotCaseOwner`, `NotAssignedVerifier`, `NotAVerifier` (403) · `BlueprintNotFound`, `AttemptNotFound`, `CaseNotFound`, `VerifierProfileNotFound` (404) · `BlueprintOutdated`, `AttemptAlreadySubmitted`, `NodeNotAvailable`, `OpenCaseAlreadyExists`, `CaseAlreadyResolved`, `QuizRetryNotYetAllowed` (409) · `DatabaseError`, `InternalServerError` (500).
 
 #### 2.6.4.3. Application Layer
 
@@ -3901,11 +3952,14 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
-| SubmitAssessmentAttemptCommandHandler | Procesa el envío de respuestas del estudiante. | Exige que el `blueprintId` sea el más reciente del nodo y que el nodo siga disponible. Solicita a Learning Path Engine (vía `LearningPathContextFacade`) el blueprint con `correctAnswer` incluido, instancia `AssessmentAttempt` y lo persiste. Si `passed` es verdadero, completa el nodo vía la misma facade y publica el evento `AssessmentAttemptPassed`. Si es falso, cuenta los casos que el estudiante abrió en el mes calendario en curso (hora de Lima) y los compara con el cupo del plan vigente, obtenido con `SubscriptionContextFacade.getPlanLimits(studentId)`, bajo un bloqueo `pg_advisory_xact_lock` por estudiante; si quedan escalamientos, delega en `OpenVerificationCaseCommandHandler`, y si no, registra el intento sin abrir caso y retorna `planLimitReached`. El cupo se compara siempre con el plan actual: tras volver al plan gratuito, los casos ya abiertos en el mes cuentan contra el límite de 3. |
-| OpenVerificationCaseCommandHandler | Abre y asigna un nuevo caso tras un intento fallido. | Instancia `VerificationCase` con `caseType = QUIZ` y el `reviewDueAt` del plan vigente, invoca `CaseAssignmentService` (que usa `VerifierMatcher.findAvailableVerifier()` excluyendo al propio estudiante) y persiste el caso, asignado o `PENDING` según haya candidatos. |
+| SubmitAssessmentAttemptCommandHandler | Procesa el envío de respuestas del estudiante. | Exige que el `blueprintId` sea el más reciente del nodo, que el nodo siga disponible y que haya pasado la espera tras el último intento reprobado en ese nodo (24 horas en el plan gratuito y 4 horas en el mensual; si no, `409 QuizRetryNotYetAllowed` con `retryAt`). Solicita a Learning Path Engine (vía `LearningPathContextFacade`) el blueprint con `correctAnswer` incluido, instancia `AssessmentAttempt` y lo persiste. Si `passed` es verdadero, completa el nodo vía la misma facade y publica el evento `AssessmentAttemptPassed`. Si es falso, cuenta los casos que el estudiante abrió en el mes calendario en curso (hora de Lima) y los compara con el cupo del plan vigente, obtenido con `SubscriptionContextFacade.getPlanLimits(studentId)`, bajo un bloqueo `pg_advisory_xact_lock` por estudiante; si quedan escalamientos, delega en `OpenVerificationCaseCommandHandler`, y si no, registra el intento sin abrir caso y retorna `planLimitReached`. El cupo se compara siempre con el plan actual: tras volver al plan gratuito, los casos ya abiertos en el mes cuentan contra el límite de 3. |
+| OpenVerificationCaseCommandHandler | Abre y asigna un nuevo caso tras un intento fallido o al vincular a un nodo un certificado de riesgo medio (`caseType = CERTIFICATE`, sin consumir un escalamiento). | Instancia `VerificationCase` con el `caseType` que corresponde (`QUIZ` en un intento de quiz) y el `reviewDueAt` del plan vigente, invoca `CaseAssignmentService` (que usa `VerifierMatcher.findAvailableVerifier()` excluyendo al propio estudiante) y persiste el caso, asignado o `PENDING` según haya candidatos. |
 | AttachEvidenceCommandHandler | Procesa la evidencia adicional del estudiante. | Recupera el `VerificationCase`, valida que el estudiante sea el dueño y que el caso siga abierto, invoca `attachEvidence()` y lo persiste. |
 | ResolveVerificationCaseCommandHandler | Procesa la decisión del Verificador asignado. | Recupera el caso, valida que el Verificador autenticado sea el asignado, invoca `resolve()` e `IncrementReviewCount()` sobre el `VerifierProfile`. Publica el evento `VerificationCaseResolved` (consumido por Reputation y Recognition & Incentives con independencia del resultado). Si la decisión es `Approved`, además completa el nodo vía `LearningPathContextFacade`. |
-| CreateOrUpdateVerifierProfileCommandHandler | Procesa la habilitación como Verificador. | Exige que el nodo de esa habilidad esté `COMPLETED` en la ruta del estudiante. Crea el perfil (`201`) o agrega la habilidad a uno existente (`200`); un perfil revocado no se reactiva por este camino. |
+| EnableVerifierOnFinalDemonstrationApprovedEventHandler | Procesa la habilitación como Verificador. | Reacciona a `FinalDemonstrationReviewed` cuando la demostración está aprobada (70 o más): crea el `VerifierProfile` del estudiante con todas las habilidades de la ruta o agrega las que faltan a uno existente, y asigna de inmediato los casos pendientes de esas habilidades. Un perfil revocado se deja como está. Completar un nodo o aprobar un quiz no habilita. |
+| ReportCaseDecisionCommandHandler | Procesa el reporte de una decisión (US46). | Valida que el estudiante sea el dueño del caso, que el caso esté resuelto y que no se haya reportado antes, y abre en Moderation & Disputes una disputa `USER_REPORT` contra el Verificador que decidió. |
+| StartFinalDemonstrationCommandHandler | Procesa el inicio de la demostración final. | Exige que la ruta esté completada y que no haya otra demostración en curso, construye el enunciado fijo de la modalidad a partir de las habilidades de la ruta, fija `dueAt` y asigna al Verificador habilitado en alguna habilidad de la ruta, disponible y con menos carga. |
+| SubmitDemonstrationVideoCommandHandler / ReviewFinalDemonstrationCommandHandler | Procesan el video y la revisión de la demostración final. | Aceptan el video solo hasta `dueAt` y registran el puntaje del Verificador asignado; publican `FinalDemonstrationReviewed`. |
 | UpdateVerifierAvailabilityCommandHandler | Procesa el cambio de disponibilidad. | Recupera el `VerifierProfile` del usuario autenticado, invoca `SetAvailability()` y lo persiste; dispara `CaseAssignmentService` para reasignar casos `PENDING` compatibles. |
 | GetVerificationCaseQueryHandler / GetAssessmentAttemptQueryHandler / ListCasesByVerifierQueryHandler | Recuperan el detalle o listado solicitado. | Consultan el repositorio correspondiente, filtrando siempre por el usuario del token. |
 | DefineReviewDeadlinesCommandHandler | Procesa la definición del plazo de revisión por plan. | Verifica mediante `ReputationContextFacade.isSeniorVerifier()` que el usuario sea un Verificador senior (perfil habilitado, rango Oro y confiabilidad de al menos 90), valida el rango de cada plazo y persiste las `ReviewDeadlinePolicy`. `ReviewDeadlineResolver` aplica el plazo vigente al abrir cada caso. |
@@ -3936,8 +3990,9 @@ En la Application Layer de Assessment & Peer Review, `SubmitAssessmentAttemptCom
 | Nombre | Descripción |
 |---|---|
 | OverdueCaseReassignmentScheduler | Busca periódicamente (cada `REVIEW_DEADLINE_CHECK_INTERVAL`, 15 minutos por defecto) los casos asignados cuyo `reviewDueAt` venció y envía su reasignación. |
+| FinalDemonstrationExpiryScheduler | Con el mismo intervalo, marca como `Expired` las demostraciones finales cuyo `dueAt` venció sin video. |
 
-Este Bounded Context no integra ningún servicio de almacenamiento de archivos: la evidencia del estudiante es una URL externa que el propio dominio valida como texto (`evidenceUrl`), sin que el backend descargue, almacene o procese ningún archivo — a diferencia de Credential Verification, que sí integra Cloudinary para los certificados.
+Los casos de verificación no integran ningún servicio de almacenamiento de archivos: la evidencia del estudiante es una URL externa que el propio dominio valida como texto (`evidenceUrl`), sin que el backend descargue, almacene o procese ningún archivo — a diferencia de Credential Verification, que sí integra Cloudinary para los certificados. Los videos de la demostración final, en cambio, se almacenan mediante la fachada de almacenamiento de archivos de Credential Verification (`FileStorageContextFacade`).
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -3979,7 +4034,7 @@ El modelado de clases de Assessment & Peer Review pertenece a los agregados raí
 
 *Nota.* Diagrama elaborado en PlantUML a partir de las migraciones Flyway V1–V10. Elaboración propia.
 
-El modelado de base de datos de Assessment & Peer Review pertenece a las tablas `assessment_attempts`, `verifier_profiles`, `verification_cases` y `review_deadline_policies`, debido a que estas tablas persisten de forma independiente los agregados raíz del Bounded Context. `assessment_attempts` guarda el `score` como texto (`"aciertos/total"`, ej. `"4/5"`) en una sola columna, con índice único en `blueprint_id`. `verification_cases` lleva un índice único **parcial** sobre `(student_id, path_node_id)` que solo aplica mientras `status <> 'Resolved'` — este índice es el que materializa la regla de negocio de un único caso abierto por estudiante y nodo. La tabla guarda además `case_type` (`Quiz` o `MiniProject`), `review_due_at`, el plazo con el que se abrió el caso (`review_deadline_amount` y `review_deadline_unit`), `deadline_missed_at` y `reassignment_count`; el índice `ix_verification_cases_student_id_opened_at` permite contar los casos que un estudiante abrió en el mes y el índice parcial `ix_verification_cases_assigned_review_due_at` permite encontrar los casos asignados vencidos. La tabla `review_deadline_policies` (migración V10) guarda el plazo definido por un Verificador senior para cada plan. Se destaca el campo `evidence_url`, que reemplaza por completo la infraestructura de chat en tiempo real del modelo de tutorías original, sin requerir integración con ningún servicio de almacenamiento de archivos.
+El modelado de base de datos de Assessment & Peer Review pertenece a las tablas `assessment_attempts`, `verifier_profiles`, `verification_cases` y `review_deadline_policies`, debido a que estas tablas persisten de forma independiente los agregados raíz del Bounded Context. `assessment_attempts` guarda el `score` como texto (`"aciertos/total"`, ej. `"4/5"`) en una sola columna, con índice único en `blueprint_id`. `verification_cases` lleva un índice único **parcial** sobre `(student_id, path_node_id)` que solo aplica mientras `status <> 'Resolved'` — este índice es el que materializa la regla de negocio de un único caso abierto por estudiante y nodo. La tabla guarda además `case_type` (`Quiz` o `MiniProject`), `review_due_at`, el plazo con el que se abrió el caso (`review_deadline_amount` y `review_deadline_unit`), `deadline_missed_at` y `reassignment_count`; el índice `ix_verification_cases_student_id_opened_at` permite contar los casos que un estudiante abrió en el mes y el índice parcial `ix_verification_cases_assigned_review_due_at` permite encontrar los casos asignados vencidos. La tabla `review_deadline_policies` (migración V10) guarda el plazo definido por un Verificador senior para cada plan. Con las reglas finales de negocio, `verifier_profiles` incorpora la columna `founder` (booleano, falso por defecto), que marca a los Verificadores fundadores registrados una sola vez por Innovify, y `case_type` admite además `Certificate`; el diagrama de la figura corresponde a las migraciones V1–V10. Se destaca el campo `evidence_url`, que reemplaza por completo la infraestructura de chat en tiempo real del modelo de tutorías original, sin requerir integración con ningún servicio de almacenamiento de archivos.
 
 
 ---
