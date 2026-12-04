@@ -12,7 +12,7 @@ Container_Boundary(recognitionBC, "Recognition & Incentives Bounded Context") {
     Component(creditTransactionsController, "CreditTransactionsController", "Java Class", "POST /redeem: canjear un beneficio")
     Component(walletCommandService, "WalletCommandService", "Java Class", "Crea la wallet, acredita y canjea SkillCredits (no se compran ni se transfieren)")
     Component(walletQueryService, "WalletQueryService", "Java Class", "Consultas")
-    Component(creditRewards, "CreditRewards", "Domain Service", "40 por miniproyecto / 25 por quiz resuelto")
+    Component(creditRewards, "CreditRewards", "Domain Service", "40 por miniproyecto / 25 por quiz o certificado resuelto")
     Component(redemptionPricing, "RedemptionPricing", "Domain Service", "Ruta avanzada 200 / certificado de contribución 120")
     Component(eventHandlers, "CreateWallet / CreditVerifier EventHandlers", "Java Class", "Reaccionan a UserRegistered y VerificationCaseResolved")
     Component(repositories, "Wallet / CreditTransaction Repositories", "Java Interface", "Interfaces de persistencia")

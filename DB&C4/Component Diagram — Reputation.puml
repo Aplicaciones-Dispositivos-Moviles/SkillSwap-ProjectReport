@@ -8,21 +8,23 @@ Container_Ext(mobileApps, "Apps móviles", "Kotlin / Jetpack Compose y Flutter /
 ContainerDb_Ext(mainDB, "SkillSwap Database", "PostgreSQL 16")
 
 Container_Boundary(reputationBC, "Reputation Bounded Context") {
-    Component(reliabilityController, "VerifierReliabilitiesController", "Java Class", "Confiabilidad y rango del Verificador")
+    Component(reliabilityController, "VerifierReliabilitiesController", "Java Class", "Confiabilidad, rango, senior y founder del Verificador")
     Component(employabilityController, "StudentEmployabilityScoresController", "Java Class", "Employability Score del estudiante")
     Component(eventHandlers, "Assessment EventHandlers", "Java Class", "RecordCaseResolution, RecordMissedDeadline y RecordAutomaticApproval")
     Component(reputationCommandService, "ReputationCommandService", "Java Class", "Recalcula confiabilidad y empleabilidad por eventos")
     Component(queryServices, "VerifierReliability / StudentEmployability QueryServices", "Java Class", "Consultas")
     Component(calculators, "VerifierReliabilityCalculator / EmployabilityScoreCalculator", "Domain Service", "Fórmulas de confiabilidad (0–100) y empleabilidad")
-    Component(seniorPolicy, "SeniorVerifierPolicy", "Domain Service", "Senior = rango Oro (≥ 100 casos resueltos) y confiabilidad ≥ 90")
+    Component(seniorPolicy, "SeniorVerifierPolicy", "Domain Service", "Senior = confiabilidad ≥ 90 y (rango Oro, ≥ 100 casos resueltos, o fundador)")
     Component(repositories, "VerifierReliability / StudentEmployabilityScore Repositories", "Java Interface", "Interfaces de persistencia")
-    Component(reputationFacade, "ReputationContextFacade", "Java Class", "isSeniorVerifier / findSeniorVerifiers")
+    Component(reputationFacade, "ReputationContextFacade", "Java Class", "isSeniorVerifier / findSeniorVerifiers (con el flag founder del VerifierProfile)")
+    Component(applySanctionHandler, "ApplySanctionEventHandler", "Java Class", "VerifierSanctioned → ApplySanctionCommand: −25 a la confiabilidad")
 }
 
 Component_Ext(assessmentPublisher, "DomainEventPublisher", "Java Class (Shared)", "Bounded Context: Assessment & Peer Review")
 Component_Ext(verifierFacade, "VerifierProfileContextFacade", "Java Class", "Bounded Context: Assessment & Peer Review")
 Component_Ext(deadlinePolicyService, "ReviewDeadlinePolicyCommandService", "Java Class", "Bounded Context: Assessment & Peer Review")
 Component_Ext(disputeCommandService, "DisputeCommandService", "Java Class", "Bounded Context: Moderation & Disputes")
+Component_Ext(moderationPublisher, "DomainEventPublisher", "Java Class (Shared)", "Bounded Context: Moderation & Disputes")
 
 Rel(mobileApps, reliabilityController, "Request HTTP", "HTTPS/JSON")
 Rel(mobileApps, employabilityController, "Request HTTP", "HTTPS/JSON")
@@ -31,6 +33,8 @@ Rel(employabilityController, queryServices, "Usa")
 
 Rel(assessmentPublisher, eventHandlers, "VerificationCaseResolved, VerificationCaseDeadlineMissed, AssessmentAttemptPassed (tras el commit)")
 Rel(eventHandlers, reputationCommandService, "Registra la resolución, el plazo incumplido o la aprobación automática")
+Rel(moderationPublisher, applySanctionHandler, "VerifierSanctioned (tras el commit)")
+Rel(applySanctionHandler, reputationCommandService, "ApplySanctionCommand")
 Rel(reputationCommandService, calculators, "Recalcula")
 Rel(reputationCommandService, repositories, "Usa")
 Rel(queryServices, repositories, "Usa")
@@ -39,6 +43,7 @@ Rel_U(reputationCommandService, verifierFacade, "Sincronizar el rating (updateRa
 
 Rel(reputationFacade, repositories, "Usa")
 Rel(reputationFacade, seniorPolicy, "Evalúa")
+Rel_U(reputationFacade, verifierFacade, "¿Es fundador? (isFounder / findFounderUserIds)")
 Rel(deadlinePolicyService, reputationFacade, "¿Es Verificador senior?")
 Rel(disputeCommandService, reputationFacade, "Filtrar Verificadores senior disponibles")
 
