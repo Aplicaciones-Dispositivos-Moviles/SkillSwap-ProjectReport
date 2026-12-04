@@ -12,6 +12,7 @@ System_Boundary(skillSwapSystem, "SkillSwap Platform") {
     Container(androidApp, "Android Native Application", "Kotlin / Jetpack Compose", "App móvil nativa para Estudiantes. Ejecuta el OCR (ML Kit) y la biometría en el dispositivo.")
     Container(flutterApp, "Cross-Platform Application", "Flutter / Dart (dirigido a Android)", "App móvil multiplataforma para Verificadores.")
     Container(webApi, "RESTful Web Services", "Java 21 / Spring Boot", "Expone los endpoints del dominio, aplica las reglas de negocio y aloja los ocho Bounded Contexts.")
+    ContainerDb(studentLocalDb, "Base de datos local", "SQLite (SQLiteOpenHelper)", "Base de datos en el dispositivo del Estudiante: ruta y nodos para consulta sin conexión, certificados registrados y respuestas del quiz pendientes de reenvío.")
     ContainerDb(mainDB, "SkillSwap Database", "PostgreSQL 16", "Base de datos única compartida por los ocho Bounded Contexts; esquema versionado con Flyway.")
 }
 
@@ -29,6 +30,7 @@ Rel(student, landingPage, "Visita")
 
 Rel(androidApp, webApi, "Consume la API RESTful (multipart con los campos del OCR)", "HTTPS/JSON")
 Rel(flutterApp, webApi, "Consume la API RESTful", "HTTPS/JSON")
+Rel(androidApp, studentLocalDb, "Lee/Escribe", "SQLite")
 Rel(androidApp, mlKitService, "Lee el certificado (OCR on-device)")
 Rel(androidApp, googlePlayBilling, "Compra el plan mensual (SDK de RevenueCat)")
 

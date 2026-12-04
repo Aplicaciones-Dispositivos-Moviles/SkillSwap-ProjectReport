@@ -7,13 +7,13 @@ AddRelTag("simulated", $lineStyle = DashedLine(), $legendText = "Integración pr
 LAYOUT_WITH_LEGEND()
 
 Deployment_Node(studentDevice, "Dispositivo Android del Estudiante", "Android 10+ (API 29)"){
-    Container(androidApp, "Android Native App v1.5", "Kotlin / Jetpack Compose", "Cliente móvil nativo del Estudiante, con acceso biométrico (BiometricPrompt). Distribuido como APK con GitHub Releases y Firebase App Distribution.")
+    Container(androidApp, "Android Native App v1.6", "Kotlin / Jetpack Compose", "Cliente móvil nativo del Estudiante, con acceso biométrico (BiometricPrompt). Distribuido como APK con GitHub Releases y Firebase App Distribution.")
     Container(mlKitSdk, "ML Kit Text Recognition", "On-device SDK", "Lee institución, curso y fecha del certificado en el dispositivo; la app los envía al backend en el multipart.")
     ContainerDb(studentLocalDb, "Base de datos local", "SQLite (SQLiteOpenHelper)", "Ruta para consulta sin conexión y respuestas del quiz pendientes de reenvío.")
 }
 
 Deployment_Node(verifierDevice, "Dispositivo Android del Verificador", "Android"){
-    Container(flutterApp, "Cross-Platform App v1.0.2", "Flutter / Dart (Android)", "Cliente móvil del Verificador y del Verificador senior, con confirmación biométrica (local_auth). Instalado como APK desde GitHub Releases.")
+    Container(flutterApp, "Cross-Platform App v1.1.0", "Flutter / Dart (Android)", "Cliente móvil del Verificador y del Verificador senior, con confirmación biométrica (local_auth). Instalado como APK desde GitHub Releases.")
 }
 
 Deployment_Node(aws, "Amazon Web Services", "us-east-1 (N. Virginia)"){
