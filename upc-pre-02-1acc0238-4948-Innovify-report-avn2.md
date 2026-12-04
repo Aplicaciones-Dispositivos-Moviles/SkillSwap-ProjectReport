@@ -3163,7 +3163,7 @@ El modelado de base de datos de Identity & Access pertenece a la tabla `users`, 
 
 #### 2.6.2.1. Domain Layer
 
-La capa de dominio de Credential Verification encapsula la lógica de negocio para el registro, extracción de datos y evaluación de riesgo de los certificados subidos por el Estudiante, manteniendo el modelo desacoplado de la tecnología concreta de OCR y de los mecanismos de verificación externos de cada emisor.
+La capa de dominio de Credential Verification encapsula la lógica de negocio para el registro, extracción de datos y evaluación de riesgo de los certificados subidos por el Estudiante, manteniendo el modelo desacoplado de la tecnología concreta de OCR y de los mecanismos de verificación externos de cada emisor. En el diseño final, cada certificado se trata según su nivel de riesgo: el de riesgo bajo se acepta automáticamente, el de riesgo medio lo revisa un Verificador común de la habilidad como un caso de tipo certificado y el de riesgo alto lo revisa un Verificador senior por posible fraude.
 
 **1. Aggregate Root: Certificate**
 
@@ -3198,9 +3198,9 @@ Métodos
 
 - `Certificate(ownerId, fileHash, storageReference)` (Constructor): Registra el documento subido con estado inicial `PENDING`, antes de que se ejecute la extracción OCR.
 - `applyExtractedData(holderName, institutionName, courseName, issueDate, durationHours, certificateNumber, verificationCode, verificationUrl, qrPayload, ocrText)`: Completa el agregado con los datos obtenidos por el servicio de extracción, una vez procesado el documento.
-- `assessRisk(RiskAssessment riskAssessment)`: Asigna el resultado de la evaluación de riesgo y transiciona el estado del certificado: a `SUSPICIOUS` si el nivel es `HIGH_RISK`, o a `UNVERIFIED` si es `LOW_RISK` o `REVIEW` (a la espera de que el nivel `REVIEW` sea tratado manualmente en una futura iteración).
+- `assessRisk(RiskAssessment riskAssessment)`: Asigna el resultado de la evaluación de riesgo y transiciona el estado del certificado: a `VERIFIED` si el nivel es `LOW_RISK` (se acepta automáticamente), a `UNVERIFIED` si es `REVIEW` (riesgo medio, que revisa un Verificador común como un caso de tipo certificado cuando el Estudiante lo vincula a un nodo; la aplicación lo muestra «En revisión» mientras el caso está abierto) o a `SUSPICIOUS` si es `HIGH_RISK`.
 - `flagHolderNameMismatch()`: Marca que el titular leído en el certificado no coincide con el nombre completo registrado del estudiante; solo aplica a un certificado `PENDING` con titular.
-- `resolveDispute(boolean isAuthentic)`: Aplica la decisión del Verificador senior tras la escalación a Moderation & Disputes, transicionando el certificado a `VERIFIED` o `REJECTED` y registrando `verifiedAt`.
+- `resolveDispute(boolean isAuthentic)`: Aplica la decisión del Verificador senior tras la escalación a Moderation & Disputes, transicionando el certificado a `VERIFIED` o `REJECTED` y registrando `verifiedAt`. La misma transición se aplica cuando un Verificador común resuelve el caso de tipo certificado de un certificado de riesgo medio.
 
 **2. Value Object: RiskAssessment**
 
@@ -3211,7 +3211,7 @@ Atributos
 | Atributo | Tipo | Descripción |
 |---|---|---|
 | score | int | Puntaje acumulado según las reglas de riesgo aplicadas. |
-| level | enum | Nivel derivado del score: `LOW_RISK` (0–19), `REVIEW` (20–49), `HIGH_RISK` (50+). |
+| level | enum | Nivel derivado del score: `LOW_RISK` (0–19, riesgo bajo), `REVIEW` (20–49, riesgo medio), `HIGH_RISK` (50+, riesgo alto). |
 
 Métodos
 
@@ -3427,7 +3427,7 @@ Métodos
 - `recalculate(SkillGap updatedGap)`: Regenera la secuencia de nodos pendientes cuando el estudiante certifica una nueva habilidad (por ejemplo, al aprobar un `Certificate` en Credential Verification), sin alterar los nodos ya completados.
 - `completeNode(int nodeId)`: Marca un `PathNode` como `completed` y, si era el último nodo pendiente, transiciona la ruta completa a `completed`.
 - `recognizeCertifiedSkill(String skillTag, int certificateId)`: Completa el nodo pendiente de esa habilidad con un certificado validado por un Verificador, lo vincula al certificado y desbloquea los nodos siguientes, sin alterar los nodos ya completados.
-- `associateCertificate(int nodeId, int certificateId)`: Vincula a un nodo pendiente un certificado cuyo contenido corresponde a su habilidad, como evidencia que habilita su evaluación práctica.
+- `associateCertificate(int nodeId, int certificateId)`: Vincula a un nodo pendiente un certificado cuyo contenido corresponde a su habilidad (afinidad de 0.7 o más). Si el certificado es de riesgo bajo y quedó verificado, el nodo se completa; si es de riesgo medio, se abre en Assessment & Peer Review un caso de tipo certificado, y el nodo se completa cuando un Verificador lo aprueba.
 - `pause()`: Transiciona la ruta de `active` a `paused`, conservando el estado de sus nodos; se usa cuando el Estudiante vuelve al plan gratuito con más rutas activas de las que permite ese plan, o cuando pausa su ruta activa para reactivar otra.
 - `resume()`: Transiciona la ruta de `paused` a `active`, siempre que el plan del Estudiante admita otra ruta activa.
 
@@ -3567,7 +3567,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | PathNodeResource | DTO de salida que representa un nodo individual de la ruta. |
 | AssessmentBlueprintResource | DTO de salida que representa las preguntas generadas para un nodo, sin exponer `correctAnswer`. |
 | LinkCertificateResource | DTO de entrada con el `certificateId` que el estudiante asocia a un nodo. |
-| CertificateLinkResource | DTO de salida con la afinidad calculada, el umbral y si la evaluación del nodo quedó habilitada. |
+| CertificateLinkResource | DTO de salida con la afinidad calculada, el umbral, si el nodo quedó completado y, para un certificado de riesgo medio, el caso de verificación abierto. |
 | AdvancedPathUnlockResource | DTO de salida que representa un desbloqueo de ruta avanzada y si está disponible. |
 
 **Controllers**
@@ -3580,7 +3580,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | LearningPathsController | PATCH | `/api/v1/learning-paths/{pathId}/pause` | Pausa una ruta activa del estudiante, que conserva su progreso. `409 PathNotActive` si la ruta no está activa. |
 | LearningPathsController | PATCH | `/api/v1/learning-paths/{pathId}/resume` | Reactiva una ruta pausada si el plan admite otra ruta activa; en el plan gratuito, primero debe pausarse la ruta activa. `409 PathNotPaused` o `409 PlanLimitReached`. |
 | AssessmentBlueprintsController | POST | `/api/v1/path-nodes/{nodeId}/assessment-blueprint` | Solicita la generación de la evaluación correspondiente a un nodo `available`. |
-| PathNodeCertificatesController | POST | `/api/v1/path-nodes/{nodeId}/certificate` (LinkCertificateResource) | Compara el contenido del certificado verificado (curso y texto OCR) con la habilidad del nodo: con una afinidad de al menos 0,7 lo vincula y habilita la evaluación práctica; por debajo del umbral responde `422 CertificateSkillMismatch` con los nodos pendientes que el certificado sí cubre. |
+| PathNodeCertificatesController | POST | `/api/v1/path-nodes/{nodeId}/certificate` (LinkCertificateResource) | Compara el contenido del certificado (curso y texto OCR) con la habilidad del nodo: con una afinidad de al menos 0,7 lo vincula y, según su riesgo, completa el nodo (riesgo bajo) o abre un caso de tipo certificado que revisa un Verificador común (riesgo medio, sin consumir un escalamiento); por debajo del umbral responde `422 CertificateSkillMismatch` con los nodos pendientes que el certificado sí cubre. |
 | AdvancedPathUnlocksController | GET | `/api/v1/advanced-path-unlocks` | Lista los desbloqueos de ruta avanzada del estudiante autenticado, indicando cuáles están disponibles. |
 
 **Transformers / Assemblers**
@@ -3605,7 +3605,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | RecognizeValidatedCertificateEventHandler | Procesa la actualización de la ruta tras un certificado validado. | Reacciona al evento `CertificateVerified` de Credential Verification y completa, en las rutas no completadas del estudiante, los nodos pendientes cuya habilidad cubre el certificado, desbloqueando los siguientes y conservando los nodos ya completados. |
 | LinkCertificateToNodeCommandHandler | Procesa la asociación de un certificado a un nodo. | Obtiene el contenido del certificado mediante `CredentialContextFacade`, calcula su afinidad con la habilidad del nodo mediante el puerto `CertificateSkillAffinityScorer` y lo vincula si alcanza el umbral, o sugiere los nodos que sí cubre. |
 | GrantAdvancedPathUnlockEventHandler | Otorga el desbloqueo de ruta avanzada. | Reacciona al evento `AdvancedPathUnlockRedeemed` de Recognition & Incentives y crea un `AdvancedPathUnlock` por canje, de forma idempotente. |
-| GenerateAssessmentBlueprintCommandHandler | Procesa la solicitud de evaluación para un nodo. | Invoca `QuestionGenerationService` con el `skillTag` del nodo y las preguntas de los intentos anteriores como exclusiones, instancia `AssessmentBlueprint` y lo persiste, dejándolo disponible para que Assessment & Peer Review lo consuma. Si la variable `LEARNING_PATH_ASSESSMENT_REQUIRE_LINKED_CERTIFICATE` está activa, exige un certificado vinculado al nodo (`409 CertificateRequired`). |
+| GenerateAssessmentBlueprintCommandHandler | Procesa la solicitud de evaluación para un nodo. | Invoca `QuestionGenerationService` con el `skillTag` del nodo y las preguntas de los intentos anteriores como exclusiones, instancia `AssessmentBlueprint` y lo persiste, dejándolo disponible para que Assessment & Peer Review lo consuma. Si la variable `LEARNING_PATH_ASSESSMENT_REQUIRE_LINKED_CERTIFICATE` está activa, exige un certificado vinculado al nodo (`409 CertificateRequired`). Tras un quiz reprobado, rechaza la solicitud durante la espera del plan (24 horas en el plan gratuito y 4 horas en el mensual) con `409 QuizRetryNotYetAllowed` y `retryAt`. |
 | GetLearningPathQueryHandler | Recupera la ruta activa de un estudiante. | Consulta `LearningPathRepository.findByStudentId()`. |
 | LearningPathCommandService.handle(PauseLearningPathCommand / ResumeLearningPathCommand) | Procesa la pausa y la reanudación de una ruta. | Valida que el estudiante sea el dueño y el estado de la ruta; al reanudar, consulta los límites del plan vigente y responde `PlanLimitReached` si el estudiante ya tiene el máximo de rutas activas. |
 | EnforcePlanLimitsEventHandler | Reacciona al evento `SubscriptionExpired` de Subscription & Billing. | En una transacción propia, envía `EnforcePlanLimitsCommand`: mantiene activa la ruta con el `lastProgressAt` más reciente y pausa las demás rutas activas, sin eliminar nada; las rutas avanzadas nunca se pausan. |
@@ -3786,7 +3786,7 @@ Métodos
 - `assignVerifier(int verifierUserId)`: Asigna un Verificador disponible, transiciona el estado a `ASSIGNED` y registra `assignedAt`. Sin candidatos disponibles, el caso permanece `PENDING`.
 - `attachEvidence(String url)`: Registra o reemplaza la URL de evidencia aportada por el estudiante. Solo el estudiante dueño puede invocarlo, y solo mientras el caso siga abierto.
 - `resolve(ReviewDecision decision, String rubricNotes)`: Registra la decisión del Verificador asignado, con notas obligatorias, transiciona el estado a `RESOLVED` y registra `resolvedAt`. Solo el Verificador asignado puede resolverlo. En un caso de tipo `CERTIFICATE`, aprobar marca el certificado como verificado y completa el nodo; rechazar lo marca como rechazado.
-- Reporte de la decisión: el Estudiante dueño de un caso `RESOLVED` puede reportarlo una sola vez, con un motivo de 1 a 1000 caracteres; el reporte abre en Moderation & Disputes una disputa `USER_REPORT` contra el Verificador que decidió (`409` si el caso no está resuelto o ya fue reportado; `403` si no es el dueño).
+- Reporte de la decisión: el Estudiante dueño de un caso `RESOLVED` puede reportarlo una sola vez. El reporte lo recibe Moderation & Disputes, que consulta el caso mediante `VerificationCaseContextFacade` y abre una disputa `USER_REPORT` contra el Verificador que decidió (ver 2.6.7).
 - `isOverdue(Instant now)`: Indica si el caso asignado superó su `reviewDueAt` sin resolverse.
 - `recordMissedDeadline(Instant now)`: Registra el incumplimiento del plazo una sola vez por asignación.
 - `reassignAfterMissedDeadline(int newVerifierUserId, ReviewDeadline deadline, Instant now)`: Asigna el caso vencido a otro Verificador con el mismo plazo, contado desde la reasignación, e incrementa `reassignmentCount`.
@@ -3904,7 +3904,6 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | VerificationCaseResource | DTO de salida que representa un caso con su estado, decisión, rúbrica y evidencia. Al consultar el detalle, incluye además el intento asociado y las preguntas falladas con la respuesta elegida por el estudiante (sin exponer la respuesta correcta). |
 | ResolveCaseResource | DTO de entrada con la decisión (`Approved`/`Rejected`) y las notas de rúbrica (obligatorias). |
 | AttachEvidenceResource | DTO de entrada con la URL de evidencia adjunta por el estudiante. |
-| ReportCaseDecisionResource | DTO de entrada con el motivo (`reason`, de 1 a 1000 caracteres) con el que el Estudiante reporta la decisión de un caso resuelto. |
 | StartFinalDemonstrationResource | DTO de entrada con la ruta completada (`learningPathId`) y la modalidad (`AdvancedProject` o `SupervisedExam`). |
 | FinalDemonstrationResource | DTO de salida con la modalidad, el estado, `startedAt`, `dueAt`, el enunciado (`instructions`), el puntaje y el comentario de una demostración final. |
 | VerifierAvailabilityResource | DTO de entrada para actualizar la disponibilidad del Verificador. |
@@ -3921,7 +3920,6 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | VerificationCasesController | GET | `/api/v1/verification-cases/{id}` | Retorna el detalle de un caso. Estudiante dueño o Verificador asignado. |
 | VerificationCasesController | PUT | `/api/v1/verification-cases/{id}/evidence` (AttachEvidenceResource) | Registra evidencia adicional. Solo el estudiante dueño, y solo con el caso abierto. |
 | VerificationCasesController | PATCH | `/api/v1/verification-cases/{id}/decision` (ResolveCaseResource) | Registra la decisión del Verificador asignado y resuelve el caso. |
-| VerificationCasesController | POST | `/api/v1/verification-cases/{id}/report` (ReportCaseDecisionResource) | Reporta la decisión de un caso resuelto y abre una disputa `USER_REPORT` contra el Verificador que decidió (US46). Solo el estudiante dueño (`403` si no lo es), una vez por caso y con el caso resuelto (`409` en otro caso). |
 | FinalDemonstrationsController | POST | `/api/v1/final-demonstrations` (StartFinalDemonstrationResource) | Inicia la demostración final de una ruta completada en ese momento: fija `startedAt` y `dueAt` (3 días o 24 horas, según la modalidad), retorna el enunciado y asigna al Verificador. Solo el estudiante dueño de la ruta. |
 | FinalDemonstrationsController | GET | `/api/v1/final-demonstrations/me` · `/assigned` · `/{id}` | Retornan las demostraciones del Estudiante, las asignadas al Verificador o el detalle de una; una demostración cuyo plazo venció sin video se muestra como `Expired`. |
 | FinalDemonstrationsController | PATCH | `/api/v1/final-demonstrations/{id}/cancel` | Cancela la demostración mientras no se haya enviado el video. Solo el estudiante dueño. |
@@ -3957,7 +3955,6 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | AttachEvidenceCommandHandler | Procesa la evidencia adicional del estudiante. | Recupera el `VerificationCase`, valida que el estudiante sea el dueño y que el caso siga abierto, invoca `attachEvidence()` y lo persiste. |
 | ResolveVerificationCaseCommandHandler | Procesa la decisión del Verificador asignado. | Recupera el caso, valida que el Verificador autenticado sea el asignado, invoca `resolve()` e `IncrementReviewCount()` sobre el `VerifierProfile`. Publica el evento `VerificationCaseResolved` (consumido por Reputation y Recognition & Incentives con independencia del resultado). Si la decisión es `Approved`, además completa el nodo vía `LearningPathContextFacade`. |
 | EnableVerifierOnFinalDemonstrationApprovedEventHandler | Procesa la habilitación como Verificador. | Reacciona a `FinalDemonstrationReviewed` cuando la demostración está aprobada (70 o más): crea el `VerifierProfile` del estudiante con todas las habilidades de la ruta o agrega las que faltan a uno existente, y asigna de inmediato los casos pendientes de esas habilidades. Un perfil revocado se deja como está. Completar un nodo o aprobar un quiz no habilita. |
-| ReportCaseDecisionCommandHandler | Procesa el reporte de una decisión (US46). | Valida que el estudiante sea el dueño del caso, que el caso esté resuelto y que no se haya reportado antes, y abre en Moderation & Disputes una disputa `USER_REPORT` contra el Verificador que decidió. |
 | StartFinalDemonstrationCommandHandler | Procesa el inicio de la demostración final. | Exige que la ruta esté completada y que no haya otra demostración en curso, construye el enunciado fijo de la modalidad a partir de las habilidades de la ruta, fija `dueAt` y asigna al Verificador habilitado en alguna habilidad de la ruta, disponible y con menos carga. |
 | SubmitDemonstrationVideoCommandHandler / ReviewFinalDemonstrationCommandHandler | Procesan el video y la revisión de la demostración final. | Aceptan el video solo hasta `dueAt` y registran el puntaje del Verificador asignado; publican `FinalDemonstrationReviewed`. |
 | UpdateVerifierAvailabilityCommandHandler | Procesa el cambio de disponibilidad. | Recupera el `VerifierProfile` del usuario autenticado, invoca `SetAvailability()` y lo persiste; dispara `CaseAssignmentService` para reasignar casos `PENDING` compatibles. |
@@ -4058,7 +4055,7 @@ Atributos
 | verifierUserId | int | Referencia al usuario `Student` (Identity & Access) con perfil de Verificador. |
 | resolvedCasesCount | int | Cantidad total de `VerificationCase` resueltos por el Verificador. |
 | overturnedDecisionsCount | int | Cantidad de decisiones revertidas por otro Verificador tras una apelación. |
-| sanctionsCount | int | Cantidad de sanciones aplicadas sobre la cuenta del Verificador. |
+| sanctionsCount | int | Cantidad de sanciones aplicadas al Verificador cuando un Verificador senior resuelve un reporte de una de sus decisiones con `SANCTIONED`. |
 | missedDeadlinesCount | int | Cantidad de casos que el Verificador no resolvió dentro del plazo de revisión y que se reasignaron. |
 | score | ReliabilityScore (VO) | Puntaje de confiabilidad vigente. |
 | updatedAt | timestamp | Fecha del último recálculo. |
@@ -4068,10 +4065,10 @@ Métodos
 - `VerifierReliability(verifierUserId)` (Constructor): Inicializa los contadores en cero y el `score` en el valor base máximo.
 - `recordResolution()`: Incrementa `resolvedCasesCount` y recalcula el `score` mediante `VerifierReliabilityCalculator`.
 - `recordOverturn()`: Incrementa `overturnedDecisionsCount` y recalcula el `score`, aplicando la penalización correspondiente.
-- `applySanction()`: Incrementa `sanctionsCount` y recalcula el `score`, aplicando la penalización más severa del modelo.
+- `applySanction()`: Incrementa `sanctionsCount` y recalcula el `score`, aplicando la penalización más severa del modelo (25 puntos). La invoca la sanción de un reporte resuelto por un Verificador senior.
 - `recordMissedDeadline()`: Incrementa `missedDeadlinesCount` y recalcula el `score`, descontando 5 puntos.
 - `getRank()`: Retorna el rango del Verificador (`VerifierRank`) según sus casos resueltos: Bronce de 0 a 29, Plata de 30 a 99 y Oro desde 100.
-- `isSeniorVerifier()`: Indica si es un Verificador senior: rango Oro y confiabilidad de al menos 90.
+- `isSeniorVerifier()`: Indica si es un Verificador senior: confiabilidad de al menos 90 y rango Oro o condición de fundador (`founder` en su `VerifierProfile`). Si la confiabilidad baja de 90, pierde el estatus, también un fundador.
 
 **2. Aggregate Root: StudentEmployabilityScore**
 
@@ -4126,7 +4123,7 @@ Métodos
 
 **7. Value Object: VerifierRank y Domain Service: SeniorVerifierPolicy**
 
-Descripción: `VerifierRank` (`Bronze`, `Silver`, `Gold`) se alcanza por la cantidad de casos resueltos, nunca por los SkillCredits, de modo que canjearlos no reduce el rango. `SeniorVerifierPolicy` define al Verificador senior (rango Oro y confiabilidad de al menos 90), criterio que consultan Assessment & Peer Review y Moderation & Disputes.
+Descripción: `VerifierRank` (`Bronze`, `Silver`, `Gold`) se alcanza por la cantidad de casos resueltos, nunca por los SkillCredits, de modo que canjearlos no reduce el rango. `SeniorVerifierPolicy` define al Verificador senior (confiabilidad de al menos 90 y rango Oro o condición de fundador), criterio que consultan Assessment & Peer Review y Moderation & Disputes.
 
 **8. Repository: VerifierReliabilityRepository, StudentEmployabilityScoreRepository**
 
@@ -4143,7 +4140,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Reputation, `Veri
 
 | Nombre | Descripción |
 |---|---|
-| VerifierReliabilityResource | DTO de salida con el puntaje de confiabilidad y los contadores de un Verificador. |
+| VerifierReliabilityResource | DTO de salida con el puntaje de confiabilidad, los contadores de un Verificador y si es fundador (`founder`). |
 | StudentEmployabilityResource | DTO de salida con el puntaje de empleabilidad y la cantidad de habilidades certificadas de un Estudiante. |
 
 **Controllers**
@@ -4171,6 +4168,7 @@ Reputation no expone ningún endpoint de creación consumido directamente por el
 | RecordCaseResolutionEventHandler | Procesa la resolución de un `VerificationCase` por un Verificador. | Recibe el evento desde Assessment & Peer Review, invoca `recordResolution()` sobre el `VerifierReliability` del Verificador; si la decisión fue `APPROVED`, invoca además `recordSkillVerified()` sobre el `StudentEmployabilityScore` del Estudiante. |
 | RecordAutomaticApprovalEventHandler | Procesa la aprobación automática de un `AssessmentAttempt` sin intervención de un Verificador. | Recibe el evento desde Assessment & Peer Review, invoca `recordSkillVerified()` sobre el `StudentEmployabilityScore` del Estudiante. |
 | RecordCaseResolutionEventHandler (reversión) | Procesa la reversión de una decisión de un Verificador. | Cuando el evento `VerificationCaseResolved` informa el Verificador cuya decisión se revirtió en una apelación, invoca `recordOverturn()` sobre su `VerifierReliability`. |
+| ApplySanctionEventHandler | Procesa la sanción de un Verificador. | Recibe el evento `VerifierSanctioned` desde Moderation & Disputes e invoca `applySanction()` sobre el `VerifierReliability` del Verificador reportado (−25). |
 | RecordMissedDeadlineEventHandler | Procesa un plazo de revisión incumplido. | Recibe el evento `VerificationCaseDeadlineMissed` desde Assessment & Peer Review e invoca `recordMissedDeadline()` sobre el `VerifierReliability` del Verificador original. |
 | GetVerifierReliabilityQueryHandler / GetStudentEmployabilityQueryHandler | Recuperan el puntaje vigente solicitado. | Consultan el repositorio correspondiente. |
 
@@ -4181,7 +4179,7 @@ Reputation no expone ningún endpoint de creación consumido directamente por el
 | VerifierReliabilityDto | Objeto que transporta el puntaje de confiabilidad entre capas. |
 | StudentEmployabilityDto | Objeto que transporta el puntaje de empleabilidad entre capas. |
 
-En la Application Layer de Reputation, los event handlers aseguran que tanto la confiabilidad del Verificador como la empleabilidad del Estudiante permanezcan sincronizadas con cada evento relevante ocurrido en Assessment & Peer Review, sin que Reputation dependa de una acción explícita del usuario final. La fachada `ReputationContextFacade` (`isSeniorVerifier`, `findSeniorVerifiers`) permite a Assessment & Peer Review y a Moderation & Disputes identificar a los Verificadores senior sin depender del agregado.
+En la Application Layer de Reputation, los event handlers aseguran que tanto la confiabilidad del Verificador como la empleabilidad del Estudiante permanezcan sincronizadas con cada evento relevante ocurrido en Assessment & Peer Review y en Moderation & Disputes, sin que Reputation dependa de una acción explícita del usuario final. La fachada `ReputationContextFacade` (`isSeniorVerifier`, `findSeniorVerifiers`) permite a Assessment & Peer Review y a Moderation & Disputes identificar a los Verificadores senior sin depender del agregado.
 
 #### 2.6.5.4. Infrastructure Layer
 
@@ -4249,7 +4247,7 @@ El modelado de base de datos de Reputation pertenece a las tablas `verifier_reli
 
 #### 2.6.6.1. Domain Layer
 
-La capa de dominio de Recognition & Incentives concentra las reglas de negocio de la billetera de SkillCredits — créditos internos no monetarios — que un Verificador acumula al resolver casos de verificación (según el tipo de caso: 40 SkillCredits por un miniproyecto y 25 por un quiz, lo apruebe o lo rechace), y que ese mismo Verificador puede canjear por beneficios dentro de la plataforma; los SkillCredits nunca se compran con dinero ni se transfieren entre usuarios. A diferencia del modelo de tutorías original, no existe transferencia de dinero real entre usuarios ni comisión de plataforma.
+La capa de dominio de Recognition & Incentives concentra las reglas de negocio de la billetera de SkillCredits — créditos internos no monetarios — que un Verificador acumula al resolver casos de verificación (según el tipo de caso: 40 SkillCredits por un miniproyecto, 25 por un quiz y 25 por un certificado de riesgo medio, lo apruebe o lo rechace) y al revisar demostraciones finales (40 SkillCredits), y que ese mismo Verificador puede canjear por beneficios dentro de la plataforma; los SkillCredits nunca se compran con dinero ni se transfieren entre usuarios. A diferencia del modelo de tutorías original, no existe transferencia de dinero real entre usuarios ni comisión de plataforma.
 
 **1. Aggregate Root: Wallet**
 
@@ -4371,7 +4369,7 @@ Del lado del cliente móvil, el endpoint de canje (`redeem`) requiere que el usu
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
 | CreateWalletCommandHandler | Procesa la creación de la billetera inicial. | Recibe el evento desde Identity & Access tras el registro de un nuevo usuario, instancia `Wallet` con saldo en cero y lo persiste. |
-| CreditVerifierCommandHandler | Procesa la acreditación de créditos ganados. | Recibe el evento desde Assessment & Peer Review tras la resolución de un `VerificationCase`, sea `APPROVED` o `REJECTED`, ejecuta `credit()` con el monto que `CreditRewards` asigna al `caseType` del caso (40 SkillCredits para `MINI_PROJECT` y 25 para `QUIZ`) sobre el `Wallet` del Verificador y registra la `CreditTransaction` de tipo `EARNED`. |
+| CreditVerifierCommandHandler | Procesa la acreditación de créditos ganados. | Recibe el evento desde Assessment & Peer Review tras la resolución de un `VerificationCase`, sea `APPROVED` o `REJECTED`, ejecuta `credit()` con el monto que `CreditRewards` asigna al `caseType` del caso (40 SkillCredits para `MINI_PROJECT`, 25 para `QUIZ` y 25 para `CERTIFICATE`) sobre el `Wallet` del Verificador y registra la `CreditTransaction` de tipo `EARNED`. Al recibir `FinalDemonstrationReviewed`, acredita 40 SkillCredits al Verificador que revisó la demostración final. |
 | RedeemCommandHandler | Procesa el canje de un beneficio. | Calcula el costo mediante `RedemptionPricing`, valida saldo suficiente, ejecuta `debit()` sobre el `Wallet` y registra la `CreditTransaction` de tipo `REDEEMED` con su `redemptionItem`. Si el beneficio es `ADVANCED_PATH_UNLOCK`, publica `AdvancedPathUnlockRedeemed`, con el que Learning Path Engine otorga el desbloqueo de la ruta avanzada; `RecognitionContextFacade` permite además sincronizar los canjes cuyo evento no llegó a procesarse. |
 | GetWalletBalanceQueryHandler / GetWalletTransactionsQueryHandler | Recuperan el saldo o historial solicitado. | Consultan el repositorio correspondiente. |
 
@@ -4443,7 +4441,7 @@ El modelado de base de datos de Recognition & Incentives pertenece a las tablas 
 
 #### 2.6.7.1. Domain Layer
 
-La capa de dominio de Moderation & Disputes concentra las reglas de negocio de la escalación final ante un Verificador senior, es decir, un Verificador con rango Oro (100 casos resueltos o más) y una confiabilidad de 90 o más, en la escala de 0 a 100 que calcula Reputation. El modelo de `Dispute` contempla tres orígenes de escalación (un certificado marcado como `SUSPICIOUS` por Credential Verification, una apelación sobre la decisión de un Verificador y un reporte entre usuarios); el backend crea disputas del primer origen, la revisión de certificados sospechosos (US13 y US14), mientras que la apelación de un caso rechazado (US27) se resuelve dentro de Assessment & Peer Review, reasignando el caso a otro Verificador.
+La capa de dominio de Moderation & Disputes concentra las reglas de negocio de la escalación final ante un Verificador senior, es decir, un Verificador con una confiabilidad de 90 o más, en la escala de 0 a 100 que calcula Reputation, y con rango Oro (100 casos resueltos o más) o la condición de fundador. El modelo de `Dispute` contempla tres orígenes de escalación (un certificado de riesgo alto marcado como `SUSPICIOUS` por Credential Verification, una apelación sobre la decisión de un Verificador y un reporte de una decisión); en el diseño final se crean disputas de dos orígenes, la revisión de certificados de riesgo alto (US35) y el reporte de la decisión de un Verificador (US46), mientras que la apelación de un caso rechazado (US27) se resuelve dentro de Assessment & Peer Review, reasignando el caso a otro Verificador común, cuya decisión es final.
 
 **1. Aggregate Root: Dispute**
 
@@ -4472,6 +4470,7 @@ Métodos
 
 - `Dispute(sourceType, sourceReferenceId, raisedByUserId, respondentUserId, reason)` (Constructor): Crea el caso en estado `PENDING`.
 - `certificateReview(int certificateId, int ownerId, List<String> reasons)`: Crea la disputa de revisión de un certificado sospechoso, con su propietario como `respondentUserId`.
+- Reporte de una decisión: crea una disputa `USER_REPORT` sobre el caso de verificación reportado (`sourceReferenceId`), con el Estudiante como `raisedByUserId`, el Verificador que decidió como `respondentUserId` y el motivo del reporte (de 1 a 1000 caracteres). Solo se admite un reporte por caso.
 - `assignReviewer(int verifierUserId, boolean senior)`: Asigna el revisor y registra si es un Verificador senior; rechaza a las partes de la disputa.
 - `resolve(DisputeOutcome outcome, String resolutionNotes, DisputeResolutionValidator validator)`: Valida que el caso siga `PENDING` y que el `outcome` sea coherente con el `sourceType`, exige las observaciones, transiciona el estado a `RESOLVED` y registra `resolvedAt`.
 - `isAssignedTo(int userId)` / `isParty(int userId)`: Indican si el usuario es el revisor asignado o una de las partes.
@@ -4498,7 +4497,7 @@ Atributos
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
-| value | enum | `UPHELD` (se confirma la decisión o el certificado original; en una revisión de certificado, el certificado es legítimo), `OVERTURNED` (se revierte; en una revisión de certificado, el certificado es fraudulento), `DISMISSED` (el reporte no amerita sanción), `SANCTIONED` (el reporte amerita sanción). |
+| value | enum | `UPHELD` (se confirma la decisión o el certificado original; en una revisión de certificado, el certificado es legítimo), `OVERTURNED` (se revierte; en una revisión de certificado, el certificado es fraudulento), `DISMISSED` (el reporte no amerita sanción), `SANCTIONED` (el reporte amerita sanción: se descuentan 25 puntos de la confiabilidad del Verificador reportado). |
 
 **5. Domain Service: DisputeResolutionValidator**
 
@@ -4517,13 +4516,17 @@ Métodos
 
 - `choose(Collection<Integer> excludedUserIds, List<ReviewerCandidate> candidates)`: Retorna la elección (`ReviewerChoice`: usuario y si es senior), o vacío si no hay candidatos.
 
-**7. Repository: DisputeRepository**
+**7. Domain Event: VerifierSanctioned**
+
+Descripción: Se publica al resolver un reporte con `SANCTIONED`; Reputation lo consume para registrar la sanción del Verificador reportado, que descuenta 25 puntos de su confiabilidad. Con 2 sanciones, la confiabilidad baja a 50 y un Verificador senior puede suspenderlo, porque queda por debajo de 60.
+
+**8. Repository: DisputeRepository**
 
 Métodos
 
 - `findById(int id)`, `findByIdForUpdate(int id)`, `findBySource(DisputeSourceType sourceType, int sourceReferenceId)`, `findByAssignedVerifier(int verifierUserId, DisputeStatus status)`, `findUnassignedPendingIds()`, `countPendingByVerifierUserIds(Collection<Integer> verifierUserIds)` y `save(Dispute dispute)`.
 
-En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disputes, el agregado `Dispute` modela bajo un único concepto los orígenes de escalación posibles, evitando que Moderation dependa directamente de los modelos internos de `Certificate` o `VerificationCase` — exactamente el rol de Anticorruption Layer que se definió en el Context Mapping. Las transiciones se validan mediante `DisputeResolutionValidator`, y `DisputeReviewerSelector` garantiza que la decisión final llegue a un Verificador senior siempre que exista uno disponible.
+En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disputes, el agregado `Dispute` modela bajo un único concepto los orígenes de escalación posibles, evitando que Moderation dependa directamente de los modelos internos de `Certificate` o `VerificationCase` — exactamente el rol de Anticorruption Layer que se definió en el Context Mapping. Las transiciones se validan mediante `DisputeResolutionValidator`, y `DisputeReviewerSelector` garantiza que la decisión final llegue a un Verificador senior siempre que exista uno disponible; si no hay ninguno, la disputa va al Verificador habilitado menos cargado.
 
 #### 2.6.7.2. Interface Layer
 
@@ -4531,7 +4534,8 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disp
 
 | Nombre | Descripción |
 |---|---|
-| DisputeResource | DTO de salida que representa un caso (sourceType, sourceReferenceId, reason, status, outcome, resolutionNotes, assignedVerifierUserId, assignedToSenior y sus fechas). |
+| DisputeResource | DTO de salida que representa un caso (sourceType, sourceReferenceId, reason, status, outcome, resolutionNotes, assignedVerifierUserId, assignedToSenior y sus fechas). En un reporte incluye además `verificationCaseId`, `reportedVerifierUserId` y la decisión y las notas reportadas. |
+| ReportVerificationCaseResource | DTO de entrada con el motivo (`reason`, de 1 a 1000 caracteres) con el que el Estudiante reporta la decisión de un caso resuelto. |
 | DisputeEvidenceResource | DTO de salida con la disputa y la evidencia del certificado en revisión (`CertificateEvidenceResource`: datos extraídos por OCR, evaluación de riesgo, si el titular difiere del nombre registrado y un enlace temporal al archivo). |
 | ResolveDisputeResource | DTO de entrada con la decisión del revisor (`outcome`, `resolutionNotes`). |
 
@@ -4541,7 +4545,8 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disp
 |---|---|---|---|
 | DisputesController | GET | `/api/v1/disputes?status=` | Retorna las disputas asignadas al Verificador autenticado, de la más antigua a la más reciente: las pendientes por defecto, o las resueltas o todas (`Resolved`, `All`). `403` si el usuario no es un Verificador habilitado. |
 | DisputesController | GET | `/api/v1/disputes/{id}/evidence` | Retorna la disputa con la evidencia del certificado en revisión. Solo su revisor (`403` en otro caso). |
-| DisputesController | PATCH | `/api/v1/disputes/{id}/resolve` (ResolveDisputeResource) | Aplica la resolución del revisor: en una revisión de certificado, `Upheld` lo verifica y `Overturned` lo rechaza. `400` si el `outcome` no es coherente con el origen o faltan las observaciones, `403` si no es el revisor asignado y `409` si la disputa ya se resolvió o el certificado ya no está en estado sospechoso. |
+| VerificationCaseReportsController | POST | `/api/v1/verification-cases/{id}/report` (ReportVerificationCaseResource) | Reporta la decisión de un caso resuelto y abre una disputa `USER_REPORT` contra el Verificador que decidió, asignada a un Verificador senior, que recibe una notificación push (US46). Solo el estudiante dueño del caso (`403` en otro caso); `409` si el caso no está resuelto o ya fue reportado. |
+| DisputesController | PATCH | `/api/v1/disputes/{id}/resolve` (ResolveDisputeResource) | Aplica la resolución del revisor: en una revisión de certificado, `Upheld` lo verifica y `Overturned` lo rechaza; en un reporte, `Dismissed` lo desestima y `Sanctioned` sanciona al Verificador reportado (−25 de confiabilidad). Las observaciones son obligatorias. `400` si el `outcome` no es coherente con el origen o faltan las observaciones, `403` si no es el revisor asignado y `409` si la disputa ya se resolvió o el certificado ya no está en estado sospechoso. |
 
 **Transformers / Assemblers**
 
@@ -4559,13 +4564,14 @@ El endpoint de evidencia consulta directamente a Credential Verification, sin co
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
 | EscalateCertificateReviewEventHandler | Procesa la escalación automática de un certificado `SUSPICIOUS`. | Reacciona al evento `CertificateFlaggedSuspicious` de Credential Verification y envía `EscalateCertificateReviewCommand`: crea la disputa con `sourceType = CERTIFICATE_REVIEW` (una sola por certificado, aunque el evento se entregue más de una vez) y le asigna un revisor mediante `DisputeReviewerSelector`, consultando a Assessment & Peer Review los Verificadores disponibles y su carga (`VerifierProfileContextFacade`) y a Reputation quiénes son senior (`ReputationContextFacade`). Sin revisor disponible, la disputa queda pendiente. |
-| ResolveDisputeCommandHandler | Procesa la resolución del revisor. | Bloquea la disputa, valida que el usuario sea el revisor asignado y el `outcome` con `DisputeResolutionValidator`, invoca `resolve()` y, en la misma transacción, aplica la decisión sobre el certificado mediante `CredentialContextFacade.resolveSuspiciousCertificate()`: `VERIFIED` si es legítimo o `REJECTED` si es fraudulento. Un certificado verificado completa en Learning Path Engine los nodos que cubre, y el estudiante recibe la notificación push de la resolución. |
+| ReportVerifierDecisionCommandHandler | Procesa el reporte de una decisión (US46). | Consulta el caso mediante `VerificationCaseContextFacade` (Assessment & Peer Review), valida que el estudiante sea su dueño, que esté resuelto y que no se haya reportado antes, crea la disputa `USER_REPORT` contra el Verificador que decidió y le asigna un revisor con `DisputeReviewerSelector`, como en la revisión de certificados. |
+| ResolveDisputeCommandHandler | Procesa la resolución del revisor. | Bloquea la disputa, valida que el usuario sea el revisor asignado y el `outcome` con `DisputeResolutionValidator`, invoca `resolve()` y, en la misma transacción, aplica la decisión sobre el certificado mediante `CredentialContextFacade.resolveSuspiciousCertificate()`: `VERIFIED` si es legítimo o `REJECTED` si es fraudulento. Un certificado verificado completa en Learning Path Engine los nodos que cubre, y el estudiante recibe la notificación push de la resolución. En un reporte, `Sanctioned` publica `VerifierSanctioned`, que Reputation consume para aplicar la sanción. |
 | AssignPendingDisputesCommandHandler | Reintenta la asignación de las disputas sin revisor. | Invocado periódicamente por `PendingDisputeAssignmentScheduler`, recorre las disputas pendientes sin revisor y les asigna uno cuando ya hay Verificadores disponibles. |
 | GetDisputesByReviewerQueryHandler / GetDisputeByIdQueryHandler | Recuperan las disputas del revisor o una disputa con su evidencia. | Consultan `DisputeRepository` y, para la evidencia, la vista del certificado (`CertificateReviewView`) mediante `CredentialContextFacade`. |
 
 En la Application Layer de Moderation & Disputes, `ResolveDisputeCommandHandler` es el único punto donde la decisión del revisor se traduce en efectos sobre otro Bounded Context, de modo que Credential Verification no necesita conocer la existencia de `Dispute` como concepto.
 
-La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /api/v1/verification-cases/{id}/appeal` reabre el caso rechazado, que solo puede apelarse una vez, y lo reasigna a otro Verificador habilitado, distinto del que lo rechazó y del propio Estudiante.
+La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /api/v1/verification-cases/{id}/appeal` reabre el caso rechazado, que solo puede apelarse una vez, y lo reasigna a otro Verificador común habilitado, distinto del que lo rechazó y del propio Estudiante; su decisión es final.
 
 #### 2.6.7.4. Infrastructure Layer
 
@@ -4588,8 +4594,9 @@ La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /ap
 | CredentialContextFacade | Fachada de Credential Verification con la que Moderation & Disputes consulta la vista del certificado en revisión y aplica la resolución final. |
 | VerifierProfileContextFacade | Fachada de Assessment & Peer Review con la que obtiene los Verificadores disponibles, su carga de trabajo y si un usuario es un Verificador habilitado. |
 | ReputationContextFacade | Fachada de Reputation con la que identifica a los Verificadores senior. |
+| VerificationCaseContextFacade | Fachada de Assessment & Peer Review con la que consulta el caso reportado: su dueño, su estado, el Verificador que decidió y la decisión y las notas. |
 
-Estas fachadas permiten que Moderation & Disputes coordine la revisión de certificados sospechosos con Credential Verification, Assessment & Peer Review y Reputation sin duplicar en su propio modelo de persistencia la información de certificados, perfiles de Verificador ni confiabilidad.
+Estas fachadas permiten que Moderation & Disputes coordine la revisión de certificados sospechosos y de los reportes con Credential Verification, Assessment & Peer Review y Reputation sin duplicar en su propio modelo de persistencia la información de certificados, perfiles de Verificador ni confiabilidad.
 
 #### 2.6.7.5. Bounded Context Software Architecture Component Level Diagrams
 
