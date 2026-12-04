@@ -6,7 +6,11 @@ skinparam dpi 110
 left to right direction
 
 ' Fuente: SkillSwap-WebServices-Java, assessmentpeerreview. Un caso se abre cuando el Estudiante
-' escala un quiz desaprobado dentro del cupo de su plan; el Verificador lo aprueba o lo rechaza.
+' escala un quiz desaprobado dentro del cupo de su plan, o cuando vincula a un nodo un certificado de
+' riesgo medio (R4); el Verificador lo aprueba o lo rechaza. Tras un quiz desaprobado el Estudiante
+' espera 24 h (Free) o 4 h (Premium) para reintentar (R7). La demostración final aprobada (>= 70)
+' habilita al Estudiante como Verificador en las habilidades de la ruta (R1); se inicia ahora y vence
+' a los 3 días (AdvancedProject) o a las 24 h (SupervisedExam) sin video (R5).
 !startsub BODY
 package "Assessment & Peer Review" {
     class AssessmentAttempt <<Aggregate Root>> {
@@ -35,6 +39,7 @@ package "Assessment & Peer Review" {
         -rating: double
         -reviewCount: int
         -createdAt: Instant
+        -founder: boolean
         +addSkill(skillTag: String): boolean
         +canReview(skillTag: String): boolean
         +setAvailability(available: boolean): VerifierProfile
@@ -45,7 +50,8 @@ package "Assessment & Peer Review" {
 
     class VerificationCase <<Aggregate Root>> {
         -id: Integer
-        -attemptId: int
+        -attemptId: Integer
+        -certificateId: Integer
         -studentId: int
         -verifierUserId: Integer
         -pathNodeId: int
@@ -65,12 +71,56 @@ package "Assessment & Peer Review" {
         -reassignmentCount: int
         -appealCount: int
         -previousVerifierUserId: Integer
+        -reportedAt: Instant
+        +{static} forCertificate(certificateId: int, studentId: int, pathNodeId: int,
+        \t skillTag: String, reviewDeadline: ReviewDeadline): VerificationCase
         +assignVerifier(verifierUserId: int): VerificationCase
         +attachEvidence(evidenceUrl: String): VerificationCase
         +resolve(decision: ReviewDecision, rubricNotes: String): VerificationCase
         +appeal(): VerificationCase
+        +markReported(now: Instant): VerificationCase
         +recordMissedDeadline(now: Instant): boolean
         +reassignAfterMissedDeadline(newVerifierUserId: int, deadline: ReviewDeadline, now: Instant): VerificationCase
+    }
+
+    class FinalDemonstration <<Aggregate Root>> {
+        -id: Integer
+        -studentId: int
+        -learningPathId: int
+        -skillTag: String
+        -verifierUserId: int
+        -modality: DemonstrationModality
+        -startedAt: Instant
+        -dueAt: Instant
+        -instructions: String
+        -status: DemonstrationStatus
+        -videoStorageReference: String
+        -videoSubmittedAt: Instant
+        -score: Integer
+        -feedback: String
+        -reviewedAt: Instant
+        +{static} PASSING_SCORE: int = 70
+        +statusAt(now: Instant): DemonstrationStatus
+        +isOverdue(now: Instant): boolean
+        +expire(now: Instant): FinalDemonstration
+        +cancel(): FinalDemonstration
+        +attachVideo(storageReference: String, contentType: String, sizeBytes: long): FinalDemonstration
+        +review(score: int, feedback: String): FinalDemonstration
+    }
+
+    enum DemonstrationModality {
+        ADVANCED_PROJECT
+        SUPERVISED_EXAM
+        +timeLimit(): Duration
+    }
+
+    enum DemonstrationStatus {
+        SCHEDULED
+        VIDEO_SUBMITTED
+        APPROVED
+        REJECTED
+        CANCELLED
+        EXPIRED
     }
 
     class ReviewDeadlinePolicy <<Aggregate Root>> {
@@ -97,6 +147,7 @@ package "Assessment & Peer Review" {
     enum CaseType {
         QUIZ
         MINI_PROJECT
+        CERTIFICATE
     }
 
     enum CaseStatus {
@@ -108,6 +159,10 @@ package "Assessment & Peer Review" {
     enum ReviewDecision {
         APPROVED
         REJECTED
+    }
+
+    class QuizRetryPolicy <<Domain Service>> {
+        +{static} retryAt(lastFailedAt: Instant, wait: Duration, now: Instant): Optional<Instant>
     }
 
     interface VerifierMatcher <<Domain Service>> {
@@ -122,6 +177,9 @@ package "Assessment & Peer Review" {
     ReviewDeadlinePolicy ..> ReviewDeadline
     ReviewDeadline --> DeadlineUnit
     VerifierMatcher ..> VerifierProfile
+    FinalDemonstration --> DemonstrationModality
+    FinalDemonstration --> DemonstrationStatus
+    QuizRetryPolicy ..> AssessmentAttempt
 }
 !endsub
 @enduml

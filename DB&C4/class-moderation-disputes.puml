@@ -6,7 +6,9 @@ skinparam dpi 110
 left to right direction
 
 ' Fuente: SkillSwap-WebServices-Java, moderationdisputes. La disputa la resuelve un Verificador
-' (se prefiere un Verificador senior: rango Oro y confiabilidad >= 90). No existe rol Coordinador.
+' (se prefiere un Verificador senior: confiabilidad >= 90 y rango Oro o fundador). No existe rol Coordinador.
+' Se abren disputas por certificado sospechoso (CertificateReview) y por el reporte del Estudiante contra
+' la decisión de su caso (UserReport); un reporte sancionado resta 25 a la confiabilidad del Verificador.
 !startsub BODY
 package "Moderation & Disputes" {
     class Dispute <<Aggregate Root>> {
@@ -24,11 +26,21 @@ package "Moderation & Disputes" {
         -assignedAt: Instant
         -raisedAt: Instant
         -resolvedAt: Instant
+        -reportedDecision: String
+        -reportedNotes: String
         +{static} certificateReview(certificateId: int, ownerId: int, reasons: List<String>): Dispute
+        +{static} userReport(caseId: int, studentId: int, verifierUserId: int, reason: String,
+        \t reportedDecision: String, reportedNotes: String): Dispute
         +assignReviewer(verifierUserId: int, senior: boolean): Dispute
         +resolve(outcome: DisputeOutcome, resolutionNotes: String, validator: DisputeResolutionValidator): Dispute
         +isParty(userId: int): boolean
         +hasReviewer(): boolean
+        +isUserReport(): boolean
+    }
+
+    class VerifierSanctioned <<Domain Event>> {
+        +disputeId: int
+        +verifierUserId: int
     }
 
     enum DisputeSourceType {
@@ -79,6 +91,7 @@ package "Moderation & Disputes" {
     Dispute --> DisputeStatus
     Dispute --> DisputeOutcome
     Dispute ..> DisputeResolutionValidator
+    Dispute ..> VerifierSanctioned : SANCTIONED
     DisputeReviewerSelector ..> ReviewerCandidate
     DisputeReviewerSelector ..> ReviewerChoice
     OutcomeNote .. DisputeResolutionValidator

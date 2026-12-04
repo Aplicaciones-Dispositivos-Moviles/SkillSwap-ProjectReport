@@ -4,17 +4,19 @@
 
 LAYOUT_WITH_LEGEND()
 
-Container_Ext(mobileApps, "Apps móviles", "Kotlin / Jetpack Compose y Flutter / Dart", "Usadas por el Verificador senior")
+Container_Ext(mobileApps, "Apps móviles", "Kotlin / Jetpack Compose y Flutter / Dart", "Usadas por el Estudiante que reporta y el Verificador senior")
 ContainerDb_Ext(mainDB, "SkillSwap Database", "PostgreSQL 16")
 
 Container_Boundary(moderationBC, "Moderation & Disputes Bounded Context") {
-    Component(disputesController, "DisputesController", "Java Class", "Disputas asignadas, evidencia del certificado y resolución (outcome + resolutionNotes)")
+    Component(disputesController, "DisputesController", "Java Class", "Disputas asignadas (sourceType, reporte o certificado), evidencia del certificado y resolución (outcome + resolutionNotes)")
+    Component(reportsController, "VerificationCaseReportsController", "Java Class", "POST /verification-cases/{id}/report: el Estudiante reporta la decisión de su caso resuelto (una vez)")
     Component(escalateHandler, "EscalateCertificateReviewEventHandler", "Java Class", "Abre una disputa CertificateReview por cada certificado sospechoso")
     Component(pendingScheduler, "PendingDisputeAssignmentScheduler", "Java Class", "Reintenta asignar las disputas sin revisor")
-    Component(disputeCommandService, "DisputeCommandService", "Java Class", "Abre, asigna y resuelve disputas")
+    Component(disputeCommandService, "DisputeCommandService", "Java Class", "Abre, asigna y resuelve disputas; un reporte Sanctioned publica VerifierSanctioned")
     Component(disputeQueryService, "DisputeQueryService", "Java Class", "Disputas y evidencia del certificado")
     Component(reviewerSelector, "DisputeReviewerSelector", "Domain Service", "Verificador senior con menos carga; si no hay, el Verificador disponible con menos carga (nunca una de las partes)")
-    Component(resolutionValidator, "DisputeResolutionValidator", "Domain Service", "Outcomes válidos según el origen (Upheld / Overturned para certificados)")
+    Component(resolutionValidator, "DisputeResolutionValidator", "Domain Service", "Outcomes válidos según el origen (Upheld / Overturned para certificados, Dismissed / Sanctioned para reportes)")
+    Component(notifyAssigned, "NotifyDisputeAssignedEventHandler", "Java Class", "Push disputeAssigned al Verificador senior asignado")
     Component(disputeRepository, "DisputeRepository", "Java Interface", "Interface persistencia (disputes)")
 }
 
@@ -22,11 +24,16 @@ Component_Ext(credentialPublisher, "DomainEventPublisher", "Java Class (Shared)"
 Component_Ext(credentialFacade, "CredentialContextFacade", "Java Class", "Bounded Context: Credential Verification")
 Component_Ext(verifierFacade, "VerifierProfileContextFacade", "Java Class", "Bounded Context: Assessment & Peer Review")
 Component_Ext(reputationFacade, "ReputationContextFacade", "Java Class", "Bounded Context: Reputation")
+Component_Ext(caseFacade, "VerificationCaseContextFacade", "Java Class", "Bounded Context: Assessment & Peer Review")
+Component_Ext(applySanctionHandler, "ApplySanctionEventHandler", "Java Class", "Bounded Context: Reputation")
+Component_Ext(notificationsFacade, "UserNotificationsContextFacade", "Java Class", "Bounded Context: Identity & Access")
 
 Rel(mobileApps, disputesController, "Request HTTP", "HTTPS/JSON")
 Rel(disputesController, disputeCommandService, "Usa")
 Rel(disputesController, disputeQueryService, "Usa")
 Rel(disputesController, verifierFacade, "¿Es Verificador habilitado?")
+Rel(mobileApps, reportsController, "Request HTTP", "HTTPS/JSON")
+Rel(reportsController, disputeCommandService, "ReportVerifierDecisionCommand")
 
 Rel(credentialPublisher, escalateHandler, "CertificateFlaggedSuspicious (tras el commit)")
 Rel(escalateHandler, disputeCommandService, "Abre la disputa")
@@ -42,5 +49,9 @@ Rel(disputeCommandService, verifierFacade, "Pedir Verificadores disponibles y su
 Rel(disputeCommandService, reputationFacade, "¿Cuáles son senior?")
 Rel(disputeCommandService, credentialFacade, "Enviar la resolución (auténtico o fraudulento)")
 Rel(disputeQueryService, credentialFacade, "Pedir el certificado a revisar")
+Rel(disputeCommandService, caseFacade, "Pedir el caso reportado y marcarlo como reportado")
+Rel(disputeCommandService, applySanctionHandler, "VerifierSanctioned (tras el commit)")
+Rel(disputeCommandService, notifyAssigned, "DisputeAssigned (tras el commit)")
+Rel(notifyAssigned, notificationsFacade, "Enviar push al Verificador")
 
 @enduml

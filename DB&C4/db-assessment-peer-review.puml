@@ -45,7 +45,9 @@ entity "<color:#FFFFFF><b>assessment_attempts</b></color>" as assessment_attempt
 entity "<color:#FFFFFF><b>verification_cases</b></color>" as verification_cases #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * id : integer <<PK>>
   --
-  * attempt_id : integer <<UK>> <<ref>>
+    attempt_id : integer <<UK*>> <<ref>>
+    submission_id : integer <<UK*>> <<ref>>
+    certificate_id : integer <<UK*>> <<ref>>
   * student_id : integer <<ref>>
     verifier_user_id : integer <<ref>>
     previous_verifier_user_id : integer <<ref>>
@@ -65,6 +67,7 @@ entity "<color:#FFFFFF><b>verification_cases</b></color>" as verification_cases 
     review_deadline_unit : varchar(20)
     deadline_missed_at : timestamptz
   * reassignment_count : integer
+    reported_at : timestamptz
 }
 entity "<color:#FFFFFF><b>verifier_profiles</b></color>" as verifier_profiles #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * id : integer <<PK>>
@@ -76,6 +79,30 @@ entity "<color:#FFFFFF><b>verifier_profiles</b></color>" as verifier_profiles #b
   * rating : double precision
   * review_count : integer
   * created_at : timestamptz
+  * founder : boolean
+}
+entity "<color:#FFFFFF><b>final_demonstrations</b></color>" as final_demonstrations #back:FFFFFF;header:2F5F8A;line:2F5F8A {
+  * id : integer <<PK>>
+  --
+  * student_id : integer <<ref>>
+  * learning_path_id : integer <<UK*>> <<ref>>
+  * skill_tag : varchar(100)
+  * verifier_user_id : integer <<ref>>
+  * modality : varchar(30)
+    scheduled_at : timestamptz
+  * started_at : timestamptz
+  * due_at : timestamptz
+  * instructions : varchar(2000)
+  * status : varchar(30)
+    video_storage_reference : varchar(300)
+    video_content_type : varchar(50)
+    video_size_bytes : bigint
+    video_submitted_at : timestamptz
+    score : integer
+    feedback : varchar(1000)
+    reviewed_at : timestamptz
+  * created_at : timestamptz
+  * updated_at : timestamptz
 }
 entity "<color:#FFFFFF><b>review_deadline_policies</b></color>" as review_deadline_policies #back:FFFFFF;header:2F5F8A;line:2F5F8A {
   * plan : varchar(20) <<PK>>
@@ -95,24 +122,38 @@ entity "<b>users</b>\n<size:9>(Identity & Access)</size>" as users <<ref>> #back
 entity "<b>path_nodes</b>\n<size:9>(Learning Path Engine)</size>" as path_nodes <<ref>> #back:F5F5F5;header:DADADA;line:9E9E9E {
   * id : integer <<PK>>
 }
+entity "<b>learning_paths</b>\n<size:9>(Learning Path Engine)</size>" as learning_paths <<ref>> #back:F5F5F5;header:DADADA;line:9E9E9E {
+  * id : integer <<PK>>
+}
+entity "<b>certificates</b>\n<size:9>(Credential Verification)</size>" as certificates <<ref>> #back:F5F5F5;header:DADADA;line:9E9E9E {
+  * id : integer <<PK>>
+}
 assessment_blueprints ||..o| assessment_attempts : "blueprint_id"
 users ||..o{ assessment_attempts : "student_id"
 assessment_attempts ||..o| verification_cases : "attempt_id"
 users ||..o{ verification_cases : "student_id / verifier_user_id /\nprevious_verifier_user_id"
 path_nodes ||..o{ verification_cases : "path_node_id"
+certificates ||..o| verification_cases : "certificate_id"
+learning_paths ||..o{ final_demonstrations : "learning_path_id"
+users ||..o{ final_demonstrations : "student_id / verifier_user_id"
 users ||..o| verifier_profiles : "verifier_user_id"
 users ||..o{ review_deadline_policies : "updated_by_user_id"
 legend bottom left
   <b>Notación</b>: <b>●</b> NOT NULL · <b><<PK>></b> clave primaria · <b><<FK>></b> FOREIGN KEY física ·
   <b><<ref>></b> referencia por id sin FOREIGN KEY (otro agregado o Bounded Context) · <b><<UK>></b> único (<b>UK*</b> índice único parcial)
   Línea continua: FOREIGN KEY física · Línea discontinua: referencia lógica por id · Tablas grises: tablas de otro Bounded Context
-  Esquema final de las migraciones Flyway V1–V10 (PostgreSQL). varchar = character varying · timestamptz = timestamp with time zone
+  Esquema de las migraciones Flyway V1–V10, el origen del caso y la demostración final (V14, V20, V21) y las reglas de negocio (V25, V26) (PostgreSQL). varchar = character varying · timestamptz = timestamp with time zone
   <b>Restricciones e índices</b>
-  • verification_cases: UNIQUE (attempt_id), UNIQUE parcial (student_id, path_node_id) WHERE status <> 'Resolved'
-  • CHECK case_type IN ('Quiz','MiniProject'); review_deadline_unit IN ('Hours','BusinessDays')
+  • verification_cases: UNIQUE parcial (attempt_id), (submission_id) y (certificate_id) WHERE no es NULL; UNIQUE parcial (student_id, path_node_id) WHERE status <> 'Resolved'
+  • CHECK num_nonnulls(attempt_id, submission_id, certificate_id) = 1: el caso viene de un quiz, un miniproyecto o un certificado de riesgo medio
+  • CHECK case_type IN ('Quiz','MiniProject','Certificate'); review_deadline_unit IN ('Hours','BusinessDays'); reported_at: el Estudiante reportó la decisión
   • INDEX (student_id, opened_at): cuota mensual de escalamientos; INDEX parcial (review_due_at) WHERE status = 'Assigned'
   • assessment_attempts: UNIQUE (blueprint_id)
   • review_deadline_policies: CHECK plan IN ('Free','Premium'), amount > 0
+  • verifier_profiles.founder DEFAULT false: Verificador fundador, se marca una sola vez directo en la base de datos
+  • final_demonstrations: CHECK modality IN ('AdvancedProject','SupervisedExam'); status IN ('Scheduled','VideoSubmitted','Approved','Rejected','Cancelled','Expired')
+  • CHECK due_at > started_at (3 días o 24 h); score BETWEEN 0 AND 100; student_id <> verifier_user_id; scheduled_at ya no se escribe
+  • UNIQUE parcial (learning_path_id) WHERE status IN ('Scheduled','VideoSubmitted','Approved'); INDEX (verifier_user_id, due_at); INDEX parcial (due_at) WHERE status = 'Scheduled'
 endlegend
 
 @enduml
