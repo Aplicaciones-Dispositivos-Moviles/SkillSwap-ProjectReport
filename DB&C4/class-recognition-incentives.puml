@@ -47,11 +47,13 @@ package "Recognition & Incentives" {
     enum ResolvedCaseType {
         QUIZ
         MINI_PROJECT
+        CERTIFICATE
     }
 
     class CreditRewards <<Domain Service>> {
         +{static} PER_RESOLVED_MINI_PROJECT: int = 40
         +{static} PER_RESOLVED_QUIZ: int = 25
+        +{static} PER_RESOLVED_CERTIFICATE: int = 25
         +{static} forResolvedCase(caseType: ResolvedCaseType): Credits
     }
 

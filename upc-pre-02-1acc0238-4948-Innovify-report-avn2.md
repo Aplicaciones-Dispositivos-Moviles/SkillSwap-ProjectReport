@@ -2,9 +2,10 @@
   <img src="public/assets/images-doc/Logo-Upc.png" alt="Logo UPC" width="150">
 </p>
 
-<h3 align="center">Universidad Peruana de Ciencias Aplicadas</h3>
-
-<h3 align="center">Carrera de Ingeniería de Software</h3>
+<p align="center">
+Universidad Peruana de Ciencias Aplicadas<br>
+Carrera de Ingeniería de Software
+</p>
 
 <br>
 
@@ -14,47 +15,44 @@
 </p>
 
 <p align="center">
-<strong>NRC</strong><br>
-4948
+NRC<br>
+<strong>4948</strong>
+</p>
+
+<h3 align="center">Informe del Trabajo Final</h3>
+
+<p align="center">
+Docente<br>
+<strong>Reyes Rodriguez, Eduardo Martin</strong>
 </p>
 
 <p align="center">
-<strong>Docente</strong><br>
-Eduardo Martin Reyes Rodriguez
-</p>
-
-<h2 align="center">Informe de Trabajo Final</h2>
-
-<p align="center">
-<strong>Equipo</strong><br>
-Innovify
+Equipo<br>
+<strong>Innovify</strong>
 </p>
 
 <p align="center">
-<strong>Proyecto</strong><br>
-SkillSwap
-</p>
-
-<h3 align="center">Integrantes</h3>
-
-<div align="center">
-
-| Código | Apellidos y nombres |
-| :--- | :--- |
-| U201924127 | Alberca Saavedra, Víctor Manuel |
-| U20231C792 | Becerra Ninahuanca, Luis Angel |
-| U201724692 | Komatsu Dueñas, David |
-| U20241D958 | Lopez Montalvo, Kevin Edu |
-| U202423711 | Sulca Sánchez, Piero Angel | 
-
-</div>
-
-<p align="center">
-<strong>Período 202620</strong>
+Proyecto<br>
+<strong>SkillSwap</strong>
 </p>
 
 <p align="center">
-Noviembre 2026
+<strong>Integrantes</strong>
+</p>
+
+<p align="center">
+u201924127 - Alberca Saavedra, Víctor Manuel<br>
+u20231c792 - Becerra Ninahuanca, Luis Angel<br>
+u201724692 - Komatsu Dueñas, David<br>
+u20241d958 - Lopez Montalvo, Kevin Edu<br>
+u202423711 - Sulca Sánchez, Piero Angel
+</p>
+
+<br>
+
+<p align="center">
+<strong>Periodo 202620</strong><br>
+<strong>Diciembre 2026</strong>
 </p>
 
 <div style="page-break-after: always;"></div>
@@ -82,6 +80,20 @@ Noviembre 2026
 | **v.15.AV2** | 12/11/2026 | Sulca Sánchez, Piero Angel | Se registró la primera versión del video About the Team: URL en Microsoft Stream y en YouTube, duración, cuadro representativo (Figura 177) y pauta real de secciones (Tabla 39); se actualizó su fila en el Anexo C. |
 | **v.16.AV2** | 12/11/2026 | Sulca Sánchez, Piero Angel | Se registraron en 4.2.2.4 (Tabla 29) los commits representativos de la reorganización por bounded contexts y el rediseño de la app del Estudiante (PR #24), de la actualización del Android Gradle Plugin y del saldo de SkillCredits en la app del Verificador (PR #8 y #9) y de la descarga directa de los APK en el Landing Page (PR #15); se completaron los aportes de Sulca Sánchez en Project Report Collaboration Insights. |
 | **v.17.AV2** | 12/11/2026 | Alberca Saavedra, Víctor Manuel | Se actualizaron las versiones de las aplicaciones (app nativa 1.3 y app Flutter 1.0.1) y su distribución mediante GitHub Releases en 2.5.3, 4.1.4, 4.2.2.8 (Tabla 33, procedimientos y Figuras 155 y 156) y el Anexo A, que ahora incluye los enlaces de descarga directa de los dos APK; se actualizó la descripción del Landing Page en 4.2.2.8 (descarga directa, términos y condiciones, idioma y accesibilidad); y se agregó la Figura 160 con los gráficos de contribuciones de los repositorios. |
+| **v.18.TB2** | 25/11/2026 | Alberca Saavedra, Víctor Manuel | Se corrigió la **Carátula**, con la relación de integrantes sin líneas de separación, según la plantilla; se actualizaron las versiones de las aplicaciones a 1.4 (Estudiante) y 1.0.2 (Verificador) en 2.5.3.3, 4.1.4, 4.2.2.8, las Conclusiones y el Anexo A; se agregó la sección **4.2.3 Sprint 3**, con el Sprint Planning 3 (29/11/2026, 15:00, Google Meet), la matriz de líderes y colaboradores, el Sprint Backlog 3 y la estructura de las evidencias del Sprint Review, con las Figuras 161 a 166 y las Tablas 34 a 36, y la evidencia de despliegue de las versiones 1.4 y 1.0.2; y se agregaron las secciones TB2 de **Project Report Collaboration Insights** y **Student Outcome**. |
+| **v.19.TB2** | 25/11/2026 | Alberca Saavedra, Víctor Manuel | Se completó la sección **4.2.3 Sprint 3** con los datos reales de la aplicación Flutter del Verificador: el Sprint Backlog 3 (T78 a T82, 37 horas), los commits (Tabla 37) y las pruebas (Tabla 38) de los PR #16 a #19, la matriz de líderes y colaboradores, las evidencias del Sprint Review y los analíticos de colaboración; se completó la sección TB2 de **Project Report Collaboration Insights** con los commits por integrante y se actualizó la recomendación 2 de las **Conclusiones**. |
+| **v.20.TB2** | 02/12/2026 | Alberca Saavedra, Víctor Manuel | Se agregó el enlace del video del Sprint 3 en 4.2.3.6 y se corrigió el formato de las figuras: cada imagen tiene ahora su propio número, título y nota inmediatamente debajo. Se separaron las figuras de 4.2.2.9 (Figuras 160 a 163), 4.2.3.6 (Figuras 167 a 171) y 4.2.3.8 (Figuras 172 y 173), y las capturas de Project Report Collaboration Insights (AV2 y TB2) llevan cada una su nota; las figuras siguientes se renumeraron y se actualizó el índice de figuras. |
+| **v.21.TB2** | 03/12/2026 | Komatsu Dueñas, David | Se sincronizó el Sprint 3 con los repositorios al 3 de diciembre de 2026:<br><br>**Student Outcome** (acciones de TB2 de Komatsu Dueñas, David en los dos criterios)<br><br>**Capítulo II:** 2.4.3 Product Backlog (columna Sprint con las pantallas y mejoras agregadas en los Sprints 2 y 3, y cobertura de las 14 historias del Verificador en la Tabla 10); 2.5.3.3 Software Architecture Deployment Diagrams (Deployment Diagram regenerado con las versiones 1.5 de la app nativa y 1.0.2 de la app Flutter publicadas en GitHub Releases, que se agrega como servicio externo, y nota de la Figura 74)<br><br>**Capítulo IV:** 4.1.4 (versiones de las aplicaciones y nota de la Figura 122); 4.2.3.1 (tasks agregadas después del Sprint Planning 3); 4.2.3.2 (Tabla 35, matriz de líderes y colaboradores); 4.2.3.3 (Tabla 36, Sprint Backlog 3 con las tasks T78 a T82 repartidas una por integrante y las nuevas T83 a T93, las 16 en Done, y Figura 165 con la lista Sprint 3 de Trello); 4.2.3.4 (commits de los PR #43 y #45 del backend, #29, #31 y #33 de la app nativa y #20 y #22 de la app Flutter en la Tabla 37, y nota sobre las sesiones conjuntas del equipo); 4.2.3.5 (pruebas en la Tabla 38 y resultados al 3 de diciembre de 2026); 4.2.3.7 (respuestas modificadas de la evidencia de la disputa y del certificado); 4.2.3.8 (despliegue del backend, versión 1.5 de la app nativa, estado de la app Flutter sin release del Sprint 3 y la internacionalización integrada en `develop`, sin release); 4.2.3.9 (commits por repositorio e integrante hasta el 3 de diciembre de 2026)<br><br>**Conclusiones** (recomendaciones 2 y 7) y **Anexo A** (versiones de las aplicaciones) |
+| **v.22.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se actualizó la sección **Project Report Collaboration Insights (TB2)** con los 26 commits de los PR #116 a #129 hasta el 3 de diciembre de 2026 y se agregó su entrada en el contenido del informe. |
+| **v.23.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se reemplazó la Figura 172 por el release 1.5 de la app del Estudiante en GitHub Releases, con su nota, y se agregó el **Student Outcome** de TB2 de Alberca Saavedra, Víctor Manuel; Becerra Ninahuanca, Luis Angel; y Sulca Sánchez, Piero Angel. |
+| **v.24.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se reorganizó la columna «Acciones realizadas» del **Student Outcome**: ahora se agrupa por entrega (AV1, TB1, AV2 y TB2) y, dentro de cada una, aparecen los cinco integrantes en orden alfabético; los textos no se modificaron. |
+| **v.25.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se actualizó la app del Estudiante a la versión 1.6 (código de versión 6, 3 de diciembre de 2026, con la internacionalización y los Términos y Condiciones): se reemplazó la Figura 172 por el release 1.6 con su nota y se actualizaron 2.5.3.3, 4.1.4, 4.2.3.3, 4.2.3.4 (Tabla 37), 4.2.3.8, 4.2.3.9, el Anexo A y el **Student Outcome** de TB2 de Alberca Saavedra, Víctor Manuel. |
+| **v.26.TB2** | 03/12/2026 | Alberca Saavedra, Víctor Manuel | Se agregó la Figura 173 (tarjeta de descarga del Landing Page con la versión 1.6 de la app del Estudiante), con lo que las Figuras 173 a 191 pasan a ser las Figuras 174 a 192, y se actualizaron 4.2.3.4 (Tabla 37 con los commits del Landing Page), 4.2.3.8 y 4.2.3.9. En las **Conclusiones** se agregó el párrafo de cierre del Sprint 3 y se corrigió la recomendación 7 (la internacionalización ya está publicada en la versión 1.6 del Estudiante). |
+| **v.27.TB2** | 04/12/2026 | Sulca Sánchez, Piero Angel | Se publicó la versión 1.1.0 de la app del Verificador y se actualizaron los siguientes tópicos:<br><br>**Capítulo II:** 2.5.3.2 Software Architecture Container Level Diagrams (Container Diagram rehecho en Structurizr DSL con la base de datos local SQLite de la app del Estudiante, las notificaciones push a las dos apps y RevenueCat como integración preparada con el cobro simulado, y nota de la Figura 73); 2.5.3.1 Software Architecture Context Level Diagrams (Context Diagram rehecho en Structurizr DSL, texto y nota de la Figura 72); 2.5.3.3 Software Architecture Deployment Diagrams (Deployment Diagram rehecho en Structurizr DSL con las versiones 1.6 de la app nativa y 1.1.0 de la app Flutter, y nota de la Figura 74); 2.6.8.5 (Component Diagram de Subscription & Billing con el adaptador simulado activo, nota de la Figura 96)<br><br>**Capítulo IV:** 4.1.4 (versión 1.1.0 de la app del Verificador); 4.2.3.4 (`release/v1.1.0` y su commit en la Tabla 37); 4.2.3.8 (release 1.1.0 y Figura 174 con su captura)<br><br>**Conclusiones** (Sprint 3 y recomendaciones 2, 4 y 7) y **Anexo A** (versión de la app del Verificador) |
+| **v.28.TB2** | 04/12/2026 | Sulca Sánchez, Piero Angel | Se publicaron las versiones 1.2.0 y 1.2.1 de la app del Verificador (notificaciones push, revisión de las demostraciones finales y videos, archivos y enlaces abiertos dentro de la app) y se actualizaron los siguientes tópicos:<br><br>**Capítulo II:** 2.5.3.3 Software Architecture Deployment Diagrams (versión 1.2.1 de la app Flutter en el texto y en la nota de la Figura 74)<br><br>**Capítulo IV:** 4.1.4 (versión 1.2.1 de la app del Verificador); 4.2.3.4 (ramas y PR del backend, la app Flutter y el Landing Page, y sus commits en la Tabla 37); 4.2.3.8 (releases 1.2.0 y 1.2.1, prueba de las notificaciones push en producción y Figura 174 reemplazada por el release 1.2.1)<br><br>**Conclusiones** (Sprint 3 y recomendación 2) y **Anexo A** (versión de la app del Verificador) |
+| **v.29.TB2** | 04/12/2026 | Sulca Sánchez, Piero Angel | Se definieron las reglas finales de negocio acordadas el 4 de diciembre de 2026 (habilitación del Verificador al completar la ruta y aprobar la demostración final, Verificadores fundadores, reportes y sanciones, certificados según su nivel de riesgo, demostración final con «Iniciar» y plazo de entrega, apelaciones revisadas por otro Verificador común, espera tras reprobar un *quiz*, rúbrica como guía y ningún examen de ingreso) y se eliminaron las contradicciones del informe en los siguientes tópicos:<br><br>**Capítulo I:** 1.1.1 Descripción de la Startup y Rol del Verificador; 1.2.2.2 Lean UX Assumptions; 1.2.2.3 Lean UX Hypothesis Statements (hipótesis 4 y 7); 1.3 Segmentos objetivo<br>**Capítulo II:** 2.1.2 Estrategias y tácticas frente a competidores; 2.3.6 Ubiquitous Language (Tabla 7, con los términos Verificador fundador, Reporte, Sanción y Suspensión); 2.4 Requirements specification (To-Be Scenario Mapping del Verificador, Figura 24); 2.4.1 User Stories (EP08; US09, US15 a US18, US22, US25, US27 a US30, US34, US35, US38 y US42; TS06, TS07 y TS10; US36 pasa a EP05; nueva US46 Reporte de la decisión de un Verificador); 2.4.2 Impact Mapping; 2.4.3 Product Backlog (Tabla 10, 58 historias y 214 Story Points); 2.5.1 EventStorming (ajustes posteriores a la sesión), 2.5.1.1 Candidate Context Discovery, 2.5.1.2 Domain Message Flows Modeling y 2.5.1.3 Bounded Context Canvases; 2.5.2 Context Mapping; 2.5.3.1 Software Architecture Context Level Diagrams; 2.6.2 Credential Verification, 2.6.3 Learning Path Engine, 2.6.4 Assessment & Peer Review (agregado `FinalDemonstration`, columna `founder`, caso de tipo `CERTIFICATE`, espera del *quiz* y retiro de `POST /api/v1/verifier-profiles`), 2.6.5 Reputation, 2.6.6 Recognition & Incentives y 2.6.7 Moderation & Disputes (reporte `POST /api/v1/verification-cases/{id}/report` y sanción aplicada en la misma transacción que la resolución)<br>**Capítulo III:** 3.1.2.3 SEO Tags and Meta Tags; 3.1.4 Mobile Applications UX/UI Design; notas de las Figuras 111, 112, 115, 118 y 119 (pantalla 04b «Cómo ser Verificador»)<br>**Capítulo IV:** 4.2.1.7 Services Documentation Evidence (endpoint retirado); 4.2.2.3 Sprint Backlog 2 (T67 y T68); 4.2.2.6 Execution Evidence; 4.2.2.7 Services Documentation Evidence (demostración final); 4.3.3 Evaluaciones según Heurísticas (recomendación sobre la habilitación)<br>**Conclusiones:** lecciones aprendidas, Tabla 42 (H4) y Recomendaciones y próximos pasos |
+| **v.30.TB2** | 04/12/2026 | Alberca Saavedra, Víctor Manuel | Se actualizó la app del Estudiante a la versión 1.7 (código de versión 7, 4 de diciembre de 2026, con las reglas finales de negocio): se reemplazó la Figura 172 por el release 1.7 y la Figura 173 por la tarjeta de descarga del Landing Page con la versión 1.7, con sus notas, y se actualizaron 2.5.3.3, 4.1.4, 4.2.3.2, 4.2.3.4 (Tabla 37), 4.2.3.8, 4.2.3.9, las Conclusiones, el Anexo A y el **Student Outcome** de Alberca Saavedra, Víctor Manuel. Se ajustó la **carátula** al formato indicado por el docente y se agregaron en las Conclusiones las recomendaciones 9 y 10 (plan de pago para la IA y formatos de evidencia de otras carreras). |
+| **v.31.TB2** | 04/12/2026 | Alberca Saavedra, Víctor Manuel | Se agregó en el **Anexo B** el enlace del video de la exposición de la entrega TB2. |
 
 <div style="page-break-after: always;"></div>
 
@@ -156,7 +168,7 @@ Durante el desarrollo de la entrega AV2, el equipo mantiene el esquema de colabo
 
 * **Alberca Saavedra, Víctor Manuel (22 commits, PR #90 a #92, #96 a #106 y #108):** corrección del Deployment Diagram y de los diagramas de Contexto y Contenedores por actor; definición del rol del Verificador en 1.1.1 y tienda de cuatro beneficios; papers Q1/Q2 en la Bibliografía; Sprint Planning 2, matriz de líderes y colaboradores, Sprint Backlog 2 y evidencias del Sprint Review (commits, pruebas, endpoints y capturas) de la app nativa, de la app Flutter y del Landing Page; distribución con Firebase App Distribution y traslado del backend a AWS en 4.2.2.8; sección 4.3 Validation Interviews con la evaluación heurística; Conclusiones con las secciones de los tres videos; y, en la versión v.12.AV2 (PR #108), las tres entrevistas del segmento de Verificadores en 4.3.2, sus resultados en Conclusiones, las descripciones de las figuras del Sprint 2 y las capturas de AWS, del Swagger UI, del Sprint Planning 2 y de los videos.
 * **Komatsu Dueñas, David (16 commits, PR #93 a #95 y #107, y los commits de la versión v.13.AV2):** evaluación preliminar del miniproyecto con IA (T56) en el Sprint 2, con sus commits, endpoint y tasks (T54 y T56 en Done) y la corrección de la precisión de los instantes en las evidencias de pruebas (PR #93 a #95, 4 commits); en la versión v.11.AV2 (PR #107, 12 commits), las correcciones de revisión del AV2 descritas en el Registro de Versiones; y en la versión v.13.AV2, la sincronización de las evidencias del Sprint 2 con los repositorios y los despliegues al 11 de noviembre de 2026.
-* **Becerra Ninahuanca, Luis Angel (0 commits en el repositorio del informe en el período):** sus aportes del Sprint 2 son de código y se detallan en 4.2.2.9. Después de la fecha de corte registró en 4.3.2 las tres entrevistas del segmento Personas que quieren aprender (PR #113).
+* **Becerra Ninahuanca, Luis Angel:** sus aportes del Sprint 2 son de código y se detallan en 4.2.2.9. Después de la fecha de corte registró en 4.3.2 las tres entrevistas del segmento Personas que quieren aprender (PR #113).
 * **Lopez Montalvo, Kevin Edu :** sus aportes del Sprint 2 corresponden a la actualización y refinamiento de los artefactos de diseño UX/UI en Figma (guías de estilo, arquitectura de información y componentes visuales del Landing Page y aplicaciones) y al soporte en el contraste de validación de interfaces para la sección 4.3, detallados en los entregables de diseño del equipo.
 * **Sulca Sánchez, Piero Angel :** sus aportes del Sprint 2 son de código y se detallan en 4.2.2.4: en SkillSwap-MobileApp, la reorganización de la app del Estudiante por bounded contexts, su rediseño según los mock-ups de Figma y la corrección del envío duplicado de quizzes (PR #24, 15 commits); en SkillSwap-MobileApp-Flutter, la actualización del Android Gradle Plugin para Flutter 3.50 (PR #8) y la actualización del saldo de SkillCredits al resolver un caso (PR #9); y en SkillSwap-LandingPage, el video About the Team en la página Sobre nosotros (PR #14) y la descarga directa de los APK con el selector Estudiante / Verificador (PR #15). Después de la fecha de corte registró el video About the Team en el informe (PR #116, versión v.15.AV2).
 
@@ -164,11 +176,35 @@ Durante el desarrollo de la entrega AV2, el equipo mantiene el esquema de colabo
   <img src="images-doc/github-contribuciones-informe-av2.png" alt="Gráfico de contribuciones del repositorio del Project Report durante AV2" width="900">
 </p>
 
+*Nota.* Gráfico de contribuciones (GitHub Insights → Contributors) de la rama `main` del repositorio del Project Report, tomado al cierre del AV2, después de integrar `develop` en `main`, con los commits de cada integrante por semana. Elaboración propia.
+
 <p align="center">
   <img src="images-doc/github-commits-informe-av2.png" alt="Historial de commits del repositorio del Project Report durante AV2" width="900">
 </p>
 
-*Nota.* Las capturas corresponden a GitHub Insights (Contributors y Commits) de la rama `main` del repositorio del Project Report, tomadas al cierre del AV2, después de integrar `develop` en `main`. La primera muestra el gráfico de contribuciones, con los commits de cada integrante por semana, y la segunda, el historial de commits del período. Elaboración propia.
+*Nota.* Historial de commits (GitHub Insights → Commits) de la rama `main` del repositorio del Project Report durante el AV2. Elaboración propia.
+
+### TB2
+
+Durante el desarrollo de la entrega TB2, el equipo mantiene el esquema de colaboración de las entregas anteriores: una rama `feature/report-<tema>` por aporte, Conventional Commits, GitFlow y Pull Requests hacia `develop`. El período considerado comienza el 12 de noviembre de 2026, después de la fecha de corte del AV2, y termina el 3 de diciembre de 2026; no se cuentan los commits de merge. Los 26 commits de los PR #116 a #129 se reparten así:
+
+* **Alberca Saavedra, Víctor Manuel (8 commits):** versiones y distribución con GitHub Releases, Landing Page y Anexo A; figuras de Insights, Firebase y GitHub Releases; resultado de las pruebas del backend con Docker; Student Outcome del AV2; y, en esta entrega, la carátula, las versiones 1.4 y 1.0.2, el Student Outcome de TB2, el Sprint 3 con sus evidencias y el enlace de su video, y el formato de las figuras con su nota.
+* **Becerra Ninahuanca, Luis Angel (5 commits):** detalles de las entrevistas de validación, enlaces de los videos y retiro de los nombres de los intérpretes; y, en esta entrega, la actualización de la Tabla 12 de SEO tags con el Landing Page publicado y la captura del historial de commits del TB2.
+* **Komatsu Dueñas, David (9 commits):** la sincronización del Sprint 3 con el trabajo del 2 y 3 de diciembre (Product Backlog, reparto del Sprint Backlog 3 y las nuevas tasks, evidencias, versiones publicadas, Anexo A y Conclusiones), su Student Outcome de TB2, el registro de versiones v.21.TB2 y la captura del Sprint Backlog 3 en Trello.
+* **Sulca Sánchez, Piero Angel (6 commits):** evidencia de código y Collaboration Insights del Sprint 2, y contenido del video About the Team en el Anexo C; y, en esta entrega, la base de datos local SQLite en el Container Diagram, las versiones del Deployment Diagram y el release 1.1.0 de la app del Verificador (Figura 174).
+* **Lopez Montalvo, Kevin Edu:** Landing Page, UI/UX y Video de Producto, Despliegue del Landing Page. Versión corregida y mejorada de artefactos previamente presentados (UI/UX, guías de estilo y arquitectura de información).Versión final del video About-the-Product.Actualización de su fila en Student Outcome.
+
+<p align="center">
+  <img src="images-doc/github-contribuciones-informe-tb2.png" alt="Gráfico de contribuciones del repositorio del Project Report durante TB2" width="900">
+</p>
+
+*Nota.* Gráfico de contribuciones (GitHub Insights → Contributors) de la rama `main` del repositorio del Project Report, tomado al cierre del TB2, después de integrar `develop` en `main`, con los commits de cada integrante por semana. Elaboración propia.
+
+<p align="center">
+  <img src="images-doc/github-commits-informe-tb2.png" alt="Historial de commits del repositorio del Project Report durante TB2" width="900">
+</p>
+
+*Nota.* Historial de commits (GitHub Insights → Commits) de la rama `main` del repositorio del Project Report durante el TB2. Elaboración propia.
 
 
 
@@ -181,6 +217,7 @@ Durante el desarrollo de la entrega AV2, el equipo mantiene el esquema de colabo
   - [AV1](#av1)
   - [TB1](#tb1)
   - [AV2](#av2)
+  - [TB2](#tb2)
 - [Student Outcome](#student-outcome)
 - [Objetivos SMART](#objetivos-smart)
 - [Capítulo I: Presentación](#capítulo-i-presentación)
@@ -240,6 +277,7 @@ Durante el desarrollo de la entrega AV2, el equipo mantiene el esquema de colabo
   - [4.2. Landing Page, Services & Applications Implementation](#42-landing-page-services--applications-implementation)
     - [4.2.1. Sprint 1](#421-sprint-1)
     - [4.2.2. Sprint 2](#422-sprint-2)
+    - [4.2.3. Sprint 3](#423-sprint-3)
   - [4.3. Validation Interviews](#43-validation-interviews)
     - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
     - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
@@ -270,8 +308,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 | :--- | :--- | :--- |
-| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **Alberca Saavedra, Víctor Manuel (AV1):** Lideré la investigación de la tecnología externa (ML Kit, SDK de reconocimiento de texto) a integrar en el proyecto móvil, evaluando sus requisitos técnicos y adaptándolos a la arquitectura móvil nativa. Participé en el diseño estratégico de los Bounded Contexts, incluyendo su rediseño tras el pivote del modelo de negocio.<br><br>**Alberca Saavedra, Víctor Manuel (TB1):** Implementé el backend de seis Bounded Contexts, primero en C# / ASP.NET Core y luego, cuando el curso exigió Java, lo migré a Java 21 con Spring Boot, Spring Data JPA (Hibernate), Spring Security con JWT y PostgreSQL, conservando el mismo esquema de base de datos y el mismo contrato de la API. En el proceso investigué y apliqué por primera vez tecnologías no vistas en clase: la API REST de Gemini para generación de contenido con reintentos y modelos de respaldo, la verificación de compras de Google Play Billing, almacenamiento privado de archivos con URLs firmadas en Cloudinary, y pruebas de integración con JUnit 5, MockMvc y Testcontainers contra una base PostgreSQL real. También investigué y resolví una limitación real de infraestructura: Render no ofrece MySQL administrado de forma nativa, lo que me llevó a migrar todo el diseño de persistencia a PostgreSQL antes de implementarlo.<br><br>**Alberca Saavedra, Víctor Manuel (AV2):** A partir de la retroalimentación del TB1, consolidé la definición del rol del Verificador a partir de las reglas ya implementadas en el modelo de dominio (habilitación por habilidad, rúbrica, plazos, confiabilidad, apelaciones y Verificador senior) y corregí el Deployment Diagram del modelo C4 para dejar fuera el Landing Page, que es un sitio estático independiente de la aplicación móvil. En el Sprint 2 investigué y configuré la infraestructura productiva en AWS EC2 desplegando los contenedores mediante Docker Compose y configurando Caddy como proxy inverso con HTTPS automático, además de gestionar la distribución de las compilaciones móviles (APK) a través de Firebase App Distribution.<br><br>**Becerra Ninahuanca, Luis Angel (AV1):** Investigué patrones de diseño UI/UX específicos para aplicaciones móviles multiplataforma y colaboré en el análisis competitivo y el diseño de entrevistas enfocadas en la experiencia de movilidad de los estudiantes.<br><br>**Becerra Ninahuanca, Luis Angel (TB1):** Al diseñar el Style Guide y los wireframes del Landing Page, tuve que investigar principios de Information Architecture (sistemas de organización, etiquetado y navegación) que no habíamos aplicado formalmente en AV1, y ajustar las decisiones visuales iniciales al constatar que algunas no se alineaban con el tono de comunicación definido para el segmento de Verificadores.<br><br>**Becerra Ninahuanca, Luis Angel (AV2):** En el Sprint 2 desarrollé las tasks T47, T53 y T55 (pantallas del Estudiante en la aplicación nativa) y T58 y T64 (pantallas del Verificador en Flutter). Para ello investigué la gestión de estado reactivo y navegación declarativa tanto en Jetpack Compose (StateFlow y Material 3) como en Flutter (patrón BLoC e inyección de dependencias con `get_it`), logrando mantener la consistencia visual y funcional de un mismo producto para dos actores distintos.<br><br>**Lopez Montalvo, Kevin Edu (AV1):** Documenté el proceso Lean UX y apliqué el aprendizaje sobre persistencia de datos locales en dispositivos para el diseño de los requisitos, estructurando las User Stories bajo un enfoque Mobile-First.<br><br>**Lopez Montalvo, Kevin Edu (TB1):** Al construir los Wireflow y User Flow Diagrams de las pantallas core (ruta de aprendizaje, resolución del quiz), tuve que aprender a representar formalmente las rutas alternativas (unhappy paths) del flujo —como qué pantalla ve el estudiante cuando un quiz no se aprueba— lo cual exigió coordinar con el diseño real del backend en vez de asumir un flujo ideal.<br><br>**Lopez Montalvo, Kevin Edu (AV2):** En el Sprint 2 implementé las tasks T44, T48 y T49 en la aplicación nativa y T57 para contenido compartible de logros. Para lograrlo, investigué la API de CameraX en Android para la captura y previsualización optimizada de documentos físicos, el uso de Room (SQLite) para persistir localmente la ruta de aprendizaje permitiendo su consulta en modo sin conexión (offline-first), y el uso de Android Sharesheet (`Intent.ACTION_SEND`) junto con `FileProvider` para exportar y compartir las credenciales obtenidas.<br><br>**Komatsu Dueñas, David (AV1):** Evalué diferentes estrategias de integración de servicios RESTful y modelé el flujo de mensajes entre los Bounded Contexts aplicando Domain Storytelling adaptado al consumo de APIs desde aplicaciones móviles.<br><br>**Komatsu Dueñas, David (TB1):** Reconocí que parte del flujo de interacción que había modelado con Domain Storytelling en AV1 ya no aplicaba tal cual al construir los prototipos de UI, porque el backend terminó resolviendo ciertos pasos (como la vinculación de certificados) de forma automática y no mediante una pantalla explícita, por lo que tuve que simplificar los mock-ups correspondientes.<br><br>**Komatsu Dueñas, David (AV2):** En el Sprint 2 participé en las tasks T45, T50, T51 y T70 de la aplicación nativa del Estudiante, integradas en `SkillSwap-MobileApp` con los PR #2, #4 y #19, que exigen usar recursos del propio dispositivo: la lectura de la institución, el curso y la fecha del certificado en el dispositivo con el reconocimiento de texto de ML Kit, antes de enviar esos campos al backend (T45, US11); la conservación de las respuestas del quiz en la base de datos local SQLite y su reenvío cuando Android avisa que volvió la conexión (T50 y T51, US21); y la grabación del video de la demostración final con la cámara del dispositivo y su subida desde la aplicación (T70, US29). Para la task T56 (US19) tuve que investigar cómo evaluar con IA la entrega de un miniproyecto, que es un enlace a un repositorio y no un texto. Apliqué la herramienta de contexto de URL de la API de Gemini (`url_context`) para que el modelo lea el repositorio y califique cada criterio de la rúbrica, y procesé la evaluación en segundo plano con un manejador del evento de dominio `MiniProjectSubmitted`, de modo que la entrega quede registrada en estado `Pending` sin esperar a la IA. Como la User Story no fija qué significa una confianza baja, definí en el modelo de dominio la regla de aprobación (puntaje de al menos 70 y confianza de al menos 70 sobre 100) y la apertura del caso de verificación de tipo miniproyecto en los demás casos, con su migración de base de datos (V15) y el endpoint para consultar la evaluación preliminar.<br><br>**Sulca Sánchez, Piero Angel (AV1):** Estudié los fundamentos del diseño estratégico con Domain-Driven Design a partir del material del curso y de las plantillas de la comunidad ddd-crew, y los apliqué para elaborar el EventStorming de SkillSwap en sus diez pasos, el Candidate Context Discovery, los Domain Message Flows y los Bounded Context Canvases, modelados en Excalidraw. Para sustentar el problema del Capítulo I, investigué datos estadísticos sobre la brecha entre la certificación y el dominio práctico, los verifiqué en sus fuentes originales y los cité en formato APA 7.<br><br>**Sulca Sánchez, Piero Angel (TB1):** Al revisar el Context Mapping y los Bounded Context Canvases contra lo realmente implementado en el backend, identifiqué que varias relaciones que había modelado en AV1 (Customer/Supplier directo entre Assessment y Reputation) no correspondían al mecanismo real de eventos de dominio, y tuve que aprender el patrón Published Language para corregir los diagramas de forma consistente con el código.<br><br>**Sulca Sánchez, Piero Angel (AV2):** En el Sprint 2 completé las tasks T46, T61 y T63 en el backend y T60 y T62 en Flutter, además de refactorizar la arquitectura de la app nativa por Bounded Contexts (PR #24) y actualizar el Android Gradle Plugin para Flutter 3.50 (PR #8). Para ello investigué consultas de agregación con JPQL/Criteria en Spring Data JPA para calcular métricas de confiabilidad y suspensión automática de Verificadores en el dominio, así como la gestión de interceptores HTTP con Dio y actualización reactiva de estado en Flutter para reflejar en tiempo real el saldo de SkillCredits al resolver casos.| (AV1) El equipo reconoce la necesidad del aprendizaje permanente al investigar e integrar de manera autónoma tecnologías no vistas en clase, como SDKs externos de reconocimiento de texto y persistencia local en dispositivos, aplicando conceptos de Domain-Driven Design al entorno móvil.<br><br>(TB1) El equipo confirma que ese aprendizaje autónomo se sostuvo al pasar del diseño a la implementación real: construir el backend exigió investigar APIs externas completas (Gemini, Google Play Billing) y resolver restricciones de infraestructura no anticipadas en el diseño original (disponibilidad de motores de base de datos en el proveedor de hosting elegido), evidenciando que actualizar conocimientos no se limita a la etapa de diseño sino que continúa durante la construcción del software.<br><br>(AV2) El equipo confirma que construir las dos aplicaciones móviles exigió adquirir de forma autónoma conocimientos que van más allá de las pantallas: en la aplicación nativa, la lectura del certificado con ML Kit en el dispositivo, la persistencia local con Room/SQLite para consultar la ruta y conservar el quiz sin conexión, el uso de CameraX y la exportación segura de credenciales con FileProvider; en la aplicación Flutter, la organización por Bounded Context con BLoC, Dio y `get_it`, además de la actualización del toolchain de compilación; y en el backend, las consultas de agregación para métricas de reputación, la evaluación de repositorios con Gemini y el despliegue productivo con Docker Compose y Caddy en una instancia de AWS. |
-| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **Alberca Saavedra, Víctor Manuel (AV1):** Al enfrentar el pivote del modelo de negocio a mitad de ciclo, tuve que reevaluar y rediseñar desde cero la estrategia de Bounded Contexts que ya había avanzado, reconociendo que el conocimiento adquirido durante la investigación previa (SUNEDU, matching por embeddings) no era aplicable al nuevo alcance del curso y debía sustituirse por soluciones más simples y viables.<br><br>**Alberca Saavedra, Víctor Manuel (TB1):** Al construir el backend real, reconocí que varias decisiones documentadas en el diseño (rúbrica por criterio, examen de ingreso del Verificador, tres intentos de quiz, pasarela de pago) no eran viables o necesarias dentro del tiempo del Sprint, y que insistir en implementarlas tal cual hubiera significado no entregar un flujo completo y funcional. Reemplacé esas decisiones por un modelo mínimo igualmente riguroso, y luego tuve que volver sobre el propio informe para que el diseño documentado reflejara honestamente lo construido, en vez de dejar un documento que describiera un sistema distinto al que realmente funciona.<br><br>**Alberca Saavedra, Víctor Manuel (AV2):** Al revisar la observación del profesor sobre el Verificador, reconocí que su definición estaba repartida en varias secciones del informe y la reuní en una sola descripción, lo que me obligó a volver a contrastar las reglas del Verificador y del Verificador senior con el modelo implementado. Asimismo, en el Sprint 2, ante el vencimiento de la capa gratuita de la base de datos en Render el 31 de octubre de 2026, reconocí que depender de servicios PaaS gratuitos limita la continuidad operativa del proyecto; por ello asumí el aprendizaje rápido de infraestructura cloud en AWS EC2, Docker Compose y Caddy para migrar todo el entorno productivo a tiempo para la entrega sin afectar el flujo del equipo.<br><br>**Becerra Ninahuanca, Luis Angel (AV1):** Reconocí la necesidad de actualizar el análisis competitivo y las preguntas de entrevista previamente diseñadas, dado que el modelo de negocio original ya no reflejaba la propuesta de valor vigente del proyecto.<br><br>**Becerra Ninahuanca, Luis Angel (TB1):** Reconocí que el Style Guide definido en una primera versión debía replantearse al validarlo contra las pantallas reales de la app, en vez de darlo por cerrado solo porque ya existía un documento.<br><br>**Becerra Ninahuanca, Luis Angel (AV2):** Al desarrollar las pantallas del Estudiante en Jetpack Compose (T47, T53, T55) y las del Verificador en Flutter (T58, T64), reconocí que los mock-ups estáticos no resuelven la gestión de estados asíncronos ni la adaptación a distintas densidades de pantalla en producción; esto me llevó a profundizar de forma continua en la arquitectura reactiva de ambos frameworks para garantizar paridad funcional y de experiencia entre dos plataformas nativas y multiplataforma distintas.<br><br>**Lopez Montalvo, Kevin Edu (AV1):** Documenté el proceso Lean UX y apliqué el aprendizaje sobre persistencia de datos locales en dispositivos para el diseño de los requisitos, estructurando las User Stories bajo un enfoque Mobile-First.<br><br>**Lopez Montalvo, Kevin Edu (TB1):** Reconocí que los User Flows no podían completarse sin antes confirmar con el backend qué reglas de negocio realmente existían (ej. que registrar un certificado no completa un nodo hasta que un Verificador lo valida), lo que me obligó a esperar y ajustar en vez de diseñar el flujo de forma aislada.<br><br>**Lopez Montalvo, Kevin Edu (AV2):** Al implementar la captura de documentos con CameraX (T44), la persistencia local de la ruta con Room (T48, T49) y la exportación de logros (T57), reconocí que diseñar pantallas para el hardware del teléfono exige manejar permisos en tiempo de ejecución, ciclos de vida de la cámara y sincronización de caché local cuando no hay red, obligándome a estudiar el manejo de recursos nativos y políticas de seguridad de archivos (`FileProvider`) en versiones recientes de Android.<br><br>**Komatsu Dueñas, David (AV1):** Reconocí que los flujos de integración entre Bounded Contexts modelados inicialmente debían replantearse por completo tras el cambio de alcance, en vez de simplemente ajustar el software ya diseñado.<br><br>**Komatsu Dueñas, David (TB1):** Reconocí que modelar la interacción sin validarla contra la arquitectura final genera trabajo que luego hay que rehacer, y que coordinar antes con el equipo técnico habría evitado parte del reproceso en los mock-ups.<br><br>**Komatsu Dueñas, David (AV2):** Al participar en T50 y T51 reconocí que la aplicación no puede suponer una conexión estable: el Estudiante puede perderla a mitad del quiz (US21), y conservar su intento exige guardar las respuestas en el dispositivo y reenviarlas después, un comportamiento que no se resuelve en el backend y que obliga a probar la aplicación también sin conexión. Las pruebas de T56 pasaban en mi entorno (macOS, sin las pruebas de integración que requieren Docker), pero cuando el equipo ejecutó la suite completa con Docker en Windows falló una prueba de persistencia: el plazo del miniproyecto leído de PostgreSQL difería del guardado en fracciones de microsegundo, porque el reloj de Windows tiene pasos de 100 ns y PostgreSQL guarda microsegundos. Reconocí que no basta con que las pruebas pasen en una sola máquina, investigué la precisión de los instantes en Java y en PostgreSQL y lo corregí en el PR #22, truncando a microsegundos los instantes del miniproyecto y de su entrega, de modo que el resultado sea el mismo en cualquier sistema operativo.<br><br>**Sulca Sánchez, Piero Angel (AV1):** Al alinear el Capítulo I con el modelo de negocio vigente, reconocí que partes ya redactadas del informe, como el segmento del Coordinador, el canje de SkillCredits y el enfoque en la deserción académica, respondían a un modelo anterior y debían reformularse en lugar de darse por terminadas. Durante el EventStorming, los puntos críticos identificados me llevaron a revisar decisiones del dominio, como la calificación por criterios y el segundo revisor, antes de trasladarlas al diseño, entendiendo que el modelo se refina de forma iterativa.<br><br>**Sulca Sánchez, Piero Angel (TB1):** Reconocí que un Context Mapping elaborado en una etapa temprana del diseño necesita revisarse una vez que el código revela el mecanismo real de comunicación entre contextos, y que mantenerlo actualizado es parte continua del trabajo, no una tarea de una sola vez.<br><br>**Sulca Sánchez, Piero Angel (AV2):** Al integrar las métricas agregadas y la suspensión de Verificadores (T46, T60-T63), reorganizar la app nativa por Bounded Contexts (PR #24) y actualizar el toolchain de Flutter 3.50 (PR #8), reconocí que el mantenimiento evolutivo y la deuda técnica exigen actualizar constantemente el dominio de herramientas de compilación (Gradle) y patrones de arquitectura limpia en cliente, evitando que el crecimiento de funcionalidades degrade la estabilidad del proyecto o genere envíos duplicados en la interfaz.| (AV1) El equipo reconoce que el aprendizaje permanente no se limita a adquirir tecnologías nuevas, sino también a la capacidad de soltar y reformular conocimiento previamente validado cuando el contexto del proyecto cambia, como ocurrió tras el pivote del modelo de negocio de tutorías a verificación de habilidades.<br><br>(TB1) El equipo reconoce que ese mismo principio aplica entre el diseño y la implementación: un documento de arquitectura es una hipótesis de trabajo, no una verdad fija, y la disciplina de volver a corregirlo cuando la construcción revela una limitación real —en vez de dejarlo desactualizado— es en sí misma una forma de aprendizaje permanente aplicada al ciclo de vida completo del software.<br><br>(AV2) El equipo reconoce que el entorno en el que corre el software y sus herramientas cambian continuamente y obligan a seguir aprendiendo: la base de datos gratuita de Render expiró el 31 de octubre de 2026 y el backend tuvo que trasladarse a AWS a pocos días del AV2; una prueba de persistencia que pasaba en macOS falló en Windows por la distinta precisión del reloj; y la actualización del SDK de Flutter y políticas de almacenamiento en Android exigieron refactorizar la arquitectura móvil. Estos casos demuestran que el conocimiento de una plataforma o entorno nunca queda fijo al terminar una funcionalidad, sino que requiere revisión constante cada vez que evoluciona el ecosistema técnico. |
+| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y en especial para su proyecto en soluciones de software.** | **AV1**<br><br>**Alberca Saavedra, Víctor Manuel:** Lideré la investigación de la tecnología externa (ML Kit, SDK de reconocimiento de texto) a integrar en el proyecto móvil, evaluando sus requisitos técnicos y adaptándolos a la arquitectura móvil nativa. Participé en el diseño estratégico de los Bounded Contexts, incluyendo su rediseño tras el pivote del modelo de negocio.<br><br>**Becerra Ninahuanca, Luis Angel:** Investigué patrones de diseño UI/UX específicos para aplicaciones móviles multiplataforma y colaboré en el análisis competitivo y el diseño de entrevistas enfocadas en la experiencia de movilidad de los estudiantes.<br><br>**Lopez Montalvo, Kevin Edu:** Documenté el proceso Lean UX y apliqué el aprendizaje sobre persistencia de datos locales en dispositivos para el diseño de los requisitos, estructurando las User Stories bajo un enfoque Mobile-First.<br><br>**Komatsu Dueñas, David:** Evalué diferentes estrategias de integración de servicios RESTful y modelé el flujo de mensajes entre los Bounded Contexts aplicando Domain Storytelling adaptado al consumo de APIs desde aplicaciones móviles.<br><br>**Sulca Sánchez, Piero Angel:** Estudié los fundamentos del diseño estratégico con Domain-Driven Design a partir del material del curso y de las plantillas de la comunidad ddd-crew, y los apliqué para elaborar el EventStorming de SkillSwap en sus diez pasos, el Candidate Context Discovery, los Domain Message Flows y los Bounded Context Canvases, modelados en Excalidraw. Para sustentar el problema del Capítulo I, investigué datos estadísticos sobre la brecha entre la certificación y el dominio práctico, los verifiqué en sus fuentes originales y los cité en formato APA 7.<br><br>**TB1**<br><br>**Alberca Saavedra, Víctor Manuel:** Implementé el backend de seis Bounded Contexts, primero en C# / ASP.NET Core y luego, cuando el curso exigió Java, lo migré a Java 21 con Spring Boot, Spring Data JPA (Hibernate), Spring Security con JWT y PostgreSQL, conservando el mismo esquema de base de datos y el mismo contrato de la API. En el proceso investigué y apliqué por primera vez tecnologías no vistas en clase: la API REST de Gemini para generación de contenido con reintentos y modelos de respaldo, la verificación de compras de Google Play Billing, almacenamiento privado de archivos con URLs firmadas en Cloudinary, y pruebas de integración con JUnit 5, MockMvc y Testcontainers contra una base PostgreSQL real. También investigué y resolví una limitación real de infraestructura: Render no ofrece MySQL administrado de forma nativa, lo que me llevó a migrar todo el diseño de persistencia a PostgreSQL antes de implementarlo.<br><br>**Becerra Ninahuanca, Luis Angel:** Al diseñar el Style Guide y los wireframes del Landing Page, tuve que investigar principios de Information Architecture (sistemas de organización, etiquetado y navegación) que no habíamos aplicado formalmente en AV1, y ajustar las decisiones visuales iniciales al constatar que algunas no se alineaban con el tono de comunicación definido para el segmento de Verificadores.<br><br>**Lopez Montalvo, Kevin Edu:** Al construir los Wireflow y User Flow Diagrams de las pantallas core (ruta de aprendizaje, resolución del quiz), tuve que aprender a representar formalmente las rutas alternativas (unhappy paths) del flujo —como qué pantalla ve el estudiante cuando un quiz no se aprueba— lo cual exigió coordinar con el diseño real del backend en vez de asumir un flujo ideal.<br><br>**Komatsu Dueñas, David:** Reconocí que parte del flujo de interacción que había modelado con Domain Storytelling en AV1 ya no aplicaba tal cual al construir los prototipos de UI, porque el backend terminó resolviendo ciertos pasos (como la vinculación de certificados) de forma automática y no mediante una pantalla explícita, por lo que tuve que simplificar los mock-ups correspondientes.<br><br>**Sulca Sánchez, Piero Angel:** Al revisar el Context Mapping y los Bounded Context Canvases contra lo realmente implementado en el backend, identifiqué que varias relaciones que había modelado en AV1 (Customer/Supplier directo entre Assessment y Reputation) no correspondían al mecanismo real de eventos de dominio, y tuve que aprender el patrón Published Language para corregir los diagramas de forma consistente con el código.<br><br>**AV2**<br><br>**Alberca Saavedra, Víctor Manuel:** A partir de la retroalimentación del TB1, consolidé la definición del rol del Verificador a partir de las reglas ya implementadas en el modelo de dominio (habilitación por habilidad, rúbrica, plazos, confiabilidad, apelaciones y Verificador senior) y corregí el Deployment Diagram del modelo C4 para dejar fuera el Landing Page, que es un sitio estático independiente de la aplicación móvil. En el Sprint 2 investigué y configuré la infraestructura productiva en AWS EC2 desplegando los contenedores mediante Docker Compose y configurando Caddy como proxy inverso con HTTPS automático, además de gestionar la distribución de las compilaciones móviles (APK) a través de Firebase App Distribution.<br><br>**Becerra Ninahuanca, Luis Angel:** En el Sprint 2 desarrollé las tasks T47, T53 y T55 (pantallas del Estudiante en la aplicación nativa) y T58 y T64 (pantallas del Verificador en Flutter). Para ello investigué la gestión de estado reactivo y navegación declarativa tanto en Jetpack Compose (StateFlow y Material 3) como en Flutter (patrón BLoC e inyección de dependencias con `get_it`), logrando mantener la consistencia visual y funcional de un mismo producto para dos actores distintos.<br><br>**Lopez Montalvo, Kevin Edu:** En el Sprint 2 implementé las tasks T44, T48 y T49 en la aplicación nativa y T57 para contenido compartible de logros. Para lograrlo, investigué la API de CameraX en Android para la captura y previsualización optimizada de documentos físicos, el uso de Room (SQLite) para persistir localmente la ruta de aprendizaje permitiendo su consulta en modo sin conexión (offline-first), y el uso de Android Sharesheet (`Intent.ACTION_SEND`) junto con `FileProvider` para exportar y compartir las credenciales obtenidas.<br><br>**Komatsu Dueñas, David:** En el Sprint 2 participé en las tasks T45, T50, T51 y T70 de la aplicación nativa del Estudiante, integradas en `SkillSwap-MobileApp` con los PR #2, #4 y #19, que exigen usar recursos del propio dispositivo: la lectura de la institución, el curso y la fecha del certificado en el dispositivo con el reconocimiento de texto de ML Kit, antes de enviar esos campos al backend (T45, US11); la conservación de las respuestas del quiz en la base de datos local SQLite y su reenvío cuando Android avisa que volvió la conexión (T50 y T51, US21); y la grabación del video de la demostración final con la cámara del dispositivo y su subida desde la aplicación (T70, US29). Para la task T56 (US19) tuve que investigar cómo evaluar con IA la entrega de un miniproyecto, que es un enlace a un repositorio y no un texto. Apliqué la herramienta de contexto de URL de la API de Gemini (`url_context`) para que el modelo lea el repositorio y califique cada criterio de la rúbrica, y procesé la evaluación en segundo plano con un manejador del evento de dominio `MiniProjectSubmitted`, de modo que la entrega quede registrada en estado `Pending` sin esperar a la IA. Como la User Story no fija qué significa una confianza baja, definí en el modelo de dominio la regla de aprobación (puntaje de al menos 70 y confianza de al menos 70 sobre 100) y la apertura del caso de verificación de tipo miniproyecto en los demás casos, con su migración de base de datos (V15) y el endpoint para consultar la evaluación preliminar.<br><br>**Sulca Sánchez, Piero Angel:** En el Sprint 2 completé las tasks T46, T61 y T63 en el backend y T60 y T62 en Flutter, además de refactorizar la arquitectura de la app nativa por Bounded Contexts (PR #24) y actualizar el Android Gradle Plugin para Flutter 3.50 (PR #8). Para ello investigué consultas de agregación con JPQL/Criteria en Spring Data JPA para calcular métricas de confiabilidad y suspensión automática de Verificadores en el dominio, así como la gestión de interceptores HTTP con Dio y actualización reactiva de estado en Flutter para reflejar en tiempo real el saldo de SkillCredits al resolver casos.<br><br>**TB2**<br><br>**Alberca Saavedra, Víctor Manuel:** En el Sprint 3 completé la pantalla del plazo de actividad del Verificador senior (T78) y llevé el motivo del rechazo de un certificado de punta a punta (T83): en el backend, la migración V24 guarda las observaciones del Verificador senior que resolvió la disputa y el recurso del certificado las expone como `resolutionNotes`, y la app nativa del Estudiante se las muestra. Con las mismas herramientas de Spring Boot y PostgreSQL agregué la búsqueda de certificados de otras cuentas con el mismo archivo, número o código de verificación y la comparación del nombre del titular (`CertificateMatchResource`, T84), que la app Flutter muestra al Verificador, y mostré en el plan del Estudiante el plazo de revisión que define el Verificador senior (T85). Publiqué las versiones 1.5, 1.6 y 1.7 de la app del Estudiante en GitHub Releases, con pruebas en cada cambio, y armé el Sprint 3 del informe.<br><br>**Becerra Ninahuanca, Luis Angel:** En el Sprint 3 me tocó la pantalla de disputas pendientes del Verificador senior (T79), con la lista de disputas pendientes y resueltas, su modelo, su repositorio y su BLoC, que construimos en sesión conjunta. En el informe actualicé la Tabla 12 de etiquetas SEO con el Landing Page publicado (título, descripción y palabras clave de cada página, incluidos Términos y Condiciones) y subí la captura del historial de commits de TB2.<br><br> **Lopez Montalvo, Kevin Edu:** En el Sprint 3 consolidé y actualicé los entregables de interfaz y presentación de **SkillSwap** para el cierre de TB2: realicé el despliegue del Landing Page en producción aplicando buenas prácticas de arquitectura de información y posicionamiento web, revisé y perfeccioné los artefactos previos de UI/UX y guías de estilo para mantener la consistencia visual con la implementación final, y produje la versión final del video About-the-Product presentando las funcionalidades completas de la plataforma.<br><br>**Komatsu Dueñas, David:** En el Sprint 3 me encargué de que las dos aplicaciones cumplan los requisitos de internacionalización, accesibilidad y Términos y Condiciones del enunciado (T86 a T93). En la aplicación nativa del Estudiante investigué el sistema de recursos de Android: dejé el inglés como idioma por defecto en `res/values` y el español latinoamericano en `res/values-b+es+419` (714 cadenas y 10 plurales), llevé a los recursos los textos que armaban los ViewModels, envié el mismo idioma al backend con el encabezado `Accept-Language` y habilité la elección del idioma de la aplicación desde los ajustes de Android 13 o superior. En el registro agregué la aceptación obligatoria de los Términos y Condiciones y de la Política de Privacidad publicados en el Landing Page (T88, US01). En la aplicación Flutter del Verificador aprendí a usar `flutter_localizations` con archivos ARB (332 mensajes en inglés, `es_419` y `es`) y un interceptor de Dio para el `Accept-Language`, y apliqué accesibilidad con `semanticLabel`, tooltips, `Semantics` y áreas táctiles de 48 dp, incluidas las pantallas del rol senior. Además, participé en la sesión conjunta en la que el equipo construyó la pantalla de certificados sospechosos (T81), y sincronicé en el informe el Sprint 3 y el Product Backlog con los repositorios.<br><br>**Sulca Sánchez, Piero Angel:** En el Sprint 3 me corresponde la lectura de la evidencia y la resolución de una disputa (T80), con un `DisputeDetailBloc` que valida las notas antes de enviarlas al backend, y el cierre de la aplicación del Verificador: terminar sus pantallas pendientes y publicar su release en GitHub Releases. También me encargo de actualizar el Diagrama de Contenedores y la tarjeta del Verificador en el Landing Page. | (AV1) El equipo reconoce la necesidad del aprendizaje permanente al investigar e integrar de manera autónoma tecnologías no vistas en clase, como SDKs externos de reconocimiento de texto y persistencia local en dispositivos, aplicando conceptos de Domain-Driven Design al entorno móvil.<br><br>(TB1) El equipo confirma que ese aprendizaje autónomo se sostuvo al pasar del diseño a la implementación real: construir el backend exigió investigar APIs externas completas (Gemini, Google Play Billing) y resolver restricciones de infraestructura no anticipadas en el diseño original (disponibilidad de motores de base de datos en el proveedor de hosting elegido), evidenciando que actualizar conocimientos no se limita a la etapa de diseño sino que continúa durante la construcción del software.<br><br>(AV2) El equipo confirma que construir las dos aplicaciones móviles exigió adquirir de forma autónoma conocimientos que van más allá de las pantallas: en la aplicación nativa, la lectura del certificado con ML Kit en el dispositivo, la persistencia local con SQLite para consultar la ruta y conservar el quiz sin conexión, la captura con la cámara del dispositivo y la exportación segura de credenciales con FileProvider; en la aplicación Flutter, la organización por Bounded Context con BLoC, Dio y `get_it`, además de la actualización del toolchain de compilación; y en el backend, las consultas de agregación para métricas de reputación, la evaluación de repositorios con Gemini y el despliegue productivo con Docker Compose y Caddy en una instancia de AWS. |
+| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **AV1**<br><br>**Alberca Saavedra, Víctor Manuel:** Al enfrentar el pivote del modelo de negocio a mitad de ciclo, tuve que reevaluar y rediseñar desde cero la estrategia de Bounded Contexts que ya había avanzado, reconociendo que el conocimiento adquirido durante la investigación previa (SUNEDU, matching por embeddings) no era aplicable al nuevo alcance del curso y debía sustituirse por soluciones más simples y viables.<br><br>**Becerra Ninahuanca, Luis Angel:** Reconocí la necesidad de actualizar el análisis competitivo y las preguntas de entrevista previamente diseñadas, dado que el modelo de negocio original ya no reflejaba la propuesta de valor vigente del proyecto.<br><br>**Lopez Montalvo, Kevin Edu:** Documenté el proceso Lean UX y apliqué el aprendizaje sobre persistencia de datos locales en dispositivos para el diseño de los requisitos, estructurando las User Stories bajo un enfoque Mobile-First.<br><br>**Komatsu Dueñas, David:** Reconocí que los flujos de integración entre Bounded Contexts modelados inicialmente debían replantearse por completo tras el cambio de alcance, en vez de simplemente ajustar el software ya diseñado.<br><br>**Sulca Sánchez, Piero Angel:** Al alinear el Capítulo I con el modelo de negocio vigente, reconocí que partes ya redactadas del informe, como el segmento del Coordinador, el canje de SkillCredits y el enfoque en la deserción académica, respondían a un modelo anterior y debían reformularse en lugar de darse por terminadas. Durante el EventStorming, los puntos críticos identificados me llevaron a revisar decisiones del dominio, como la calificación por criterios y el segundo revisor, antes de trasladarlas al diseño, entendiendo que el modelo se refina de forma iterativa.<br><br>**TB1**<br><br>**Alberca Saavedra, Víctor Manuel:** Al construir el backend real, reconocí que varias decisiones documentadas en el diseño (rúbrica por criterio, examen de ingreso del Verificador, tres intentos de quiz, pasarela de pago) no eran viables o necesarias dentro del tiempo del Sprint, y que insistir en implementarlas tal cual hubiera significado no entregar un flujo completo y funcional. Reemplacé esas decisiones por un modelo mínimo igualmente riguroso, y luego tuve que volver sobre el propio informe para que el diseño documentado reflejara honestamente lo construido, en vez de dejar un documento que describiera un sistema distinto al que realmente funciona.<br><br>**Becerra Ninahuanca, Luis Angel:** Reconocí que el Style Guide definido en una primera versión debía replantearse al validarlo contra las pantallas reales de la app, en vez de darlo por cerrado solo porque ya existía un documento.<br><br>**Lopez Montalvo, Kevin Edu:** Reconocí que los User Flows no podían completarse sin antes confirmar con el backend qué reglas de negocio realmente existían (ej. que registrar un certificado no completa un nodo hasta que un Verificador lo valida), lo que me obligó a esperar y ajustar en vez de diseñar el flujo de forma aislada.<br><br>**Komatsu Dueñas, David:** Reconocí que modelar la interacción sin validarla contra la arquitectura final genera trabajo que luego hay que rehacer, y que coordinar antes con el equipo técnico habría evitado parte del reproceso en los mock-ups.<br><br>**Sulca Sánchez, Piero Angel:** Reconocí que un Context Mapping elaborado en una etapa temprana del diseño necesita revisarse una vez que el código revela el mecanismo real de comunicación entre contextos, y que mantenerlo actualizado es parte continua del trabajo, no una tarea de una sola vez.<br><br>**AV2**<br><br>**Alberca Saavedra, Víctor Manuel:** Al revisar la observación del profesor sobre el Verificador, reconocí que su definición estaba repartida en varias secciones del informe y la reuní en una sola descripción, lo que me obligó a volver a contrastar las reglas del Verificador y del Verificador senior con el modelo implementado. Asimismo, en el Sprint 2, ante el vencimiento de la capa gratuita de la base de datos en Render el 31 de octubre de 2026, reconocí que depender de servicios PaaS gratuitos limita la continuidad operativa del proyecto; por ello asumí el aprendizaje rápido de infraestructura cloud en AWS EC2, Docker Compose y Caddy para migrar todo el entorno productivo a tiempo para la entrega sin afectar el flujo del equipo.<br><br>**Becerra Ninahuanca, Luis Angel:** Al desarrollar las pantallas del Estudiante en Jetpack Compose (T47, T53, T55) y las del Verificador en Flutter (T58, T64), reconocí que los mock-ups estáticos no resuelven la gestión de estados asíncronos ni la adaptación a distintas densidades de pantalla en producción; esto me llevó a profundizar de forma continua en la arquitectura reactiva de ambos frameworks para garantizar paridad funcional y de experiencia entre dos plataformas nativas y multiplataforma distintas.<br><br>**Lopez Montalvo, Kevin Edu:** Al implementar la captura de documentos con CameraX (T44), la persistencia local de la ruta con Room (T48, T49) y la exportación de logros (T57), reconocí que diseñar pantallas para el hardware del teléfono exige manejar permisos en tiempo de ejecución, ciclos de vida de la cámara y sincronización de caché local cuando no hay red, obligándome a estudiar el manejo de recursos nativos y políticas de seguridad de archivos (`FileProvider`) en versiones recientes de Android.<br><br>**Komatsu Dueñas, David:** Al participar en T50 y T51 reconocí que la aplicación no puede suponer una conexión estable: el Estudiante puede perderla a mitad del quiz (US21), y conservar su intento exige guardar las respuestas en el dispositivo y reenviarlas después, un comportamiento que no se resuelve en el backend y que obliga a probar la aplicación también sin conexión. Las pruebas de T56 pasaban en mi entorno (macOS, sin las pruebas de integración que requieren Docker), pero cuando el equipo ejecutó la suite completa con Docker en Windows falló una prueba de persistencia: el plazo del miniproyecto leído de PostgreSQL difería del guardado en fracciones de microsegundo, porque el reloj de Windows tiene pasos de 100 ns y PostgreSQL guarda microsegundos. Reconocí que no basta con que las pruebas pasen en una sola máquina, investigué la precisión de los instantes en Java y en PostgreSQL y lo corregí en el PR #22, truncando a microsegundos los instantes del miniproyecto y de su entrega, de modo que el resultado sea el mismo en cualquier sistema operativo.<br><br>**Sulca Sánchez, Piero Angel:** Al integrar las métricas agregadas y la suspensión de Verificadores (T46, T60-T63), reorganizar la app nativa por Bounded Contexts (PR #24) y actualizar el toolchain de Flutter 3.50 (PR #8), reconocí que el mantenimiento evolutivo y la deuda técnica exigen actualizar constantemente el dominio de herramientas de compilación (Gradle) y patrones de arquitectura limpia en cliente, evitando que el crecimiento de funcionalidades degrade la estabilidad del proyecto o genere envíos duplicados en la interfaz.<br><br>**TB2**<br><br>**Alberca Saavedra, Víctor Manuel:** Al unir el backend con las dos aplicaciones reconocí que una decisión del Verificador solo sirve si el Estudiante entiende por qué se tomó: un certificado rechazado sin motivo, o un plazo definido por el Verificador senior que el plan del Estudiante no refleja, dejan el proceso incompleto aunque cada pieza funcione sola. También reconocí que debo contrastar lo que escribo en el informe con lo publicado: comprobé que la especificación OpenAPI en AWS (`/v3/api-docs`) incluye el recurso nuevo antes de documentarlo, y que las versiones de los releases coinciden con las del código.<br><br>**Becerra Ninahuanca, Luis Angel:** Al actualizar la Tabla 12 reconocí que las etiquetas SEO del informe deben coincidir con las del Landing Page ya publicado: varias páginas tenían las palabras clave vacías y la descripción del Home hablaba de una verificación genérica y no de la app para Android que se entrega. Esto me mostró que la documentación se revisa contra el producto publicado cada vez que éste cambia.<br><br>**Lopez Montalvo, Kevin Edu:** Al preparar el cierre de la TB2 para SkillSwap, reconocí que el despliegue del Landing Page, el ajuste de los artefactos previos de UI/UX y arquitectura, y la producción del video About-the-Product deben contrastarse directamente con el estado final de la aplicación y de los demás entregables del proyecto, en lugar de dar por válidos los diseños iniciales; esto me mostró que revisar y actualizar los artefactos y la presentación del producto según el estado real del sistema es parte del aprendizaje continuo al cerrar una entrega.<br><br>**Komatsu Dueñas, David:** Al traducir las dos aplicaciones reconocí que la internacionalización no se resuelve al final cambiando textos: las cadenas estaban escritas directamente en las pantallas, en los ViewModels y en los BLoCs, y los mensajes de error del backend debían llegar en el mismo idioma que la interfaz, por lo que tuve que separar los textos de la lógica en cada bounded context y escribir pruebas que comprueben que cada cadena en inglés tiene su traducción con los mismos marcadores (`LocalizationTest` y `l10n_test.dart`). También reconocí que usar Jetpack Compose o los widgets de Material no garantiza la accesibilidad (Rabelo et al., 2026): en la aplicación Flutter, las imágenes no tenían una descripción para el lector de pantalla. Contrastar los requisitos del enunciado con el código, y no solo con el informe, me mostró que debo revisar de forma continua los estándares de cada plataforma (recursos por idioma, idioma por aplicación desde Android 13 y pautas de accesibilidad) cada vez que se agrega una pantalla.<br><br>**Sulca Sánchez, Piero Angel:** Al resolver una disputa desde el celular reconocí que el Verificador senior debe dejar notas claras, porque el Estudiante las lee después como motivo del rechazo (T83), y que por eso la validación de las notas es parte del flujo y no un detalle de la pantalla. Cerrar el proyecto me obliga además a mantener coherentes el código, los diagramas, el Landing Page y los releases. | (AV1) El equipo reconoce que el aprendizaje permanente no se limita a adquirir tecnologías nuevas, sino también a la capacidad de soltar y reformular conocimiento previamente validado cuando el contexto del proyecto cambia, como ocurrió tras el pivote del modelo de negocio de tutorías a verificación de habilidades.<br><br>(TB1) El equipo reconoce que ese mismo principio aplica entre el diseño y la implementación: un documento de arquitectura es una hipótesis de trabajo, no una verdad fija, y la disciplina de volver a corregirlo cuando la construcción revela una limitación real —en vez de dejarlo desactualizado— es en sí misma una forma de aprendizaje permanente aplicada al ciclo de vida completo del software.<br><br>(AV2) El equipo reconoce que el entorno en el que corre el software y sus herramientas cambian continuamente y obligan a seguir aprendiendo: la base de datos gratuita de Render expiró el 31 de octubre de 2026 y el backend tuvo que trasladarse a AWS a pocos días del AV2; una prueba de persistencia que pasaba en macOS falló en Windows por la distinta precisión del reloj; y la actualización del SDK de Flutter y políticas de almacenamiento en Android exigieron refactorizar la arquitectura móvil. Estos casos demuestran que el conocimiento de una plataforma o entorno nunca queda fijo al terminar una funcionalidad, sino que requiere revisión constante cada vez que evoluciona el ecosistema técnico. |
 
 <div style="page-break-after: always;"></div>
 
@@ -316,23 +354,23 @@ Cada integrante del equipo formula dos objetivos SMART (específicos, medibles, 
 
 Innovify es una startup tecnológica del sector educativo que desarrolla soluciones orientadas a la validación de habilidades. Su producto, SkillSwap, es una plataforma móvil dirigida principalmente a estudiantes universitarios y jóvenes profesionales que necesitan complementar sus credenciales con una demostración de que pueden aplicar las habilidades declaradas. La propuesta busca reducir la brecha entre completar una actividad formativa y demostrar el dominio práctico de los conocimientos adquiridos.
 
-SkillSwap organiza la experiencia a partir del objetivo declarado por el Estudiante en lenguaje natural: un modelo de inteligencia artificial generativa lo interpreta y selecciona las habilidades correspondientes, siempre dentro de la taxonomía de habilidades de la plataforma, y a partir de ellas el sistema calcula lo que le falta demostrar y ordena los pasos según sus prerrequisitos para proponer una ruta de certificación, compuesta por nodos que se evalúan mediante un *quiz* o un miniproyecto; toda ruta incluye un mínimo de nodos con entrega práctica. El Estudiante puede incorporar certificados externos, cuyos datos se extraen mediante reconocimiento óptico de caracteres con ML Kit para facilitar su registro y análisis de riesgo documental. Esta extracción no demuestra por sí misma el dominio de la habilidad: la comprobación se realiza mediante esas evaluaciones aplicadas, cuya generación puede ser asistida por inteligencia artificial. Cuando la evaluación automática no resulta suficiente, el caso se asigna a un Verificador habilitado, quien revisa el trabajo guiándose por una rúbrica, decide si lo aprueba o lo rechaza y registra sus observaciones; si no lo aprueba, el Estudiante recibe esas observaciones para reforzar lo necesario. Al completar la ruta, el Estudiante presenta una demostración final asíncrona que también califica un Verificador habilitado, de modo que ninguna certificación se emite sin que una persona haya evaluado su trabajo. La certificación queda respaldada por el historial de evaluaciones y revisiones realizadas en la plataforma.
+SkillSwap organiza la experiencia a partir del objetivo declarado por el Estudiante en lenguaje natural: un modelo de inteligencia artificial generativa lo interpreta y selecciona las habilidades correspondientes, siempre dentro de la taxonomía de habilidades de la plataforma, y a partir de ellas el sistema calcula lo que le falta demostrar y ordena los pasos según sus prerrequisitos para proponer una ruta de certificación, compuesta por nodos que se evalúan mediante un *quiz* o un miniproyecto; toda ruta incluye un mínimo de nodos con entrega práctica. El Estudiante puede incorporar certificados externos, cuyos datos se extraen mediante reconocimiento óptico de caracteres con ML Kit para facilitar su registro y análisis de riesgo documental. Esta extracción no demuestra por sí misma el dominio de la habilidad, por lo que cada certificado se trata según su nivel de riesgo: uno de riesgo bajo (0 a 19) se acepta automáticamente y completa el nodo si corresponde a la habilidad, con una afinidad de 0.7 o más; uno de riesgo medio (20 a 49) lo revisa un Verificador común de esa habilidad, como un caso; y uno de riesgo alto (50 o más) lo revisa un Verificador senior por posible fraude. Los demás nodos se comprueban mediante esas evaluaciones aplicadas, cuya generación puede ser asistida por inteligencia artificial. Cuando la evaluación automática no resulta suficiente, el caso se asigna a un Verificador habilitado, quien revisa el trabajo guiándose por una rúbrica que sugiere una decisión, decide si lo aprueba o lo rechaza y registra sus observaciones; si no lo aprueba, el Estudiante recibe esas observaciones para reforzar lo necesario. Al completar la ruta, el Estudiante inicia una demostración final asíncrona, con un plazo de entrega, que también califica un Verificador habilitado con un puntaje de 0 a 100 (aprueba con 70 o más), de modo que ninguna certificación se emite sin que una persona haya evaluado su trabajo. La certificación queda respaldada por el historial de evaluaciones y revisiones realizadas en la plataforma.
 
-Para revisar casos de otros usuarios, el Estudiante debe habilitarse como Verificador de la habilidad que desea verificar, lo que ocurre al completar el nodo de esa habilidad en su propia ruta. Una vez habilitado, puede participar como Verificador y recibir SkillCredits por cada caso que resuelve, lo apruebe o lo rechace, según el tipo de caso: 40 SkillCredits por un miniproyecto y 25 por un *quiz*, porque revisar un miniproyecto exige más trabajo que revisar un *quiz*. Los SkillCredits constituyen unidades de reconocimiento no monetarias asociadas a su participación y experiencia como Verificador; nunca pueden comprarse con dinero ni transferirse, pero el Verificador puede canjearlos por beneficios dentro de la plataforma: una insignia, por 200 SkillCredits; un certificado de contribución, por 300; una ruta avanzada, por 500; o una certificación patrocinada, por 1 500. Los precios se escalaron junto con los montos por caso para que obtener un beneficio siga requiriendo varios casos resueltos (desde 5 miniproyectos u 8 *quizzes* para la insignia hasta 38 miniproyectos o 60 *quizzes* para la certificación patrocinada); si solo hubieran subido los montos por caso, un beneficio costaría alrededor de un caso y perdería su valor. Por separado, el Verificador obtiene rangos visibles en su perfil profesional según la cantidad de casos de verificación que resuelve, no según su saldo de SkillCredits, de modo que canjear créditos nunca reduce su rango. Los rangos son tres: Bronce, de 0 a 29 casos resueltos; Plata, de 30 a 99; y Oro, desde 100 casos resueltos.
+Para revisar casos de otros usuarios, el Estudiante debe habilitarse como Verificador, lo que ocurre al completar toda su ruta y aprobar la demostración final con un puntaje de 70 o más; con ello queda habilitado en todas las habilidades de esa ruta. Completar un nodo o aprobar un *quiz* no habilita, y no existe un examen de ingreso: la aplicación muestra estos requisitos en la pantalla «Cómo ser Verificador». Los primeros Verificadores, los Verificadores fundadores, los registra Innovify una sola vez, directamente en la base de datos, al lanzar la plataforma; tienen sus habilidades asignadas, son senior desde el primer día y no existe otro mecanismo para agregar fundadores. Una vez habilitado, el Estudiante puede participar como Verificador y recibir SkillCredits por cada caso que resuelve, lo apruebe o lo rechace, según el tipo de caso: 40 SkillCredits por un miniproyecto, 25 por un *quiz* o por un certificado de riesgo medio y 40 por revisar una demostración final, porque revisar un miniproyecto exige más trabajo que revisar un *quiz*. Los SkillCredits constituyen unidades de reconocimiento no monetarias asociadas a su participación y experiencia como Verificador; nunca pueden comprarse con dinero ni transferirse, pero el Verificador puede canjearlos por beneficios dentro de la plataforma: una insignia, por 200 SkillCredits; un certificado de contribución, por 300; una ruta avanzada, por 500; o una certificación patrocinada, por 1 500. Los precios se escalaron junto con los montos por caso para que obtener un beneficio siga requiriendo varios casos resueltos (desde 5 miniproyectos u 8 *quizzes* para la insignia hasta 38 miniproyectos o 60 *quizzes* para la certificación patrocinada); si solo hubieran subido los montos por caso, un beneficio costaría alrededor de un caso y perdería su valor. Por separado, el Verificador obtiene rangos visibles en su perfil profesional según la cantidad de casos de verificación que resuelve, no según su saldo de SkillCredits, de modo que canjear créditos nunca reduce su rango. Los rangos son tres: Bronce, de 0 a 29 casos resueltos; Plata, de 30 a 99; y Oro, desde 100 casos resueltos.
 
-Innovify plantea para SkillSwap un modelo de negocio B2C freemium. Todo Estudiante empieza con un plan gratuito (S/ 0), que le permite tener 1 ruta activa a la vez y hasta 3 rutas en total, y escalar 3 casos al mes a un Verificador, que se revisan en un plazo de hasta 5 días hábiles. Cuando llega a uno de esos límites, la aplicación le muestra la pantalla "Alcanzaste el límite de tu plan", donde puede pasar al plan mensual o continuar con el plan gratuito. El plan mensual cuesta S/ 29,90 al mes, IGV incluido, se cobra mediante Google Play Billing, integrado a través de RevenueCat, y amplía esos límites: hasta 3 rutas activas a la vez, sin tope de rutas en total, y 10 escalamientos al mes a un Verificador, cuyos casos se revisan en 48 horas; además, reduce los tiempos de espera. La ruta avanzada que un Verificador obtiene al canjear SkillCredits no consume el cupo de rutas del plan gratuito. Ningún plan compra la aprobación: las evaluaciones y los criterios son los mismos para todos. No existen pagos directos ni comisiones entre Estudiantes y Verificadores. Además, la supervisión del proceso la ejercen los Verificadores senior, es decir, los Verificadores que alcanzaron el rango Oro y mantienen una confiabilidad de 90 o más, en la escala de 0 a 100 con la que la plataforma la mide: monitorean la confiabilidad de las revisiones, resuelven las disputas por certificados sospechosos y consultan métricas generales sobre la actividad del ecosistema. Las apelaciones, en cambio, las revisa un Verificador distinto del que tomó la decisión original.
+Innovify plantea para SkillSwap un modelo de negocio B2C freemium. Todo Estudiante empieza con un plan gratuito (S/ 0), que le permite tener 1 ruta activa a la vez y hasta 3 rutas en total, y escalar 3 casos al mes a un Verificador, que se revisan en un plazo de hasta 5 días hábiles. Cuando llega a uno de esos límites, la aplicación le muestra la pantalla "Alcanzaste el límite de tu plan", donde puede pasar al plan mensual o continuar con el plan gratuito. El plan mensual cuesta S/ 29,90 al mes, IGV incluido, se cobra mediante Google Play Billing, integrado a través de RevenueCat, y amplía esos límites: hasta 3 rutas activas a la vez, sin tope de rutas en total, y 10 escalamientos al mes a un Verificador, cuyos casos se revisan en 48 horas; además, reduce la espera para volver a intentar un *quiz* reprobado de 24 horas a 4 horas. La ruta avanzada que un Verificador obtiene al canjear SkillCredits no consume el cupo de rutas del plan gratuito. Ningún plan compra la aprobación: las evaluaciones y los criterios son los mismos para todos. No existen pagos directos ni comisiones entre Estudiantes y Verificadores. Además, la supervisión del proceso la ejercen los Verificadores senior, es decir, los Verificadores que mantienen una confiabilidad de 90 o más, en la escala de 0 a 100 con la que la plataforma la mide, y que alcanzaron el rango Oro o son fundadores: monitorean la confiabilidad de las revisiones, resuelven las disputas por certificados de riesgo alto y los reportes de decisiones de Verificadores, y consultan métricas generales sobre la actividad del ecosistema. Las apelaciones, en cambio, las revisa otro Verificador común, distinto del que tomó la decisión original, y su decisión es final.
 
-La asignación de casos se realiza automáticamente considerando la habilidad requerida, el historial y la disponibilidad de los Verificadores. Asimismo, SkillSwap incorpora mecanismos de confianza como la verificación del correo electrónico, el historial auditable de las evaluaciones y la habilitación de Verificadores a partir de las certificaciones obtenidas dentro de la plataforma. Estos mecanismos buscan reducir la dependencia de declaraciones no comprobadas y favorecer un proceso de validación consistente.
+La asignación de casos se realiza automáticamente al Verificador disponible y habilitado en la habilidad requerida con menos casos abiertos, nunca al propio Estudiante; si no hay ninguno, el caso espera. Asimismo, SkillSwap incorpora mecanismos de confianza como la verificación del correo electrónico, el historial auditable de las evaluaciones y la habilitación de Verificadores a partir de las certificaciones obtenidas dentro de la plataforma. Estos mecanismos buscan reducir la dependencia de declaraciones no comprobadas y favorecer un proceso de validación consistente.
 
 #### Rol del Verificador
 
-El Verificador es el actor que sostiene la confiabilidad de las habilidades certificadas en SkillSwap. No es un perfil aparte: es un Estudiante habilitado para una habilidad concreta, cuya tarea es decidir, con criterios estructurados, si el trabajo de otro Estudiante demuestra realmente esa habilidad. La evaluación entre pares es un mecanismo estudiado en la educación superior, donde se analizan tanto su validez como sus beneficios para el aprendizaje (Käpylä y Palvalin, 2025); por eso SkillSwap no la deja a criterio libre, sino que la acota con la habilitación por habilidad, la rúbrica, las apelaciones y la supervisión de la confiabilidad que se describen a continuación.
+El Verificador es el actor que sostiene la confiabilidad de las habilidades certificadas en SkillSwap. No es un perfil aparte: es el mismo Estudiante, con la misma cuenta, habilitado en una o más habilidades, cuya tarea es decidir, con criterios estructurados, si el trabajo de otro Estudiante demuestra realmente esa habilidad. La evaluación entre pares es un mecanismo estudiado en la educación superior, donde se analizan tanto su validez como sus beneficios para el aprendizaje (Käpylä y Palvalin, 2025); por eso SkillSwap no la deja a criterio libre, sino que la acota con la habilitación por habilidad, la rúbrica, las apelaciones y la supervisión de la confiabilidad que se describen a continuación.
 
-* **Cómo se habilita:** completando, en su propia ruta, el nodo de la habilidad que desea verificar. La habilitación es por habilidad, no general.
-* **Qué hace:** revisa los casos de verificación que se abren cuando un intento de evaluación (*quiz* o miniproyecto) no se aprueba. El sistema se los asigna según la habilidad requerida, su historial y su disponibilidad, que el Verificador activa o desactiva. Evalúa la evidencia con la rúbrica y registra su decisión (aprobar o rechazar) con observaciones, dentro del plazo del caso; si el plazo vence, el caso se reasigna a otro Verificador.
-* **Qué recibe:** SkillCredits por cada caso resuelto, lo apruebe o lo rechace (40 por un miniproyecto y 25 por un *quiz*). No son dinero: no se compran ni se transfieren, y se canjean por beneficios de la plataforma (insignia, certificado de contribución, ruta avanzada o certificación patrocinada).
-* **Cómo se supervisa su trabajo:** su confiabilidad, de 0 a 100, se calcula con sus casos resueltos y revertidos, y su rango (Bronce, Plata u Oro) depende de la cantidad de casos resueltos. Si un Estudiante apela un rechazo (una apelación por caso), lo revisa un Verificador distinto del original; si la decisión se revierte, queda registrada en la confiabilidad del Verificador original.
-* **Verificador senior:** es el Verificador con rango Oro y confiabilidad de 90 o más. Además de revisar casos, resuelve las disputas por certificados sospechosos (los confirma como verificados o los rechaza), ordena la reevaluación de resultados aprobados cuando hay dudas, suspende temporalmente a los Verificadores con baja confiabilidad y consulta las métricas agregadas de la plataforma.
+* **Cómo se habilita:** completando toda su ruta y aprobando la demostración final con 70 o más, con lo que queda habilitado en todas las habilidades de esa ruta. Completar un nodo o aprobar un *quiz* no habilita, y no hay examen de ingreso. La habilitación es por habilidad, no general. Los Verificadores fundadores son la excepción: Innovify los registra una sola vez, directamente en la base de datos, al lanzar la plataforma.
+* **Qué hace:** revisa los casos de verificación que se abren cuando un intento de evaluación (*quiz* o miniproyecto) no se aprueba o cuando un certificado tiene riesgo medio, y las demostraciones finales que se le asignan. El sistema le asigna los casos de las habilidades en que está habilitado cuando está disponible, estado que el Verificador activa o desactiva, priorizando al Verificador con menos casos abiertos. Evalúa la evidencia de forma ciega: la rúbrica de 4 niveles por criterio es una guía y la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente, pero decide el Verificador, que aprueba o rechaza con notas obligatorias, dentro del plazo del caso; si el plazo vence, el caso se reasigna a otro Verificador y el primero pierde 5 puntos de confiabilidad.
+* **Qué recibe:** SkillCredits por cada caso resuelto, lo apruebe o lo rechace (40 por un miniproyecto, 25 por un *quiz* o por un certificado de riesgo medio y 40 por revisar una demostración final). No son dinero: no se compran ni se transfieren, y se canjean por beneficios de la plataforma (insignia, certificado de contribución, ruta avanzada o certificación patrocinada).
+* **Cómo se supervisa su trabajo:** su confiabilidad, de 0 a 100, empieza en 100 y descuenta 15 puntos por cada decisión revertida en una apelación, 5 por cada plazo vencido y 25 por cada sanción; su rango (Bronce, Plata u Oro) depende de la cantidad de casos resueltos. Si un Estudiante apela un rechazo (una apelación por caso), lo revisa otro Verificador común, distinto del original, y su decisión es final; si la decisión se revierte, queda registrada en la confiabilidad del Verificador original. Además, el Estudiante puede reportar una decisión, por ejemplo si no se revisó la evidencia o las notas son ofensivas; el reporte abre una disputa y un Verificador senior la desestima o sanciona al Verificador (−25).
+* **Verificador senior:** es el Verificador con confiabilidad de 90 o más y rango Oro, o fundador; si la confiabilidad baja de 90, pierde el estatus, también un fundador. Además de revisar casos, resuelve las disputas por certificados de riesgo alto (los confirma como verificados o los rechaza) y los reportes de decisiones de Verificadores (los desestima o sanciona), ordena la reevaluación de resultados aprobados cuando hay dudas (nunca los propios), suspende con una justificación a los Verificadores con confiabilidad menor a 60 y los reactiva, y consulta las métricas agregadas de la plataforma.
 
 #### Visión
 
@@ -491,7 +529,7 @@ Sabremos que tendremos éxito cuando, durante la validación del producto, al me
 * Creemos que una ruta de certificación estructurada a partir del objetivo del Estudiante y de una taxonomía de habilidades ordenará las capacidades que debe demostrar.
 * Creemos que la extracción mediante OCR recuperará los campos requeridos en al menos el 90% de los certificados cargados, reducirá el esfuerzo de registro y producirá un historial documental auditable.
 * Creemos que los *quizzes* y miniproyectos adaptados a cada habilidad, con contenido evaluativo apoyado por inteligencia artificial generativa, permitirán observar el desempeño del Estudiante.
-* Creemos que habilitar al Verificador solo cuando completa el nodo de una habilidad en su propia ruta permitirá habilitarlo únicamente para las habilidades que haya demostrado.
+* Creemos que habilitar al Verificador solo cuando completa toda su ruta y aprueba la demostración final con 70 o más permitirá habilitarlo únicamente en las habilidades que haya demostrado, las de esa ruta.
 * Creemos que la asignación automática basada en la habilidad requerida, el historial y la disponibilidad reducirá el tiempo necesario para obtener una revisión pertinente.
 * Creemos que los SkillCredits y el historial de casos resueltos mantendrán activo al Verificador sin necesidad de un pago directo.
 * Creemos que permitir al Estudiante apelar la decisión que considere incorrecta hará visible el desempeño de cada Verificador dentro de la aplicación y sostendrá la calidad de las revisiones.
@@ -524,7 +562,7 @@ mediante *quizzes* y miniproyectos adaptados a la habilidad, con contenido evalu
 Creemos que lograremos que menos del 3% de las decisiones de los Verificadores sea revertida en la moderación<br>
 si los Estudiantes que aspiran a actuar como Verificadores<br>
 logran acreditar formalmente que están preparados para revisar una habilidad específica<br>
-mediante la habilitación del Verificador solo al completar el nodo de esa habilidad en su propia ruta.
+mediante la habilitación del Verificador solo al completar toda su ruta y aprobar la demostración final con 70 o más, en todas las habilidades de esa ruta.
 
 **Hipótesis 5: Asignación automática de Verificador**
 
@@ -545,7 +583,7 @@ mediante SkillCredits y un historial de casos resueltos.
 Creemos que lograremos que al menos el 90% de las apelaciones sea resuelto en un plazo máximo de 72 horas<br>
 si los Estudiantes que reciben una revisión<br>
 logran apelar la decisión que consideren incorrecta<br>
-mediante una apelación que revisa un Verificador distinto y que se refleja en la confiabilidad del Verificador original.
+mediante una apelación que revisa otro Verificador común, cuya decisión es final, y que se refleja en la confiabilidad del Verificador original.
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -581,7 +619,7 @@ Asimismo, Rivas Cossio (2023) reporta una tasa de inadecuación ocupacional del 
 
 Este segmento agrupa a las personas que sostienen la confiabilidad de las habilidades verificadas dentro de la plataforma: estudiantes que ya certificaron una habilidad, revisan casos puntuales de otros y supervisan que ese proceso de verificación se mantenga riguroso. En la plataforma este segmento corresponde a un único rol, el Verificador. A diferencia del segmento de aprendizaje, aquí el problema compartido no es "cómo demuestro lo que sé" sino "cómo garantizo que lo que otro demuestra es real" — hoy no existe una forma confiable de comprobar que alguien realmente domina una habilidad que dice tener, y quienes están en posición de validarlo (por experiencia propia o por rol institucional) tampoco cuentan con las herramientas para hacerlo de forma estructurada.
 
-Para comenzar a verificar, la persona primero deberá completar su propia *ruta de certificaciones*, en la cual tendrá que demostrar —mediante certificados validados y evaluaciones aprobadas por la IA— que posee los conocimientos necesarios sobre la habilidad que desea verificar en otros. Una vez habilitada, podrá participar en la *revisión de casos de verificación puntuales*, evaluando el proyecto o portafolio que el estudiante presenta como evidencia frente a una rúbrica estructurada. Por cada caso revisado y resuelto, obtiene *SkillCredits*, un sistema de reconocimiento interno de la plataforma —no monetario y no adquirible— que representa su experiencia y participación, y que también sirve para *demostrar profesionalmente su experiencia* (ej. publicación en LinkedIn).
+Para comenzar a verificar, la persona primero deberá completar su propia *ruta de certificaciones*, en la cual tendrá que demostrar —mediante certificados validados, evaluaciones aprobadas y una demostración final aprobada con 70 o más— que posee los conocimientos necesarios sobre las habilidades que desea verificar en otros. Una vez habilitada, podrá participar en la *revisión de casos de verificación puntuales*, evaluando el proyecto o portafolio que el estudiante presenta como evidencia frente a una rúbrica estructurada. Por cada caso revisado y resuelto, obtiene *SkillCredits*, un sistema de reconocimiento interno de la plataforma —no monetario y no adquirible— que representa su experiencia y participación, y que también sirve para *demostrar profesionalmente su experiencia* (ej. publicación en LinkedIn).
 
 Junto con esta labor de revisión caso por caso, el Verificador también necesita visibilidad y control a nivel de sistema: garantizar que las decisiones tomadas por los Verificadores sean confiables, resolver disputas cuando un certificado resulta sospechoso, revisar de nuevo un caso cuando un estudiante apela una decisión, y acceder a métricas agregadas de la plataforma —qué habilidades tienen mayor demanda, qué certificaciones son más frecuentes, qué áreas presentan mayor tasa de fallo— que solo tienen valor si el propio proceso de verificación detrás es confiable. Cuando un estudiante apela la decisión de un Verificador, un Verificador distinto del que tomó la decisión original revisa de nuevo el caso, protegiendo la integridad de todo lo que un estudiante certifica en la plataforma.
 
@@ -644,15 +682,15 @@ A continuación se presentan las estrategias y tácticas que Innovify implementa
 
 * **Evaluación que ubica al estudiante en su ruta:** Pluralsight demuestra el valor de ubicar al usuario con un test de nivel, y Platzi y roadmap.sh evalúan con exámenes o quizzes automáticos. SkillSwap evalúa cada nodo de la ruta con un quiz o miniproyecto generado por IA, indica el sub-tema exacto que debe reforzar y, cuando la evaluación automática no basta, deriva el caso a un Verificador que ya demostró esa habilidad.
 
-* **Habilitación por habilidad demostrada como garantía de calidad:** Ningún competidor verifica que quien revisa realmente sepa lo que evalúa. SkillSwap reduce ese riesgo exigiendo que todo Verificador complete en su propia ruta el nodo de la habilidad que revisará antes de poder revisar casos de otros. Eso crea un ecosistema de calidad garantizada que ningún competidor puede replicar sin cambiar radicalmente su modelo.
+* **Habilitación por habilidad demostrada como garantía de calidad:** Ningún competidor verifica que quien revisa realmente sepa lo que evalúa. SkillSwap reduce ese riesgo exigiendo que todo Verificador complete su propia ruta y apruebe la demostración final con 70 o más antes de poder revisar casos de otros en las habilidades de esa ruta. Eso crea un ecosistema de calidad garantizada que ningún competidor puede replicar sin cambiar radicalmente su modelo.
 
 * **SkillCredits como incentivo único para el Verificador:** Ninguno de los competidores identificados ofrece un mecanismo de reconocimiento profesional verificable para quien revisa el trabajo de otros. Los SkillCredits son exportables a LinkedIn y acreditan experiencia de revisión técnica real — una credencial de liderazgo que los empleadores valoran y que actualmente no existe en el mercado.
 
-* **Supervisión de Verificadores senior como capa de confianza:** roadmap.sh, Pluralsight y Platzi no tienen una capa de supervisión que resuelva disputas, revise certificados sospechosos ni acceda a métricas reales del proceso. En SkillSwap esa supervisión la ejercen los Verificadores senior, que alcanzaron el rango Oro (100 casos resueltos o más) y mantienen una confiabilidad de 90 o más, en una escala de 0 a 100, lo que hace que las credenciales de SkillSwap sean confiables no solo para el estudiante y el Verificador, sino también para empleadores e instituciones académicas.
+* **Supervisión de Verificadores senior como capa de confianza:** roadmap.sh, Pluralsight y Platzi no tienen una capa de supervisión que resuelva disputas, revise certificados sospechosos ni acceda a métricas reales del proceso. En SkillSwap esa supervisión la ejercen los Verificadores senior, que mantienen una confiabilidad de 90 o más, en una escala de 0 a 100, y alcanzaron el rango Oro (100 casos resueltos o más) o son fundadores, lo que hace que las credenciales de SkillSwap sean confiables no solo para el estudiante y el Verificador, sino también para empleadores e instituciones académicas.
 
 #### Tácticas
 
-* **Programa de Verificadores Fundadores:** Los primeros 100 Verificadores certificados reciben un badge exclusivo y mayor acumulación de SkillCredits por caso resuelto, para construir la masa crítica inicial que hace funcionar la plataforma.
+* **Programa de Verificadores Fundadores:** Innovify registra una sola vez, directamente en la base de datos y al lanzar la plataforma, a los primeros Verificadores, con sus habilidades asignadas y como senior desde el primer día, para construir la masa crítica inicial que hace funcionar la plataforma; los demás Verificadores se habilitan al completar su ruta y aprobar la demostración final.
 
 * **Campaña "Ya aprendiste, ahora demuéstralo":** Dirigida a estudiantes que ya tienen certificados de otras plataformas pero sienten que no tienen peso real ante empleadores. El mensaje es claro: SkillSwap no te pide que vuelvas a aprender — te pide que demuestres lo que ya sabes.
 
@@ -1273,8 +1311,9 @@ En esta sección se presenta el lenguaje ubicuo de SkillSwap: los términos del 
 | Term | Término (español) | Definición |
 | :--- | :--- | :--- |
 | Student | Estudiante | Usuario universitario o joven profesional que declara una meta, sigue una ruta de certificación y demuestra sus habilidades en la plataforma. |
-| Verifier | Verificador | Estudiante que completó en su propia ruta el nodo de una habilidad; queda habilitado para revisar casos de esa habilidad. La supervisión de la calidad del proceso (resolver las disputas por certificados sospechosos y controlar la confiabilidad de otros Verificadores) corresponde al Verificador senior. |
-| Senior Verifier | Verificador senior | Verificador que alcanzó el rango Oro y mantiene una confiabilidad de 90 o más, en la escala de 0 a 100; resuelve las disputas por certificados sospechosos. |
+| Verifier | Verificador | Estudiante que completó toda su ruta y aprobó la demostración final con 70 o más; queda habilitado, con la misma cuenta, para revisar casos de todas las habilidades de esa ruta. Completar un nodo o aprobar un quiz no habilita, y no existe un examen de ingreso. La supervisión de la calidad del proceso (resolver las disputas por certificados de riesgo alto y los reportes de decisiones, y controlar la confiabilidad de otros Verificadores) corresponde al Verificador senior. |
+| Founding Verifier | Verificador fundador | Verificador que Innovify registra una sola vez, directamente en la base de datos, al lanzar la plataforma, con sus habilidades asignadas; es senior desde el primer día mientras mantenga una confiabilidad de 90 o más. No existe otro mecanismo para agregar fundadores. |
+| Senior Verifier | Verificador senior | Verificador que mantiene una confiabilidad de 90 o más, en la escala de 0 a 100, y alcanzó el rango Oro o es fundador; si la confiabilidad baja de 90, pierde el estatus, también un fundador. Resuelve las disputas por certificados de riesgo alto y los reportes de decisiones de Verificadores, ordena reevaluaciones y suspende o reactiva Verificadores. |
 | Visitor | Visitante | Persona que consulta el Landing Page antes de descargar la aplicación o registrarse. |
 | Institutional Email | Correo institucional | Correo con dominio universitario (.edu.pe) que se exige para registrarse como Estudiante. |
 | Career Goal | Meta profesional | Habilidad u objetivo que el Estudiante describe con sus propias palabras y a partir del cual se construye su ruta. |
@@ -1285,33 +1324,36 @@ En esta sección se presenta el lenguaje ubicuo de SkillSwap: los términos del 
 | Paused Learning Path | Ruta pausada | Ruta de certificación que conserva su progreso, pero en la que el Estudiante no puede avanzar. Una ruta queda pausada cuando vence el plan mensual y el Estudiante tenía más rutas activas de las que permite el plan gratuito; vuelve a estar activa si el Estudiante pausa su ruta activa para reactivarla o si se suscribe de nuevo. |
 | Path Node | Nodo de la ruta | Paso de la ruta asociado a una habilidad; puede estar bloqueado, disponible o completado. |
 | Prerequisite | Prerrequisito | Nodo que debe completarse antes de que otro nodo quede disponible. |
-| Certificate | Certificado | Credencial externa (por ejemplo, de Coursera) que el Estudiante registra como evidencia de una habilidad. Un certificado verificado completa el nodo de la habilidad que cubre; uno que solo superó el análisis de riesgo puede vincularse al nodo, pero no lo completa. |
-| Document Risk Assessment | Análisis de riesgo documental | Evaluación de un certificado que detecta inconsistencias, como un titular distinto o fechas incoherentes, y determina su nivel de riesgo. |
-| Suspicious Certificate | Certificado sospechoso | Certificado con riesgo documental alto que se escala a un Verificador senior, quien lo confirma como verificado o lo rechaza. |
+| Certificate | Certificado | Credencial externa (por ejemplo, de Coursera) que el Estudiante registra como evidencia de una habilidad. Según su nivel de riesgo, uno de riesgo bajo (0 a 19) se acepta automáticamente y completa el nodo si corresponde a la habilidad (afinidad de 0.7 o más); uno de riesgo medio (20 a 49) lo revisa un Verificador común de esa habilidad como un caso de tipo certificado; y uno de riesgo alto (50 o más) lo revisa un Verificador senior por posible fraude. Un certificado verificado completa el nodo de la habilidad que cubre. |
+| Document Risk Assessment | Análisis de riesgo documental | Evaluación de un certificado que detecta inconsistencias y determina su nivel de riesgo: suman riesgo un número repetido (+30), un código repetido (+30), un OCR inconsistente (+15), un archivo ya usado por otro (+50) y un nombre distinto (+50). |
+| Suspicious Certificate | Certificado sospechoso | Certificado con riesgo documental alto (50 o más) que se escala a un Verificador senior por posible fraude, quien lo confirma como verificado o lo rechaza. |
 | Duplicate Certificate | Certificado duplicado | Certificado cuyo archivo ya fue registrado antes en la plataforma y que no puede volver a usarse como evidencia. |
 | Assessment | Evaluación | Prueba que comprueba el dominio de la habilidad de un nodo; puede ser un quiz o un miniproyecto. |
-| Quiz | Quiz | Evaluación de cinco preguntas generada para la habilidad de un nodo, que se aprueba con al menos cuatro respuestas correctas (80%). |
+| Quiz | Quiz | Evaluación de cinco preguntas generada para la habilidad de un nodo, que se aprueba con al menos cuatro respuestas correctas (80%). Los intentos no tienen límite y cada uno trae preguntas nuevas, pero tras reprobar el Estudiante espera 24 horas (plan gratuito) o 4 horas (plan mensual) antes del siguiente intento en ese nodo. |
 | Mini-project | Miniproyecto | Entrega práctica que el Estudiante desarrolla para demostrar una habilidad de forma aplicada. |
 | Assessment Attempt | Intento de evaluación | Cada vez que el Estudiante rinde la evaluación de un nodo, con su puntaje y resultado. |
 | Sub-topic | Sub-tema | Parte específica de una habilidad que se usa para indicar al Estudiante qué debe reforzar. |
-| Verification Case | Caso de verificación | Revisión que se abre cuando un intento no se aprueba y que se asigna a un Verificador habilitado. |
-| Case Type | Tipo de caso | Clasificación de un caso de verificación según la evaluación que lo originó: quiz o miniproyecto. Determina cuántos SkillCredits recibe el Verificador al resolverlo. |
-| Rubric | Rúbrica | Conjunto de criterios con los que el Verificador evalúa el trabajo del Estudiante y justifica su decisión. |
+| Verification Case | Caso de verificación | Revisión que se abre cuando un intento no se aprueba o cuando un certificado vinculado a un nodo tiene riesgo medio, y que se asigna a un Verificador habilitado. |
+| Case Type | Tipo de caso | Clasificación de un caso de verificación según lo que lo originó: quiz, miniproyecto o certificado. Determina cuántos SkillCredits recibe el Verificador al resolverlo. |
+| Rubric | Rúbrica | Guía de criterios, con 4 niveles por criterio, con la que el Verificador evalúa el trabajo del Estudiante: la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente, pero decide el Verificador, que aprueba o rechaza con notas obligatorias. |
 | Evidence | Evidencia | Material que respalda un caso, como el intento de evaluación o un enlace a un trabajo del Estudiante. |
 | Case Deadline | Plazo del caso | Tiempo máximo que tiene un Verificador para decidir un caso; al vencer, el caso se reasigna. |
 | Availability | Disponibilidad | Indicador de que un Verificador acepta recibir casos nuevos de sus habilidades habilitadas. |
-| Verifier Reliability | Confiabilidad del Verificador | Indicador de la calidad de las decisiones de un Verificador, calculado a partir de sus casos resueltos y revertidos y expresado en una escala de 0 a 100. |
+| Verifier Reliability | Confiabilidad del Verificador | Indicador de la calidad de las decisiones de un Verificador, expresado en una escala de 0 a 100: empieza en 100 y descuenta 15 puntos por cada decisión revertida en una apelación, 5 por cada plazo vencido y 25 por cada sanción. |
 | Employability Score | Puntaje de empleabilidad | Indicador que resume las habilidades demostradas por un Estudiante dentro de la plataforma. |
-| SkillCredits | SkillCredits | Unidades de reconocimiento no monetarias que recibe un Verificador por cada caso resuelto (40 SkillCredits por un miniproyecto y 25 por un quiz, lo apruebe o lo rechace); forman un saldo canjeable por beneficios de la plataforma y nunca se pueden comprar con dinero ni transferir. |
+| SkillCredits | SkillCredits | Unidades de reconocimiento no monetarias que recibe un Verificador por cada caso resuelto (40 SkillCredits por un miniproyecto, 25 por un quiz y 25 por un certificado, lo apruebe o lo rechace) y por cada demostración final revisada (40 SkillCredits); forman un saldo canjeable por beneficios de la plataforma y nunca se pueden comprar con dinero ni transferir. |
 | Wallet | Billetera | Registro del saldo de SkillCredits de un usuario y de sus movimientos. |
 | Redemption | Canje | Operación con la que el Verificador descuenta SkillCredits de su saldo a cambio de un beneficio canjeable. |
 | Redeemable Benefit | Beneficio canjeable | Beneficio que el Verificador obtiene al canjear SkillCredits: la insignia (200 SkillCredits), el certificado de contribución (300 SkillCredits), que acredita su labor como Verificador, la ruta avanzada (500 SkillCredits), que pone a su disposición una ruta de certificación avanzada, o la certificación patrocinada (1 500 SkillCredits). |
 | Rank | Rango | Nivel visible en el perfil del Verificador que se alcanza según la cantidad de casos de verificación resueltos, no según el saldo de SkillCredits; por eso, canjear créditos no lo reduce. Hay tres rangos: Bronce (0 a 29 casos resueltos), Plata (30 a 99) y Oro (100 o más). |
-| Subscription | Suscripción | Plan mensual opcional, de S/ 29,90 con IGV incluido y cobrado mediante Google Play Billing, integrado a través de RevenueCat, que amplía los límites del plan gratuito (1 ruta activa a la vez, hasta 3 rutas en total y 3 escalamientos al mes, revisados en hasta 5 días hábiles) a hasta 3 rutas activas a la vez, sin tope de rutas en total, y 10 escalamientos al mes, revisados en 48 horas, y reduce los tiempos de espera. |
-| Dispute | Disputa | Caso que revisa un Verificador senior y que se abre cuando un certificado se registra como sospechoso. |
-| Appeal | Apelación | Solicitud del Estudiante para que un Verificador distinto del original revise de nuevo un caso rechazado. Se permite una apelación por caso y, si la decisión se revierte, se registra en la confiabilidad del Verificador original. |
+| Subscription | Suscripción | Plan mensual opcional, de S/ 29,90 con IGV incluido y cobrado mediante Google Play Billing, integrado a través de RevenueCat, que amplía los límites del plan gratuito (1 ruta activa a la vez, hasta 3 rutas en total y 3 escalamientos al mes, revisados en hasta 5 días hábiles) a hasta 3 rutas activas a la vez, sin tope de rutas en total, y 10 escalamientos al mes, revisados en 48 horas, y reduce la espera tras reprobar un quiz de 24 horas a 4 horas. |
+| Dispute | Disputa | Caso que revisa un Verificador senior y que se abre cuando un certificado se registra con riesgo alto o cuando un Estudiante reporta la decisión de un Verificador. |
+| Appeal | Apelación | Solicitud del Estudiante para que otro Verificador común, distinto del original, revise de nuevo un caso rechazado; su decisión es final. Se permite una apelación por caso y, si la decisión se revierte, se registra en la confiabilidad del Verificador original. |
+| Report | Reporte | Denuncia del Estudiante sobre la decisión de un caso resuelto, por ejemplo porque no se revisó la evidencia o porque las notas son ofensivas. Abre una disputa que un Verificador senior desestima o resuelve con una sanción. |
+| Sanction | Sanción | Penalización que un Verificador senior aplica al resolver un reporte contra un Verificador; descuenta 25 puntos de su confiabilidad. |
+| Suspension | Suspensión | Medida con la que un Verificador senior, con una justificación, deja sin casos a un Verificador con confiabilidad menor a 60 (por ejemplo, tras 2 sanciones); sus casos pasan a otros y solo un senior lo reactiva. |
 | Re-evaluation | Reevaluación | Nuevo intento que un Verificador senior habilita cuando existen dudas sobre un resultado. |
-| Final Demonstration | Demostración final | Prueba integral que el Estudiante presenta al completar su ruta y que califica un Verificador. |
+| Final Demonstration | Demostración final | Prueba integral y asíncrona que el Estudiante inicia al completar su ruta: elige la modalidad, presiona «Iniciar», ve el enunciado y sube un video antes del plazo (3 días para el proyecto avanzado y 24 horas para el examen supervisado); si el plazo vence sin video, queda vencida y puede iniciar otra. La califica un Verificador de 0 a 100 y se aprueba con 70 o más; aprobarla certifica la ruta y habilita al Estudiante como Verificador. |
 
 *Nota.* Elaboración propia.
 
@@ -1351,7 +1393,7 @@ En el mapa se observa que con Innovify, Valeria se registra con su correo instit
 
 *Nota.* Elaborado con la herramienta Miro. Elaboración propia.
 
-En el mapa se observa que con Innovify, Rodrigo primero completa en su propia ruta el nodo de la habilidad que revisará, lo que garantiza que quien revisa realmente sabe. Recibe casos asignados automáticamente con información precisa del punto donde falló el estudiante, los revisa frente a una rúbrica estructurada y acumula SkillCredits verificables por cada caso resuelto. Estos SkillCredits los exporta a LinkedIn como credencial profesional, transformando su labor de revisión en reconocimiento real y verificable.
+En el mapa se observa que con Innovify, Rodrigo primero completa su propia ruta y aprueba la demostración final con 70 o más, con lo que queda habilitado en las habilidades de esa ruta, lo que garantiza que quien revisa realmente sabe. Recibe casos asignados automáticamente con información precisa del punto donde falló el estudiante, los revisa guiado por una rúbrica estructurada, que sugiere una decisión sin tomarla por él, y acumula SkillCredits verificables por cada caso resuelto. Estos SkillCredits los exporta a LinkedIn como credencial profesional, transformando su labor de revisión en reconocimiento real y verificable.
 
 ---
 
@@ -1374,7 +1416,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
 | EP05 | Verificación de casos por pares | Como estudiante o Verificador, quiero que los intentos no aprobados se escalen a un Verificador habilitado que los revise frente a una rúbrica, para resolver cada caso de forma justa, rápida y trazable. |
 | EP06 | Demostración final supervisada | Como estudiante, quiero demostrar el dominio integral de mi ruta completada mediante un proyecto avanzado o examen supervisado por video, para obtener una validación final con mayor rigor. |
 | EP07 | SkillCredits y reconocimiento profesional | Como Verificador, quiero acumular, consultar, canjear y exhibir mis SkillCredits, para que mi labor de verificación se convierta en una credencial profesional verificable. |
-| EP08 | Supervisión y calidad del proceso | Como Verificador senior (rango Oro y confiabilidad de 90 o más, en la escala de 0 a 100), quiero resolver disputas, habilitar reevaluaciones, controlar la actividad y confiabilidad de otros Verificadores y consultar métricas de la plataforma, para garantizar la integridad de todo el proceso de verificación. |
+| EP08 | Supervisión y calidad del proceso | Como Verificador senior (confiabilidad de 90 o más, en la escala de 0 a 100, y rango Oro o condición de fundador), quiero resolver disputas por certificados de riesgo alto y reportes de decisiones, habilitar reevaluaciones, controlar la actividad y confiabilidad de otros Verificadores y consultar métricas de la plataforma, para garantizar la integridad de todo el proceso de verificación. |
 | EP09 | Landing Page | Como visitante, quiero conocer la propuesta de valor, los planes y la forma de participar en SkillSwap desde un sitio web público, para decidir si descargo la aplicación y me registro. |
 | EP10 | Infraestructura y despliegue | Como developer, quiero desplegar los servicios RESTful y su base de datos en un entorno público, con validación del esquema al arrancar y documentación OpenAPI accesible, para que la aplicación móvil consuma el backend en producción. |
 
@@ -1473,7 +1515,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero que la ruta considere los certificados que ya tengo validados, para no repetir certificaciones de habilidades que ya demostré.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Generación de ruta con certificados previos</strong><br><strong>Dado que</strong> el estudiante posee un certificado validado que cubre una habilidad requerida por su meta<br><strong>Cuando</strong> el sistema genera la ruta<br><strong>Entonces</strong> el nodo de esa habilidad se registra como completado<br><strong>Y</strong> se vincula al certificado validado<br><br><strong>Escenario 2: Recalculo tras un nuevo certificado</strong><br><strong>Dado que</strong> el estudiante tiene una ruta activa<br><strong>Cuando</strong> valida un nuevo certificado que cubre un nodo pendiente<br><strong>Entonces</strong> el sistema recalcula los nodos pendientes de la ruta<br><strong>Y</strong> conserva sin cambios los nodos ya completados</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Generación de ruta con certificados previos</strong><br><strong>Dado que</strong> el estudiante posee un certificado verificado que cubre una habilidad requerida por su meta<br><strong>Cuando</strong> el sistema genera la ruta<br><strong>Entonces</strong> el nodo de esa habilidad se registra como completado<br><strong>Y</strong> se vincula al certificado verificado<br><br><strong>Escenario 2: Recalculo tras un nuevo certificado</strong><br><strong>Dado que</strong> el estudiante tiene una ruta activa<br><strong>Cuando</strong> un nuevo certificado suyo queda verificado y cubre un nodo pendiente<br><strong>Entonces</strong> el sistema recalcula los nodos pendientes de la ruta<br><strong>Y</strong> conserva sin cambios los nodos ya completados</td></tr>
 </table>
 
 <table>
@@ -1533,7 +1575,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero que la plataforma confirme que mi certificado realmente cubre la habilidad del nodo al que lo asocio, para que mi avance refleje lo que efectivamente estudié.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Certificado que cubre la habilidad</strong><br><strong>Dado que</strong> el estudiante asocia a un nodo de su ruta un certificado que superó el análisis de riesgo<br><strong>Cuando</strong> el sistema compara el contenido extraído con la habilidad del nodo<br><strong>Y</strong> la similitud supera el umbral definido<br><strong>Entonces</strong> el sistema vincula el certificado al nodo<br><strong>Y</strong> mantiene la evaluación práctica como requisito para completar el nodo<br><br><strong>Escenario 2: Certificado que no cubre la habilidad</strong><br><strong>Dado que</strong> el estudiante asocia a un nodo de su ruta un certificado que superó el análisis de riesgo<br><strong>Cuando</strong> la similitud entre el contenido extraído y la habilidad no supera el umbral definido<br><strong>Entonces</strong> el sistema no vincula el certificado al nodo<br><strong>Y</strong> sugiere los nodos de la ruta con los que el certificado sí guarda correspondencia</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Certificado de riesgo bajo que cubre la habilidad</strong><br><strong>Dado que</strong> el estudiante asocia a un nodo de su ruta un certificado de riesgo bajo (0 a 19)<br><strong>Cuando</strong> el sistema compara el contenido extraído con la habilidad del nodo<br><strong>Y</strong> la afinidad es de 0.7 o más<br><strong>Entonces</strong> el sistema acepta el certificado como verificado<br><strong>Y</strong> marca el nodo como completado<br><br><strong>Escenario 2: Certificado de riesgo medio</strong><br><strong>Dado que</strong> el estudiante asocia a un nodo de su ruta un certificado de riesgo medio (20 a 49)<br><strong>Cuando</strong> el sistema lo vincula al nodo<br><strong>Entonces</strong> el sistema abre un caso de verificación de tipo certificado para la habilidad del nodo, con el archivo del certificado como evidencia<br><strong>Y</strong> lo asigna a un Verificador común habilitado en esa habilidad, sin consumir un escalamiento del mes del estudiante<br><strong>Y</strong> el certificado queda en revisión hasta que el Verificador lo aprueba, con lo que queda verificado y completa el nodo, o lo rechaza, con lo que queda rechazado<br><br><strong>Escenario 3: Certificado de riesgo alto</strong><br><strong>Dado que</strong> el estudiante registra un certificado de riesgo alto (50 o más)<br><strong>Cuando</strong> el sistema evalúa su riesgo documental<br><strong>Entonces</strong> el certificado queda como sospechoso<br><strong>Y</strong> el sistema abre una disputa que revisa un Verificador senior por posible fraude<br><br><strong>Escenario 4: Certificado que no cubre la habilidad</strong><br><strong>Dado que</strong> el estudiante asocia a un nodo de su ruta un certificado<br><strong>Cuando</strong> la afinidad entre el contenido extraído y la habilidad del nodo es menor a 0.7<br><strong>Entonces</strong> el sistema no vincula el certificado al nodo<br><strong>Y</strong> sugiere los nodos de la ruta con los que el certificado sí guarda correspondencia</td></tr>
 </table>
 
 <table>
@@ -1543,7 +1585,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero conocer el estado de verificación de cada certificado que subí y recibir una notificación cuando se resuelva, para saber si ya cuenta como evidencia en mi ruta.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Consulta de certificados</strong><br><strong>Dado que</strong> el estudiante registró uno o más certificados<br><strong>Cuando</strong> consulta sus certificados<br><strong>Entonces</strong> el sistema retorna cada certificado con su estado: pendiente, verificado, sospechoso o rechazado<br><br><strong>Escenario 2: Notificación de resolución</strong><br><strong>Dado que</strong> el estudiante concedió el permiso de notificaciones<br><strong>Cuando</strong> uno de sus certificados alcanza el estado verificado o rechazado<br><strong>Entonces</strong> el sistema envía una notificación push al dispositivo del estudiante mediante Firebase Cloud Messaging<br><strong>Y</strong> la notificación incluye el motivo cuando el estado es rechazado<br><br><strong>Escenario 3: Permiso de notificaciones denegado</strong><br><strong>Dado que</strong> el estudiante denegó el permiso de notificaciones<br><strong>Cuando</strong> uno de sus certificados alcanza un estado definitivo<br><strong>Entonces</strong> el sistema no envía la notificación push<br><strong>Y</strong> el nuevo estado queda disponible en la consulta de sus certificados</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Consulta de certificados</strong><br><strong>Dado que</strong> el estudiante registró uno o más certificados<br><strong>Cuando</strong> consulta sus certificados<br><strong>Entonces</strong> el sistema retorna cada certificado con su estado: pendiente, en revisión (riesgo medio, mientras lo revisa un Verificador), verificado, sospechoso o rechazado<br><br><strong>Escenario 2: Notificación de resolución</strong><br><strong>Dado que</strong> el estudiante concedió el permiso de notificaciones<br><strong>Cuando</strong> uno de sus certificados alcanza el estado verificado o rechazado<br><strong>Entonces</strong> el sistema envía una notificación push al dispositivo del estudiante mediante Firebase Cloud Messaging<br><strong>Y</strong> la notificación incluye el motivo cuando el estado es rechazado<br><br><strong>Escenario 3: Permiso de notificaciones denegado</strong><br><strong>Dado que</strong> el estudiante denegó el permiso de notificaciones<br><strong>Cuando</strong> uno de sus certificados alcanza un estado definitivo<br><strong>Entonces</strong> el sistema no envía la notificación push<br><strong>Y</strong> el nuevo estado queda disponible en la consulta de sus certificados</td></tr>
 </table>
 
 <table>
@@ -1553,7 +1595,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero que la IA genere un quiz basado en la habilidad de mi nodo, para demostrar que adquirí el conocimiento y no solo el documento.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Generación de quiz</strong><br><strong>Dado que</strong> el estudiante tiene un nodo disponible en su ruta<br><strong>Cuando</strong> solicita su evaluación práctica<br><strong>Entonces</strong> el sistema genera un quiz sobre los sub-temas de la habilidad del nodo<br><strong>Y</strong> asocia el quiz al nodo<br><br><strong>Escenario 2: Nodo bloqueado</strong><br><strong>Dado que</strong> el nodo del estudiante se encuentra bloqueado<br><strong>Cuando</strong> solicita su evaluación práctica<br><strong>Entonces</strong> el sistema rechaza la solicitud<br><strong>Y</strong> indica el nodo prerrequisito pendiente<br><br><strong>Escenario 3: Nuevo intento con preguntas distintas</strong><br><strong>Dado que</strong> el estudiante ya rindió el quiz de un nodo<br><strong>Cuando</strong> solicita un nuevo intento<br><strong>Entonces</strong> el sistema genera un quiz con preguntas distintas a las del intento anterior</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Generación de quiz</strong><br><strong>Dado que</strong> el estudiante tiene un nodo disponible en su ruta<br><strong>Cuando</strong> solicita su evaluación práctica<br><strong>Entonces</strong> el sistema genera un quiz sobre los sub-temas de la habilidad del nodo<br><strong>Y</strong> asocia el quiz al nodo<br><br><strong>Escenario 2: Nodo bloqueado</strong><br><strong>Dado que</strong> el nodo del estudiante se encuentra bloqueado<br><strong>Cuando</strong> solicita su evaluación práctica<br><strong>Entonces</strong> el sistema rechaza la solicitud<br><strong>Y</strong> indica el nodo prerrequisito pendiente<br><br><strong>Escenario 3: Nuevo intento con preguntas distintas</strong><br><strong>Dado que</strong> el estudiante reprobó el quiz de un nodo<br><strong>Y</strong> ya pasó la espera de su plan: 24 horas en el plan gratuito o 4 horas en el plan mensual<br><strong>Cuando</strong> solicita un nuevo intento<br><strong>Entonces</strong> el sistema genera un quiz con preguntas distintas a las del intento anterior<br><strong>Y</strong> no limita la cantidad de intentos<br><br><strong>Escenario 4: Nuevo intento durante la espera</strong><br><strong>Dado que</strong> el estudiante reprobó el quiz de un nodo<br><strong>Y</strong> aún no pasa la espera de su plan<br><strong>Cuando</strong> solicita un nuevo intento en ese nodo<br><strong>Entonces</strong> el sistema rechaza la solicitud<br><strong>Y</strong> indica la fecha y hora a partir de la cual puede volver a intentarlo</td></tr>
 </table>
 
 <table>
@@ -1563,7 +1605,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero rendir el quiz y conocer mi resultado de inmediato, para saber si demostré la habilidad del nodo.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Quiz aprobado</strong><br><strong>Dado que</strong> el estudiante rinde el quiz de un nodo<br><strong>Cuando</strong> envía sus respuestas<br><strong>Y</strong> acierta al menos 4 de las 5 preguntas (puntaje calculado en el servidor)<br><strong>Entonces</strong> el sistema registra el intento como aprobado<br><strong>Y</strong> marca el nodo como completado<br><br><strong>Escenario 2: Quiz no aprobado</strong><br><strong>Dado que</strong> el estudiante rinde el quiz de un nodo<br><strong>Cuando</strong> acierta menos de 4 de las 5 preguntas<br><strong>Entonces</strong> el sistema registra el intento como no aprobado<br><strong>Y</strong> abre un caso de verificación asociado al intento, si el estudiante aún tiene escalamientos disponibles en el mes según su plan<br><br><strong>Escenario 3: Reenvío sobre un blueprint ya resuelto</strong><br><strong>Dado que</strong> el estudiante ya envió respuestas para un blueprint<br><strong>Cuando</strong> intenta enviarlas nuevamente sobre el mismo blueprint<br><strong>Entonces</strong> el sistema rechaza el envío indicando que el intento ya fue registrado</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Quiz aprobado</strong><br><strong>Dado que</strong> el estudiante rinde el quiz de un nodo<br><strong>Cuando</strong> envía sus respuestas<br><strong>Y</strong> acierta al menos 4 de las 5 preguntas (puntaje calculado en el servidor)<br><strong>Entonces</strong> el sistema registra el intento como aprobado<br><strong>Y</strong> marca el nodo como completado<br><br><strong>Escenario 2: Quiz no aprobado</strong><br><strong>Dado que</strong> el estudiante rinde el quiz de un nodo<br><strong>Cuando</strong> acierta menos de 4 de las 5 preguntas<br><strong>Entonces</strong> el sistema registra el intento como no aprobado<br><strong>Y</strong> abre un caso de verificación asociado al intento, si el estudiante aún tiene escalamientos disponibles en el mes según su plan<br><strong>Y</strong> fija la espera antes del siguiente intento en ese nodo: 24 horas en el plan gratuito o 4 horas en el plan mensual<br><br><strong>Escenario 3: Reenvío sobre un blueprint ya resuelto</strong><br><strong>Dado que</strong> el estudiante ya envió respuestas para un blueprint<br><strong>Cuando</strong> intenta enviarlas nuevamente sobre el mismo blueprint<br><strong>Entonces</strong> el sistema rechaza el envío indicando que el intento ya fue registrado</td></tr>
 </table>
 
 <table>
@@ -1599,11 +1641,11 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
 <table>
   <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
   <tr><td>US22</td><td>Estudiante</td><td>Alta</td><td>EP05</td></tr>
-  <tr><th>Title</th><td colspan="3">Habilitación como Verificador</td></tr>
+  <tr><th>Title</th><td colspan="3">Habilitación como Verificador al aprobar la demostración final</td></tr>
   <tr><th colspan="4">Description</th></tr>
-  <tr><td colspan="4">Como estudiante, quiero habilitarme como Verificador de una habilidad cuyo nodo completé en mi propia ruta, para revisar casos de otros estudiantes.</td></tr>
+  <tr><td colspan="4">Como estudiante, quiero quedar habilitado como Verificador al completar mi ruta y aprobar la demostración final, para revisar casos de otros estudiantes en las habilidades que demostré.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Nodo completado</strong><br><strong>Dado que</strong> el estudiante tiene el nodo de una habilidad en estado completado<br><strong>Cuando</strong> solicita habilitarse como Verificador de esa habilidad<br><strong>Entonces</strong> el sistema crea su perfil de Verificador (si es la primera habilidad) o agrega la habilidad a su perfil existente<br><strong>Y</strong> lo habilita para recibir casos de esa habilidad<br><br><strong>Escenario 2: Nodo no completado</strong><br><strong>Dado que</strong> el estudiante no tiene completado el nodo de esa habilidad<br><strong>Cuando</strong> solicita habilitarse como Verificador<br><strong>Entonces</strong> el sistema rechaza la solicitud<br><strong>Y</strong> indica que debe completar el nodo primero<br><br><strong>Escenario 3: Habilidad ya habilitada</strong><br><strong>Dado que</strong> el estudiante ya está habilitado como Verificador de una habilidad<br><strong>Cuando</strong> vuelve a solicitar la habilitación de esa misma habilidad<br><strong>Entonces</strong> el sistema rechaza la solicitud por duplicada</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Demostración final aprobada</strong><br><strong>Dado que</strong> el estudiante completó toda su ruta<br><strong>Cuando</strong> el Verificador asignado aprueba su demostración final con un puntaje de 70 o más<br><strong>Entonces</strong> el sistema crea su perfil de Verificador o, si ya tiene uno, le agrega las habilidades de la ruta<br><strong>Y</strong> lo habilita para recibir casos de todas las habilidades de esa ruta, incluidos los casos pendientes de esas habilidades<br><br><strong>Escenario 2: Ruta no certificada</strong><br><strong>Dado que</strong> el estudiante completó el nodo de una habilidad o aprobó un quiz<br><strong>Y</strong> no ha aprobado la demostración final de su ruta<br><strong>Cuando</strong> consulta la pantalla «Cómo ser Verificador»<br><strong>Entonces</strong> la aplicación le muestra los requisitos: completar toda la ruta y aprobar la demostración final con 70 o más<br><strong>Y</strong> el sistema no lo habilita como Verificador<br><br><strong>Escenario 3: Habilidades ya habilitadas</strong><br><strong>Dado que</strong> el estudiante ya está habilitado como Verificador en alguna habilidad de la ruta<br><strong>Cuando</strong> aprueba la demostración final de esa ruta<br><strong>Entonces</strong> el sistema agrega solo las habilidades de la ruta que aún no tenía, sin duplicarlas</td></tr>
 </table>
 
 <table>
@@ -1633,7 +1675,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como Verificador, quiero evaluar el trabajo del estudiante y registrar mi decisión con notas justificativas, para emitir una resolución objetiva y trazable.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Caso aprobado</strong><br><strong>Dado que</strong> el Verificador asignado revisa un caso<br><strong>Cuando</strong> registra la decisión "Approved" junto con sus notas de rúbrica<br><strong>Entonces</strong> el sistema resuelve el caso como aprobado<br><strong>Y</strong> marca como completado el nodo del estudiante<br><br><strong>Escenario 2: Caso rechazado</strong><br><strong>Dado que</strong> el Verificador asignado revisa un caso<br><strong>Cuando</strong> registra la decisión "Rejected" junto con sus notas de rúbrica<br><strong>Entonces</strong> el sistema resuelve el caso como rechazado<br><strong>Y</strong> deja el nodo disponible para que el estudiante solicite una nueva evaluación<br><br><strong>Escenario 3: Notas de rúbrica faltantes</strong><br><strong>Dado que</strong> el Verificador asignado intenta resolver un caso<br><strong>Cuando</strong> no incluye notas de rúbrica<br><strong>Entonces</strong> el sistema rechaza la resolución e indica que las notas son obligatorias<br><br><strong>Escenario 4: Verificador no asignado</strong><br><strong>Dado que</strong> un Verificador distinto al asignado intenta resolver el caso<br><strong>Cuando</strong> envía su decisión<br><strong>Entonces</strong> el sistema rechaza la operación</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Sugerencia de la rúbrica</strong><br><strong>Dado que</strong> el Verificador asignado revisa un caso de forma ciega («Estudiante anónimo»)<br><strong>Cuando</strong> marca uno de los 4 niveles en cada criterio de la rúbrica<br><strong>Entonces</strong> la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente<br><strong>Y</strong> la decisión la toma el Verificador, que puede aprobar o rechazar<br><br><strong>Escenario 2: Caso aprobado</strong><br><strong>Dado que</strong> el Verificador asignado revisa un caso<br><strong>Cuando</strong> registra la decisión "Approved" junto con sus notas<br><strong>Entonces</strong> el sistema resuelve el caso como aprobado<br><strong>Y</strong> marca como completado el nodo del estudiante y, en un caso de tipo certificado, marca el certificado como verificado<br><br><strong>Escenario 3: Caso rechazado</strong><br><strong>Dado que</strong> el Verificador asignado revisa un caso<br><strong>Cuando</strong> registra la decisión "Rejected" junto con sus notas<br><strong>Entonces</strong> el sistema resuelve el caso como rechazado<br><strong>Y</strong> deja el nodo disponible para que el estudiante solicite una nueva evaluación y, en un caso de tipo certificado, marca el certificado como rechazado<br><br><strong>Escenario 4: Notas faltantes</strong><br><strong>Dado que</strong> el Verificador asignado intenta resolver un caso<br><strong>Cuando</strong> no incluye notas<br><strong>Entonces</strong> el sistema rechaza la resolución e indica que las notas son obligatorias<br><br><strong>Escenario 5: Verificador no asignado</strong><br><strong>Dado que</strong> un Verificador distinto al asignado intenta resolver el caso<br><strong>Cuando</strong> envía su decisión<br><strong>Entonces</strong> el sistema rechaza la operación</td></tr>
 </table>
 
 <table>
@@ -1653,17 +1695,17 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero apelar la decisión de un Verificador que considero injusta, para que otro Verificador revise mi caso.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Apelación de un caso rechazado</strong><br><strong>Dado que</strong> el caso del estudiante fue resuelto como rechazado<br><strong>Cuando</strong> registra una apelación<br><strong>Entonces</strong> el sistema reabre el caso<br><strong>Y</strong> lo asigna a otro Verificador habilitado, distinto del que lo rechazó<br><br><strong>Escenario 2: Caso no apelable</strong><br><strong>Dado que</strong> el caso del estudiante no fue resuelto como rechazado<br><strong>Cuando</strong> intenta registrar una apelación<br><strong>Entonces</strong> el sistema rechaza la apelación<br><strong>Y</strong> informa el motivo<br><br><strong>Escenario 3: Apelación duplicada</strong><br><strong>Dado que</strong> el estudiante ya registró una apelación para un caso<br><strong>Cuando</strong> intenta registrar otra sobre el mismo caso<br><strong>Entonces</strong> el sistema rechaza la nueva apelación</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Apelación de un caso rechazado</strong><br><strong>Dado que</strong> el caso del estudiante fue resuelto como rechazado<br><strong>Cuando</strong> registra una apelación<br><strong>Entonces</strong> el sistema reabre el caso<br><strong>Y</strong> lo asigna a otro Verificador común habilitado, distinto del que lo rechazó, cuya decisión es final<br><br><strong>Escenario 2: Caso no apelable</strong><br><strong>Dado que</strong> el caso del estudiante no fue resuelto como rechazado<br><strong>Cuando</strong> intenta registrar una apelación<br><strong>Entonces</strong> el sistema rechaza la apelación<br><strong>Y</strong> informa el motivo<br><br><strong>Escenario 3: Apelación duplicada</strong><br><strong>Dado que</strong> el estudiante ya registró una apelación para un caso<br><strong>Cuando</strong> intenta registrar otra sobre el mismo caso<br><strong>Entonces</strong> el sistema rechaza la nueva apelación</td></tr>
 </table>
 
 <table>
   <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
   <tr><td>US28</td><td>Estudiante</td><td>Baja</td><td>EP06</td></tr>
-  <tr><th>Title</th><td colspan="3">Programación de la demostración final</td></tr>
+  <tr><th>Title</th><td colspan="3">Inicio de la demostración final con plazo de entrega</td></tr>
   <tr><th colspan="4">Description</th></tr>
-  <tr><td colspan="4">Como estudiante, quiero programar mi demostración final en un horario disponible de un Verificador, para validar el dominio integral de mi ruta completada.</td></tr>
+  <tr><td colspan="4">Como estudiante, quiero iniciar mi demostración final cuando esté listo, con un enunciado y un plazo de entrega, para validar el dominio integral de mi ruta completada sin depender del horario de un Verificador.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Programación con ruta completada</strong><br><strong>Dado que</strong> el estudiante completó su ruta<br><strong>Cuando</strong> elige la modalidad (proyecto avanzado o examen supervisado) y un horario disponible<br><strong>Entonces</strong> el sistema registra la demostración<br><strong>Y</strong> asigna a un Verificador habilitado en la habilidad de la ruta<br><br><strong>Escenario 2: Ruta no completada</strong><br><strong>Dado que</strong> el estudiante tiene nodos pendientes en su ruta<br><strong>Cuando</strong> solicita programar la demostración final<br><strong>Entonces</strong> el sistema rechaza la solicitud</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Aviso antes de iniciar</strong><br><strong>Dado que</strong> el estudiante completó su ruta<br><strong>Cuando</strong> elige la modalidad (proyecto avanzado o examen supervisado)<br><strong>Entonces</strong> la aplicación le indica, antes de iniciar, el plazo que tendrá para completar la tarea: 3 días para el proyecto avanzado o 24 horas para el examen supervisado<br><br><strong>Escenario 2: Inicio de la demostración</strong><br><strong>Dado que</strong> el estudiante eligió la modalidad<br><strong>Cuando</strong> presiona «Iniciar»<br><strong>Entonces</strong> el sistema registra la demostración con su hora de inicio y su plazo de entrega<br><strong>Y</strong> le muestra el enunciado de la modalidad, construido a partir de las habilidades de la ruta<br><strong>Y</strong> asigna a un Verificador habilitado en alguna habilidad de la ruta<br><br><strong>Escenario 3: Plazo vencido sin video</strong><br><strong>Dado que</strong> el estudiante inició su demostración final<br><strong>Cuando</strong> vence el plazo de entrega sin que haya subido el video<br><strong>Entonces</strong> la demostración queda vencida<br><strong>Y</strong> el estudiante puede iniciar otra<br><br><strong>Escenario 4: Cancelación antes de enviar el video</strong><br><strong>Dado que</strong> el estudiante inició su demostración final y aún no envía el video<br><strong>Cuando</strong> la cancela<br><strong>Entonces</strong> el sistema registra la demostración como cancelada<br><br><strong>Escenario 5: Ruta no completada</strong><br><strong>Dado que</strong> el estudiante tiene nodos pendientes en su ruta<br><strong>Cuando</strong> solicita iniciar la demostración final<br><strong>Entonces</strong> el sistema rechaza la solicitud</td></tr>
 </table>
 
 <table>
@@ -1673,7 +1715,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como estudiante, quiero grabar y subir un video de mi demostración final dentro de la aplicación, para que el Verificador constate que la demostración es genuina.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Grabación del video</strong><br><strong>Dado que</strong> el estudiante completó todos los nodos de su ruta de aprendizaje<br><strong>Y</strong> concedió los permisos de cámara y micrófono<br><strong>Cuando</strong> graba el video de su demostración final desde la aplicación<br><strong>Entonces</strong> el sistema permite adjuntarlo como evidencia del caso de verificación<br><br><strong>Escenario 2: Permisos no concedidos</strong><br><strong>Dado que</strong> el estudiante no concedió los permisos de cámara o micrófono<br><strong>Cuando</strong> intenta grabar el video de demostración<br><strong>Entonces</strong> la aplicación no inicia la grabación<br><strong>Y</strong> solicita los permisos requeridos<br><br><strong>Escenario 3: Registro del resultado</strong><br><strong>Dado que</strong> el video de la demostración fue subido correctamente<br><strong>Cuando</strong> el Verificador revisa el video y registra su evaluación según la rúbrica<br><strong>Entonces</strong> el sistema registra el resultado de la demostración final en el perfil del estudiante</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Grabación y envío del video</strong><br><strong>Dado que</strong> el estudiante inició su demostración final y el plazo de entrega no ha vencido<br><strong>Y</strong> concedió los permisos de cámara y micrófono<br><strong>Cuando</strong> graba el video de su demostración final desde la aplicación<br><strong>Entonces</strong> el sistema permite subirlo, con un tamaño de hasta 25 MB, como evidencia de la demostración final<br><br><strong>Escenario 2: Permisos no concedidos</strong><br><strong>Dado que</strong> el estudiante no concedió los permisos de cámara o micrófono<br><strong>Cuando</strong> intenta grabar el video de demostración<br><strong>Entonces</strong> la aplicación no inicia la grabación<br><strong>Y</strong> solicita los permisos requeridos<br><br><strong>Escenario 3: Video fuera de plazo</strong><br><strong>Dado que</strong> venció el plazo de entrega de la demostración final<br><strong>Cuando</strong> el estudiante intenta subir el video<br><strong>Entonces</strong> el sistema rechaza el video<br><strong>Y</strong> la demostración queda vencida<br><br><strong>Escenario 4: Registro del resultado</strong><br><strong>Dado que</strong> el video de la demostración fue subido correctamente<br><strong>Cuando</strong> el Verificador revisa el video y registra un puntaje de 0 a 100, con un comentario obligatorio si la rechaza<br><strong>Entonces</strong> el sistema aprueba la demostración si el puntaje es de 70 o más, certifica la ruta y habilita al estudiante como Verificador en las habilidades de esa ruta<br><strong>Y</strong> la rechaza si el puntaje es menor a 70, y el estudiante puede iniciar otra</td></tr>
 </table>
 
 <table>
@@ -1683,7 +1725,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como Verificador, quiero recibir SkillCredits por cada caso que resuelvo, para que mi labor de verificación sea reconocida.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Acreditación tras resolver un miniproyecto</strong><br><strong>Dado que</strong> el Verificador resuelve un caso de verificación de tipo miniproyecto<br><strong>Cuando</strong> el sistema registra la resolución<br><strong>Entonces</strong> el sistema acredita 40 SkillCredits en su billetera, sea que el caso se apruebe o se rechace<br><strong>Y</strong> registra una transacción de tipo ganado<br><br><strong>Escenario 2: Acreditación tras resolver un quiz</strong><br><strong>Dado que</strong> el Verificador resuelve un caso de verificación de tipo quiz<br><strong>Cuando</strong> el sistema registra la resolución<br><strong>Entonces</strong> el sistema acredita 25 SkillCredits en su billetera, sea que el caso se apruebe o se rechace<br><strong>Y</strong> registra una transacción de tipo ganado<br><br><strong>Escenario 3: Decisión revertida</strong><br><strong>Dado que</strong> otro Verificador aprueba, tras una apelación, un caso que el Verificador original había rechazado<br><strong>Cuando</strong> el sistema registra la reversión<br><strong>Entonces</strong> el sistema no acredita SkillCredits adicionales al Verificador original por ese caso<br><strong>Y</strong> reduce la confiabilidad del Verificador original</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Acreditación tras resolver un miniproyecto</strong><br><strong>Dado que</strong> el Verificador resuelve un caso de verificación de tipo miniproyecto<br><strong>Cuando</strong> el sistema registra la resolución<br><strong>Entonces</strong> el sistema acredita 40 SkillCredits en su billetera, sea que el caso se apruebe o se rechace<br><strong>Y</strong> registra una transacción de tipo ganado<br><br><strong>Escenario 2: Acreditación tras resolver un quiz</strong><br><strong>Dado que</strong> el Verificador resuelve un caso de verificación de tipo quiz<br><strong>Cuando</strong> el sistema registra la resolución<br><strong>Entonces</strong> el sistema acredita 25 SkillCredits en su billetera, sea que el caso se apruebe o se rechace<br><strong>Y</strong> registra una transacción de tipo ganado<br><br><strong>Escenario 3: Decisión revertida</strong><br><strong>Dado que</strong> otro Verificador aprueba, tras una apelación, un caso que el Verificador original había rechazado<br><strong>Cuando</strong> el sistema registra la reversión<br><strong>Entonces</strong> el sistema no acredita SkillCredits adicionales al Verificador original por ese caso<br><strong>Y</strong> reduce la confiabilidad del Verificador original<br><br><strong>Escenario 4: Acreditación tras resolver un certificado</strong><br><strong>Dado que</strong> el Verificador resuelve un caso de verificación de tipo certificado<br><strong>Cuando</strong> el sistema registra la resolución<br><strong>Entonces</strong> el sistema acredita 25 SkillCredits en su billetera, sea que el certificado se apruebe o se rechace<br><strong>Y</strong> registra una transacción de tipo ganado<br><br><strong>Escenario 5: Acreditación tras revisar una demostración final</strong><br><strong>Dado que</strong> el Verificador revisa una demostración final que tiene asignada<br><strong>Cuando</strong> el sistema registra su puntaje<br><strong>Entonces</strong> el sistema acredita 40 SkillCredits en su billetera<br><strong>Y</strong> registra una transacción de tipo ganado</td></tr>
 </table>
 
 <table>
@@ -1723,22 +1765,22 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como Verificador senior, quiero consultar las disputas pendientes que tengo asignadas con su evidencia, para priorizar y resolver los casos que requieren mi decisión.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Listado de disputas pendientes</strong><br><strong>Dado que</strong> existen disputas en estado pendiente asignadas al Verificador senior<br><strong>Cuando</strong> el Verificador senior consulta sus disputas<br><strong>Entonces</strong> el sistema retorna las disputas pendientes ordenadas de la más antigua a la más reciente<br><strong>Y</strong> cada una indica su origen: la revisión de un certificado sospechoso<br><br><strong>Escenario 2: Consulta de evidencia</strong><br><strong>Dado que</strong> el Verificador senior consulta una disputa<br><strong>Cuando</strong> solicita su evidencia<br><strong>Entonces</strong> el sistema retorna los datos extraídos, la evaluación de riesgo y un enlace temporal al archivo del certificado</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Listado de disputas pendientes</strong><br><strong>Dado que</strong> existen disputas en estado pendiente asignadas al Verificador senior<br><strong>Cuando</strong> el Verificador senior consulta sus disputas<br><strong>Entonces</strong> el sistema retorna las disputas pendientes ordenadas de la más antigua a la más reciente<br><strong>Y</strong> cada una indica su origen: la revisión de un certificado de riesgo alto o el reporte de la decisión de un Verificador<br><br><strong>Escenario 2: Consulta de evidencia de un certificado</strong><br><strong>Dado que</strong> el Verificador senior consulta una disputa por un certificado de riesgo alto<br><strong>Cuando</strong> solicita su evidencia<br><strong>Entonces</strong> el sistema retorna los datos extraídos, la evaluación de riesgo y un enlace temporal al archivo del certificado<br><br><strong>Escenario 3: Consulta de un reporte</strong><br><strong>Dado que</strong> el Verificador senior consulta una disputa abierta por un reporte<br><strong>Cuando</strong> solicita su detalle<br><strong>Entonces</strong> el sistema retorna el motivo del reporte, el caso de verificación, el Verificador reportado y la decisión y las notas reportadas</td></tr>
 </table>
 
 <table>
   <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
   <tr><td>US35</td><td>Verificador senior</td><td>Alta</td><td>EP08</td></tr>
-  <tr><th>Title</th><td colspan="3">Resolución de certificados sospechosos</td></tr>
+  <tr><th>Title</th><td colspan="3">Resolución de certificados de riesgo alto</td></tr>
   <tr><th colspan="4">Description</th></tr>
-  <tr><td colspan="4">Como Verificador senior, quiero decidir sobre los certificados marcados como sospechosos, para evitar que documentos fraudulentos se validen en la plataforma.</td></tr>
+  <tr><td colspan="4">Como Verificador senior, quiero decidir sobre los certificados de riesgo alto, marcados como sospechosos, para evitar que documentos fraudulentos se validen en la plataforma.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
   <tr><td colspan="4"><strong>Escenario 1: Certificado legítimo</strong><br><strong>Dado que</strong> el Verificador senior revisa un certificado sospechoso<br><strong>Cuando</strong> lo resuelve como legítimo<br><strong>Entonces</strong> el certificado cambia a estado verificado<br><strong>Y</strong> el sistema completa los nodos de las rutas del estudiante cuya habilidad cubre el certificado<br><br><strong>Escenario 2: Certificado fraudulento</strong><br><strong>Dado que</strong> el Verificador senior revisa un certificado sospechoso<br><strong>Cuando</strong> lo resuelve como fraudulento<br><strong>Entonces</strong> el certificado cambia a estado rechazado<br><strong>Y</strong> el sistema notifica al estudiante el rechazo<br><br><strong>Escenario 3: Resolución sin observaciones</strong><br><strong>Dado que</strong> el Verificador senior resuelve una disputa<br><strong>Cuando</strong> no registra observaciones<br><strong>Entonces</strong> el sistema no aplica la resolución<br><strong>Y</strong> exige el registro de observaciones</td></tr>
 </table>
 
 <table>
   <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
-  <tr><td>US36</td><td>Verificador</td><td>Alta</td><td>EP08</td></tr>
+  <tr><td>US36</td><td>Verificador</td><td>Alta</td><td>EP05</td></tr>
   <tr><th>Title</th><td colspan="3">Revisión de casos apelados</td></tr>
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como Verificador, quiero revisar los casos apelados que se me asignan, para corregir las decisiones incorrectas de otros Verificadores y mantener la confianza en el proceso.</td></tr>
@@ -1763,7 +1805,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como Verificador senior, quiero suspender temporalmente la habilitación de un Verificador con baja confiabilidad, para asegurar la calidad de las revisiones.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Suspensión por baja confiabilidad</strong><br><strong>Dado que</strong> un Verificador tiene una confiabilidad menor al umbral definido por la plataforma<br><strong>Cuando</strong> el Verificador senior suspende su habilitación y registra su justificación<br><strong>Entonces</strong> el sistema deja de asignarle casos nuevos<br><strong>Y</strong> reasigna sus casos abiertos a otros Verificadores habilitados<br><br><strong>Escenario 2: Rehabilitación</strong><br><strong>Dado que</strong> un Verificador tiene la habilitación suspendida<br><strong>Cuando</strong> el Verificador senior revisa su desempeño y restablece la habilitación<br><strong>Entonces</strong> el sistema vuelve a asignarle casos de sus habilidades habilitadas<br><strong>Y</strong> conserva su historial de confiabilidad</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Suspensión por baja confiabilidad</strong><br><strong>Dado que</strong> un Verificador tiene una confiabilidad menor a 60, por ejemplo tras 2 sanciones<br><strong>Cuando</strong> el Verificador senior suspende su habilitación y registra su justificación<br><strong>Entonces</strong> el sistema deja de asignarle casos nuevos<br><strong>Y</strong> reasigna sus casos abiertos a otros Verificadores habilitados<br><br><strong>Escenario 2: Rehabilitación</strong><br><strong>Dado que</strong> un Verificador tiene la habilitación suspendida<br><strong>Cuando</strong> un Verificador senior revisa su desempeño y lo reactiva<br><strong>Entonces</strong> el sistema vuelve a asignarle casos de sus habilidades habilitadas<br><strong>Y</strong> conserva su historial de confiabilidad</td></tr>
 </table>
 
 <table>
@@ -1803,7 +1845,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como visitante, quiero conocer los requisitos y beneficios de ser Verificador, para saber cómo participar y qué reconocimiento puedo obtener.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Requisitos para ser Verificador</strong><br><strong>Dado que</strong> el visitante accede a la landing page<br><strong>Cuando</strong> consulta la información dirigida a Verificadores<br><strong>Entonces</strong> el sitio presenta el requisito de habilitación: haber certificado en su propia ruta la misma habilidad que desea revisar<br><br><strong>Escenario 2: Beneficios del Verificador</strong><br><strong>Dado que</strong> el visitante consulta la información dirigida a Verificadores<br><strong>Cuando</strong> revisa los beneficios<br><strong>Entonces</strong> el sitio explica qué son los SkillCredits, cómo se obtienen y cómo se comparten como credencial verificable</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Requisitos para ser Verificador</strong><br><strong>Dado que</strong> el visitante accede a la landing page<br><strong>Cuando</strong> consulta la información dirigida a Verificadores<br><strong>Entonces</strong> el sitio presenta el requisito de habilitación: completar su propia ruta y aprobar la demostración final con 70 o más, con lo que queda habilitado en las habilidades de esa ruta<br><br><strong>Escenario 2: Beneficios del Verificador</strong><br><strong>Dado que</strong> el visitante consulta la información dirigida a Verificadores<br><strong>Cuando</strong> revisa los beneficios<br><strong>Entonces</strong> el sitio explica qué son los SkillCredits, cómo se obtienen y cómo se comparten como credencial verificable</td></tr>
 </table>
 
 <table>
@@ -1834,6 +1876,16 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><td colspan="4">Como visitante, quiero consultar las preguntas frecuentes sobre la plataforma, para resolver mis dudas antes de registrarme.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
   <tr><td colspan="4"><strong>Escenario 1: Consulta de preguntas frecuentes</strong><br><strong>Dado que</strong> el visitante accede a la landing page<br><strong>Cuando</strong> consulta las preguntas frecuentes<br><strong>Entonces</strong> el sitio presenta respuestas sobre la validación de certificados, el rol del Verificador, los SkillCredits y la suscripción<br><br><strong>Escenario 2: Sitio adaptable</strong><br><strong>Dado que</strong> el visitante accede a la landing page desde un dispositivo móvil<br><strong>Cuando</strong> el sitio se carga<br><strong>Entonces</strong> el contenido se adapta al tamaño del dispositivo y permanece legible sin desplazamiento horizontal</td></tr>
+</table>
+
+<table>
+  <tr><th>Story ID</th><th>User</th><th>Priority</th><th>Epic</th></tr>
+  <tr><td>US46</td><td>Estudiante</td><td>Media</td><td>EP05</td></tr>
+  <tr><th>Title</th><td colspan="3">Reporte de la decisión de un Verificador</td></tr>
+  <tr><th colspan="4">Description</th></tr>
+  <tr><td colspan="4">Como estudiante, quiero reportar la decisión de un Verificador cuando considero que no revisó mi evidencia o que sus notas son ofensivas, para que un Verificador senior la evalúe y, si corresponde, sancione al Verificador.</td></tr>
+  <tr><th colspan="4">Acceptance Criteria</th></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Reporte de una decisión</strong><br><strong>Dado que</strong> el caso del estudiante fue resuelto<br><strong>Cuando</strong> reporta la decisión con un motivo de 1 a 1000 caracteres<br><strong>Entonces</strong> el sistema abre una disputa contra el Verificador que decidió<br><strong>Y</strong> la asigna a un Verificador senior, que recibe una notificación push<br><br><strong>Escenario 2: Reporte desestimado</strong><br><strong>Dado que</strong> un Verificador senior revisa la disputa abierta por el reporte<br><strong>Cuando</strong> la desestima con sus notas<br><strong>Entonces</strong> el sistema cierra la disputa<br><strong>Y</strong> la confiabilidad del Verificador reportado no cambia<br><br><strong>Escenario 3: Reporte con sanción</strong><br><strong>Dado que</strong> un Verificador senior revisa la disputa abierta por el reporte<br><strong>Cuando</strong> sanciona al Verificador con sus notas<br><strong>Entonces</strong> el sistema aplica una sanción que descuenta 25 puntos de la confiabilidad del Verificador reportado<br><strong>Y</strong> si su confiabilidad queda por debajo de 60, un Verificador senior puede suspenderlo (US38)<br><br><strong>Escenario 4: Reporte no permitido</strong><br><strong>Dado que</strong> el caso del estudiante aún no está resuelto o ya fue reportado<br><strong>Cuando</strong> intenta reportar la decisión<br><strong>Entonces</strong> el sistema rechaza el reporte<br><br><strong>Escenario 5: Caso de otro estudiante</strong><br><strong>Dado que</strong> el caso pertenece a otro estudiante<br><strong>Cuando</strong> el estudiante intenta reportar su decisión<br><strong>Entonces</strong> el sistema rechaza el reporte por no ser el dueño del caso</td></tr>
 </table>
 
 <table>
@@ -1893,7 +1945,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como developer, quiero implementar el endpoint POST /api/v1/path-nodes/{nodeId}/assessment-blueprint, para generar mediante IA la evaluación correspondiente a un nodo disponible.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Nodo disponible</strong><br><strong>Dado que</strong> el nodo {nodeId} tiene estado available<br><strong>Cuando</strong> se envía el request POST /api/v1/path-nodes/{nodeId}/assessment-blueprint<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene el blueprint con sus preguntas sin exponer las respuestas correctas<br><br><strong>Escenario 2: Nodo bloqueado</strong><br><strong>Dado que</strong> el nodo {nodeId} tiene estado locked<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 409 Conflict<br><br><strong>Escenario 3: Servicio de IA no disponible</strong><br><strong>Dado que</strong> el servicio de generación de IA no responde<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 503 Service Unavailable<br><strong>Y</strong> el nodo mantiene su estado sin cambios</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Nodo disponible</strong><br><strong>Dado que</strong> el nodo {nodeId} tiene estado available<br><strong>Cuando</strong> se envía el request POST /api/v1/path-nodes/{nodeId}/assessment-blueprint<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene el blueprint con sus preguntas sin exponer las respuestas correctas<br><br><strong>Escenario 2: Nodo bloqueado</strong><br><strong>Dado que</strong> el nodo {nodeId} tiene estado locked<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 409 Conflict<br><br><strong>Escenario 3: Servicio de IA no disponible</strong><br><strong>Dado que</strong> el servicio de generación de IA no responde<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 503 Service Unavailable<br><strong>Y</strong> el nodo mantiene su estado sin cambios<br><br><strong>Escenario 4: Nodo en espera tras reprobar</strong><br><strong>Dado que</strong> el estudiante reprobó el quiz del nodo {nodeId} y aún no pasa la espera de su plan (24 horas en el plan gratuito o 4 horas en el plan mensual)<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 409 Conflict con el error QuizRetryNotYetAllowed<br><strong>Y</strong> el body contiene retryAt, la fecha y hora a partir de la cual puede volver a intentarlo</td></tr>
 </table>
 
 <table>
@@ -1903,7 +1955,7 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><th colspan="4">Description</th></tr>
   <tr><td colspan="4">Como developer, quiero implementar los endpoints POST /api/v1/assessment-attempts y GET /api/v1/assessment-attempts/{id}, para calificar los intentos en el servidor y abrir un caso de verificación cuando no se aprueban.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Intento aprobado</strong><br><strong>Dado que</strong> el endpoint POST /api/v1/assessment-attempts está disponible<br><strong>Cuando</strong> se envía un SubmitAssessmentAttemptResource cuyas respuestas alcanzan el umbral<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene el score y passed con valor true<br><br><strong>Escenario 2: Intento no aprobado</strong><br><strong>Dado que</strong> el endpoint POST /api/v1/assessment-attempts está disponible<br><strong>Cuando</strong> se envía un request cuyas respuestas no alcanzan el umbral<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene passed con valor false y el id del VerificationCase abierto<br><br><strong>Escenario 3: Blueprint inexistente</strong><br><strong>Dado que</strong> el blueprintId enviado no existe<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 404 Not Found</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Intento aprobado</strong><br><strong>Dado que</strong> el endpoint POST /api/v1/assessment-attempts está disponible<br><strong>Cuando</strong> se envía un SubmitAssessmentAttemptResource cuyas respuestas alcanzan el umbral<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene el score y passed con valor true<br><br><strong>Escenario 2: Intento no aprobado</strong><br><strong>Dado que</strong> el endpoint POST /api/v1/assessment-attempts está disponible<br><strong>Cuando</strong> se envía un request cuyas respuestas no alcanzan el umbral<br><strong>Entonces</strong> el response tiene el código 201 Created<br><strong>Y</strong> el body contiene passed con valor false y el id del VerificationCase abierto<br><br><strong>Escenario 3: Blueprint inexistente</strong><br><strong>Dado que</strong> el blueprintId enviado no existe<br><strong>Cuando</strong> se envía el request<br><strong>Entonces</strong> el response tiene el código 404 Not Found<br><br><strong>Escenario 4: Intento durante la espera</strong><br><strong>Dado que</strong> el estudiante reprobó el quiz del nodo y aún no pasa la espera de su plan<br><strong>Cuando</strong> se envía el request POST /api/v1/assessment-attempts<br><strong>Entonces</strong> el response tiene el código 409 Conflict con el error QuizRetryNotYetAllowed<br><strong>Y</strong> el body contiene retryAt</td></tr>
 </table>
 
 <table>
@@ -1931,9 +1983,9 @@ En esta sección se especifican los requisitos funcionales y técnicos de SkillS
   <tr><td>TS10</td><td>Developer</td><td>Alta</td><td>EP08</td></tr>
   <tr><th>Title</th><td colspan="3">Endpoints de gestión de disputas</td></tr>
   <tr><th colspan="4">Description</th></tr>
-  <tr><td colspan="4">Como developer, quiero implementar los endpoints de DisputesController, para que el Verificador senior consulte las disputas que tiene asignadas, revise su evidencia y las resuelva.</td></tr>
+  <tr><td colspan="4">Como developer, quiero implementar los endpoints de DisputesController y el reporte de una decisión, para que el Verificador senior consulte las disputas que tiene asignadas, revise su evidencia y las resuelva.</td></tr>
   <tr><th colspan="4">Acceptance Criteria</th></tr>
-  <tr><td colspan="4"><strong>Escenario 1: Consulta de la evidencia</strong><br><strong>Dado que</strong> una disputa de revisión de certificado está asignada al Verificador autenticado<br><strong>Cuando</strong> se envía un request GET /api/v1/disputes/{disputeId}/evidence<br><strong>Entonces</strong> el response tiene el código 200 OK<br><strong>Y</strong> el body contiene la disputa con los datos extraídos, la evaluación de riesgo y el enlace temporal al archivo del certificado<br><br><strong>Escenario 2: Listado de pendientes por un Verificador</strong><br><strong>Dado que</strong> el usuario autenticado tiene un perfil de Verificador<br><strong>Cuando</strong> se envía un request GET /api/v1/disputes?status=pending<br><strong>Entonces</strong> el response tiene el código 200 OK<br><strong>Y</strong> el body contiene únicamente las disputas en estado PENDING asignadas a ese Verificador, de la más antigua a la más reciente<br><br><strong>Escenario 3: Acceso sin ser el revisor asignado</strong><br><strong>Dado que</strong> la disputa no está asignada al usuario autenticado<br><strong>Cuando</strong> se envía un request PATCH /api/v1/disputes/{disputeId}/resolve<br><strong>Entonces</strong> el response tiene el código 403 Forbidden<br><br><strong>Escenario 4: Resolución incoherente</strong><br><strong>Dado que</strong> el outcome enviado no es coherente con el sourceType de la disputa<br><strong>Cuando</strong> se envía el request PATCH /api/v1/disputes/{disputeId}/resolve<br><strong>Entonces</strong> el response tiene el código 400 Bad Request<br><strong>Y</strong> la disputa permanece en estado PENDING</td></tr>
+  <tr><td colspan="4"><strong>Escenario 1: Consulta de la evidencia</strong><br><strong>Dado que</strong> una disputa de revisión de certificado está asignada al Verificador autenticado<br><strong>Cuando</strong> se envía un request GET /api/v1/disputes/{disputeId}/evidence<br><strong>Entonces</strong> el response tiene el código 200 OK<br><strong>Y</strong> el body contiene la disputa con los datos extraídos, la evaluación de riesgo y el enlace temporal al archivo del certificado<br><br><strong>Escenario 2: Listado de pendientes por un Verificador</strong><br><strong>Dado que</strong> el usuario autenticado tiene un perfil de Verificador<br><strong>Cuando</strong> se envía un request GET /api/v1/disputes?status=pending<br><strong>Entonces</strong> el response tiene el código 200 OK<br><strong>Y</strong> el body contiene únicamente las disputas en estado PENDING asignadas a ese Verificador, de la más antigua a la más reciente<br><br><strong>Escenario 3: Acceso sin ser el revisor asignado</strong><br><strong>Dado que</strong> la disputa no está asignada al usuario autenticado<br><strong>Cuando</strong> se envía un request PATCH /api/v1/disputes/{disputeId}/resolve<br><strong>Entonces</strong> el response tiene el código 403 Forbidden<br><br><strong>Escenario 4: Resolución incoherente</strong><br><strong>Dado que</strong> el outcome enviado no es coherente con el sourceType de la disputa<br><strong>Cuando</strong> se envía el request PATCH /api/v1/disputes/{disputeId}/resolve<br><strong>Entonces</strong> el response tiene el código 400 Bad Request<br><strong>Y</strong> la disputa permanece en estado PENDING<br><br><strong>Escenario 5: Reporte de una decisión</strong><br><strong>Dado que</strong> el caso de verificación {id} pertenece al estudiante autenticado y está resuelto<br><strong>Cuando</strong> se envía un request POST /api/v1/verification-cases/{id}/report con el motivo (reason, de 1 a 1000 caracteres)<br><strong>Entonces</strong> el sistema abre una disputa con sourceType UserReport contra el Verificador que decidió<br><strong>Y</strong> la asigna a un Verificador senior<br><br><strong>Escenario 6: Reporte no permitido</strong><br><strong>Dado que</strong> el caso {id} no está resuelto o ya fue reportado<br><strong>Cuando</strong> el estudiante dueño envía el request POST /api/v1/verification-cases/{id}/report<br><strong>Entonces</strong> el response tiene el código 409 Conflict<br><br><strong>Escenario 7: Reporte de un caso ajeno</strong><br><strong>Dado que</strong> el caso {id} pertenece a otro estudiante<br><strong>Cuando</strong> se envía el request POST /api/v1/verification-cases/{id}/report<br><strong>Entonces</strong> el response tiene el código 403 Forbidden<br><br><strong>Escenario 8: Resolución de un reporte</strong><br><strong>Dado que</strong> una disputa con sourceType UserReport está asignada al Verificador senior autenticado<br><strong>Cuando</strong> se envía un request PATCH /api/v1/disputes/{disputeId}/resolve con el outcome Dismissed o Sanctioned y sus notas<br><strong>Entonces</strong> el response tiene el código 200 OK<br><strong>Y</strong> con Sanctioned, el sistema aplica una sanción que descuenta 25 puntos de la confiabilidad del Verificador reportado</td></tr>
 </table>
 
 <table>
@@ -1999,7 +2051,7 @@ Esta meta mide la propuesta de valor central de SkillSwap: que el certificado se
 
 *Contar con 150 Verificadores habilitados que resuelvan el 85 % de los casos escalados por Estudiantes del plan mensual en menos de 48 horas, dentro de los primeros 8 meses desde el lanzamiento.*
 
-La capacidad de la plataforma para resolver los casos que la IA no puede cerrar depende de contar con suficientes Verificadores activos. Para ello se necesita que Rodrigo Castillo se habilite al completar en su propia ruta el nodo de la habilidad, resuelva a tiempo los casos que se le asignan y se mantenga activo gracias al reconocimiento profesional. La plataforma lo impulsa mediante la habilitación por nodo de habilidad, la asignación automática de casos por afinidad, la rúbrica estructurada de evaluación, la acreditación de SkillCredits y la credencial verificable para compartir en LinkedIn (US22, US24, US25, US30 y US33).
+La capacidad de la plataforma para resolver los casos que la IA no puede cerrar depende de contar con suficientes Verificadores activos. Para ello se necesita que Rodrigo Castillo se habilite al completar su propia ruta y aprobar la demostración final, resuelva a tiempo los casos que se le asignan y se mantenga activo gracias al reconocimiento profesional. La plataforma lo impulsa mediante la habilitación al aprobar la demostración final, la asignación automática de casos por afinidad, la rúbrica estructurada de evaluación, la acreditación de SkillCredits y la credencial verificable para compartir en LinkedIn (US22, US24, US25, US30 y US33).
 
 **Figura 27**
 
@@ -2015,7 +2067,7 @@ La capacidad de la plataforma para resolver los casos que la IA no puede cerrar 
 
 *Mantener la tasa de disputas y reevaluaciones por debajo del 5 % del total de evaluaciones realizadas y resolver el 90 % de las disputas en menos de 72 horas, durante el primer año de operación.*
 
-Esta meta protege la credibilidad de todo lo que se certifica en la plataforma. Involucra a dos actores: Rodrigo Castillo, de quien se espera que, como Verificador senior, resuelva a tiempo las disputas pendientes y controle la calidad de las evaluaciones y de otros Verificadores; y Valeria, de quien se espera que confíe en el proceso y apele solo cuando lo considere necesario. Los deliverables correspondientes son el panel de disputas con evidencia, la revisión de los casos apelados por un Verificador distinto del original, la reevaluación de resultados aprobados, la suspensión temporal de Verificadores con baja confiabilidad y la apelación de una decisión (US34, US36, US37, US38 y US27).
+Esta meta protege la credibilidad de todo lo que se certifica en la plataforma. Involucra a dos actores: Rodrigo Castillo, de quien se espera que, como Verificador senior, resuelva a tiempo las disputas pendientes y controle la calidad de las evaluaciones y de otros Verificadores; y Valeria, de quien se espera que confíe en el proceso y apele o reporte una decisión solo cuando lo considere necesario. Los deliverables correspondientes son el panel de disputas con evidencia, la revisión de los casos apelados por otro Verificador común, distinto del original, la reevaluación de resultados aprobados, la suspensión de Verificadores con confiabilidad menor a 60, la apelación de una decisión y el reporte de una decisión, que un Verificador senior desestima o sanciona (US34, US36, US37, US38, US27 y US46).
 
 **Figura 28**
 
@@ -2031,9 +2083,9 @@ En conjunto, los cuatro Impact Maps muestran cómo cada funcionalidad de la apli
 
 ### 2.4.3. Product Backlog
 
-El Product Backlog de SkillSwap reúne las 57 historias definidas en la sección 2.4.1, ordenadas según el valor que aportan al negocio y estimadas en Story Points con la escala de Fibonacci (1, 2, 3, 5 y 8), donde el valor refleja la complejidad, el esfuerzo y la incertidumbre relativa de cada historia.
+El Product Backlog de SkillSwap reúne las 58 historias definidas en la sección 2.4.1, ordenadas según el valor que aportan al negocio y estimadas en Story Points con la escala de Fibonacci (1, 2, 3, 5 y 8), donde el valor refleja la complejidad, el esfuerzo y la incertidumbre relativa de cada historia.
 
-La estimación total del Product Backlog asciende a **211 Story Points**. De ellos, **154 SP (73%)**, correspondientes a 44 de las 57 historias, se completaron en el Sprint 1 (TB1). Las 13 historias restantes (57 SP, el 27 %) se asignaron al Sprint 2 (AV2), como se detalla en el Sprint Planning 2 (4.2.2.1): cuatro corresponden a funcionalidades exclusivas del cliente móvil (US03, US10, US11 y US21) y nueve a funcionalidades que el backend no implementaba al cierre del Sprint 1 (US07, US19, US20, US28, US29, US33, US37, US38 y US40). Con ello, las 57 historias del Product Backlog tienen un Sprint asignado.
+La estimación total del Product Backlog asciende a **214 Story Points**. De ellos, **154 SP (72 %)**, correspondientes a 44 de las 58 historias, se completaron en el Sprint 1 (TB1). Las 13 historias restantes (57 SP, el 27 %) se asignaron al Sprint 2 (AV2), como se detalla en el Sprint Planning 2 (4.2.2.1): cuatro corresponden a funcionalidades exclusivas del cliente móvil (US03, US10, US11 y US21) y nueve a funcionalidades que el backend no implementaba al cierre del Sprint 1 (US07, US19, US20, US28, US29, US33, US37, US38 y US40). Con ello, 57 de las 58 historias del Product Backlog tienen un Sprint asignado; la historia restante, US46 (3 SP, el 1 %), se agregó con las reglas finales de negocio del 4 de diciembre de 2026 y figura como pendiente.
 
 **Tabla 10**
 
@@ -2043,7 +2095,7 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | :---: | :---: | :--- | :---: | :---: |
 | 1 | US41 | Propuesta de valor para estudiantes | 2 | Sprint 1 |
 | 2 | US43 | Consulta de planes y precios | 2 | Sprint 1 |
-| 3 | US44 | Descarga de la aplicación | 1 | Sprint 1 |
+| 3 | US44 | Descarga de la aplicación | 1 | Sprint 1 (+ Sprint 2: Landing Page) |
 | 4 | US42 | Información para futuros Verificadores | 2 | Sprint 1 |
 | 5 | US45 | Consulta de preguntas frecuentes | 1 | Sprint 1 |
 | 6 | TS05 | Endpoints de generación y consulta de rutas | 5 | Sprint 1 |
@@ -2059,25 +2111,25 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | 16 | TS07 | Endpoints de registro de intentos | 3 | Sprint 1 |
 | 17 | US18 | Resolución del quiz con calificación en el servidor | 3 | Sprint 1 |
 | 18 | US20 | Identificación del sub-tema débil | 5 | Sprint 2 |
-| 19 | US05 | Suscripción al plan mensual | 5 | Sprint 1 |
+| 19 | US05 | Suscripción al plan mensual | 5 | Sprint 1 (+ Sprint 2: app nativa) |
 | 20 | US09 | Reconocimiento de habilidades ya certificadas | 3 | Sprint 1 |
 | 21 | US14 | Detección de certificados duplicados | 3 | Sprint 1 |
 | 22 | TS04 | Endpoints de consulta de certificados | 2 | Sprint 1 |
-| 23 | US16 | Consulta del estado de verificación | 3 | Sprint 1 |
+| 23 | US16 | Consulta del estado de verificación | 3 | Sprint 1 (+ Sprint 3: app nativa) |
 | 24 | TS08 | Endpoints de gestión de casos de verificación | 5 | Sprint 1 |
 | 25 | US24 | Asignación automática de casos por disponibilidad | 8 | Sprint 1 |
-| 26 | US25 | Revisión del caso con notas de rúbrica | 5 | Sprint 1 |
-| 27 | US22 | Habilitación como Verificador | 5 | Sprint 1 |
-| 28 | US23 | Gestión de disponibilidad | 2 | Sprint 1 |
-| 29 | US26 | Aporte de evidencia adicional | 2 | Sprint 1 |
+| 26 | US25 | Revisión del caso con notas de rúbrica | 5 | Sprint 1 (+ Sprint 2: app Flutter) |
+| 27 | US22 | Habilitación como Verificador al aprobar la demostración final | 5 | Sprint 1 |
+| 28 | US23 | Gestión de disponibilidad | 2 | Sprint 1 (+ Sprint 2: app Flutter) |
+| 29 | US26 | Aporte de evidencia adicional | 2 | Sprint 1 (+ Sprint 2: app nativa) |
 | 30 | TS01 | Endpoint de registro de usuarios | 3 | Sprint 1 |
-| 31 | US01 | Registro con correo institucional | 3 | Sprint 1 |
+| 31 | US01 | Registro con correo institucional | 3 | Sprint 1 (+ Sprint 3: app nativa) |
 | 32 | TS02 | Endpoint de autenticación con JWT | 2 | Sprint 1 |
 | 33 | US02 | Inicio de sesión | 2 | Sprint 1 |
 | 34 | US19 | Entrega de un miniproyecto | 8 | Sprint 2 |
 | 35 | TS10 | Endpoints de gestión de disputas | 5 | Sprint 1 |
-| 36 | US34 | Consulta de disputas pendientes | 3 | Sprint 1 |
-| 37 | US35 | Resolución de certificados sospechosos | 3 | Sprint 1 |
+| 36 | US34 | Consulta de disputas pendientes | 3 | Sprint 1 (+ Sprint 3: app Flutter) |
+| 37 | US35 | Resolución de certificados de riesgo alto | 3 | Sprint 1 (+ Sprint 3: backend y app Flutter) |
 | 38 | US27 | Apelación de la decisión del Verificador | 3 | Sprint 1 |
 | 39 | US36 | Revisión de casos apelados | 3 | Sprint 1 |
 | 40 | US37 | Reevaluación de un resultado aprobado | 3 | Sprint 2 |
@@ -2086,21 +2138,28 @@ La estimación total del Product Backlog asciende a **211 Story Points**. De ell
 | 43 | US31 | Consulta de billetera e historial | 2 | Sprint 1 |
 | 44 | US33 | Compartir logros en LinkedIn | 3 | Sprint 2 |
 | 45 | US38 | Suspensión de un Verificador con baja confiabilidad | 3 | Sprint 2 |
-| 46 | US39 | Definición del plazo de actividad de los Verificadores | 3 | Sprint 1 |
+| 46 | US39 | Definición del plazo de actividad de los Verificadores | 3 | Sprint 1 (+ Sprint 3: app Flutter y app nativa) |
 | 47 | US40 | Consulta de métricas de la plataforma | 5 | Sprint 2 |
-| 48 | US32 | Canje de SkillCredits en la tienda | 3 | Sprint 1 |
-| 49 | US04 | Configuración del perfil de intereses | 2 | Sprint 1 |
+| 48 | US32 | Canje de SkillCredits en la tienda | 3 | Sprint 1 (+ Sprint 2: app Flutter) |
+| 49 | US04 | Configuración del perfil de intereses | 2 | Sprint 1 (+ Sprint 2: app nativa) |
 | 50 | US07 | Confirmación de la habilidad interpretada | 3 | Sprint 2 |
 | 51 | US10 | Consulta de la ruta sin conexión | 5 | Sprint 2 |
 | 52 | US21 | Conservación del avance ante pérdida de conexión | 5 | Sprint 2 |
 | 53 | US03 | Acceso mediante biometría del dispositivo | 3 | Sprint 2 |
-| 54 | US28 | Programación de la demostración final | 3 | Sprint 2 |
+| 54 | US28 | Inicio de la demostración final con plazo de entrega | 3 | Sprint 2 |
 | 55 | US29 | Demostración final por video | 8 | Sprint 2 |
 | 56 | TS11 | Endpoints de consulta de reputación | 2 | Sprint 1 |
 | 57 | TS12 | Despliegue del backend en producción | 5 | Sprint 1 |
+| 58 | US46 | Reporte de la decisión de un Verificador | 3 | Pendiente |
 
 
-*Nota.* Elaboración propia.
+*Nota.* La columna Sprint indica el Sprint en el que se completó la historia y se sumaron sus Story Points; entre paréntesis, el Sprint posterior en el que se agregaron sus pantallas o mejoras en las aplicaciones, el backend o el Landing Page, que no suman Story Points nuevos. «Pendiente» indica una historia que aún no se completa. Elaboración propia.
+
+El Sprint 3 (4.2.3) no agrega historias nuevas al Product Backlog ni Story Points: completa en la aplicación Flutter las pantallas del Verificador senior de US34 (disputas pendientes), US35 (certificados sospechosos, con la comparación con los certificados ya registrados, que también requirió cambios en el backend) y US39 (plazo de actividad, que la aplicación nativa ahora muestra al Estudiante en su plan); en la aplicación nativa, explica al Estudiante por qué se rechazó su certificado (US16) y exige aceptar los Términos y Condiciones y la Política de Privacidad al registrarse (US01); y agrega a las dos aplicaciones la internacionalización (inglés por defecto y español latinoamericano) y, en la aplicación Flutter, la accesibilidad.
+
+Con el Sprint 3, las 14 historias del Verificador tienen una pantalla en la aplicación Flutter: US23 (disponibilidad), US24 (lista de casos asignados automáticamente por el backend), US25 (revisión del caso con la rúbrica), US30 y US31 (saldo e historial de SkillCredits, que se actualizan al resolver un caso), US32 (tienda de beneficios), US33 (logro compartible), US36 (casos apelados, marcados como «Apelado por el Estudiante» en la revisión), US37 (reevaluación), US38 (supervisión y suspensión de Verificadores) y US40 (métricas), entregadas hasta el Sprint 2, y US34, US35 y US39, entregadas en el Sprint 3. Las 31 historias del Estudiante y del visitante se completaron en la aplicación nativa y en el Landing Page hasta el Sprint 2, y las 12 Technical Stories, en el backend.
+
+Las reglas finales de negocio acordadas el 4 de diciembre de 2026 (habilitación del Verificador al aprobar la demostración final, Verificadores fundadores, reportes y sanciones, certificados según su nivel de riesgo, demostración final con «Iniciar» y plazo de entrega, apelaciones revisadas por otro Verificador común, espera tras reprobar un *quiz*, rúbrica como guía y ausencia de un examen de ingreso) redefinen los criterios de aceptación de US09, US15, US16, US17, US18, US22, US25, US27, US28, US29, US30, US34, US35, US38 y US42, y de TS06, TS07 y TS10, sin cambiar sus Story Points, y agregan US46. US36 pasa a la épica EP05, porque la apelación la revisa un Verificador común y no un Verificador senior.
 
 El Product Backlog se gestiona en Trello, en un tablero público con una lista por Sprint (la lista Sprint 2 se muestra en la Figura 141, en 4.2.2.3). Cada tarjeta conserva el orden, el identificador, el título y los Story Points de la tabla anterior, e incluye en su descripción la historia, la prioridad, el usuario y el Epic.
 
@@ -2425,7 +2484,7 @@ En la fase final, Cloudinary almacena la demostración final y el servicio de co
 
 En el noveno paso, los comandos y los eventos se agruparon en agregados, es decir, en los objetos del dominio que reciben los comandos, protegen las reglas de negocio y producen los eventos. Se identificaron 12 agregados. En la figura, cada agregado aparece como un post-it alto de color amarillo pálido, con los comandos que recibe a la izquierda, los eventos que produce a la derecha y su regla principal debajo.
 
-Los agregados con más responsabilidad son VerificationCase, que concentra la revisión humana de los entregables y de la demostración final, incluidas la asignación, el plazo, el cálculo de la aprobación y las reentregas, y LearningPath, que gestiona la ruta y el avance de sus nodos. Certificate se mantiene separado de la ruta, porque registrar un certificado no completa ningún nodo (solo un certificado validado por un Verificador completa el nodo de la habilidad que cubre), y SkillCertification se modeló como un agregado propio, porque solo puede emitirse con la ruta completada y la demostración final aprobada. Wallet refleja que los SkillCredits solo se ganan revisando, que no se compran con dinero ni se transfieren y que solo se descuentan al canjearse por un beneficio.
+Los agregados con más responsabilidad son VerificationCase, que concentra la revisión humana de los entregables y de la demostración final, incluidas la asignación, el plazo, el cálculo de la aprobación y las reentregas, y LearningPath, que gestiona la ruta y el avance de sus nodos. Certificate se mantiene separado de la ruta, porque registrar un certificado no completa por sí solo ningún nodo (en el diseño final, un certificado completa el nodo de la habilidad que cubre solo cuando queda verificado: automáticamente si su riesgo es bajo, tras la revisión de un Verificador común si es medio o tras la de un Verificador senior si es alto), y SkillCertification se modeló como un agregado propio, porque solo puede emitirse con la ruta completada y la demostración final aprobada. Wallet refleja que los SkillCredits solo se ganan revisando, que no se compran con dinero ni se transfieren y que solo se descuentan al canjearse por un beneficio.
 
 **Figura 52**
 
@@ -2455,11 +2514,13 @@ Las flechas moradas representan las políticas que conectan los contextos, y las
 
 **Ajustes del modelo posteriores a la sesión**
 
-Al construir el backend del Sprint 1, el equipo simplificó dos decisiones modeladas en esta sesión, sin cambiar los eventos principales del dominio:
+Al construir el backend del Sprint 1 y al acordar las reglas finales de negocio el 4 de diciembre de 2026, el equipo ajustó varias decisiones modeladas en esta sesión, sin cambiar los eventos principales del dominio:
 
-* **Revisión del Verificador:** en la sesión se modeló una calificación por criterio, cuyo puntaje determinaba la aprobación, y la asignación de un segundo revisor cuando el Estudiante reporta la calificación. En el diseño final, el Verificador revisa el trabajo guiándose por la rúbrica y registra una decisión de aprobación o rechazo con sus observaciones (`rubricNotes`); si el Estudiante está en desacuerdo, puede apelar y otro Verificador revisa el caso (ver 2.6.4 y 2.6.7). Los "criterios no cumplidos" que aparecen en los pasos anteriores corresponden, en el diseño final, a esas observaciones.
-* **Intentos y habilitación:** en la sesión se modelaron tres intentos por nodo, un periodo de espera y una prueba adicional para habilitar al Verificador. En la plataforma implementada no hay límite de intentos, periodo de espera ni prueba adicional: cada intento no aprobado abre un caso, siempre que el plan del Estudiante tenga escalamientos disponibles en el mes, y la habilitación como Verificador exige completar en la propia ruta el nodo de la habilidad.
-* **Reentregas, reportes y sanciones:** en la sesión se modelaron reenvíos de entregables, reportes de la decisión y sanciones a cuentas. En el diseño final, un caso rechazado deja el nodo disponible para una nueva evaluación, la apelación es el único mecanismo para cuestionar una decisión y una decisión revertida reduce la confiabilidad del Verificador original.
+* **Revisión del Verificador:** en la sesión se modeló una calificación por criterio, cuyo puntaje determinaba la aprobación, y la asignación de un segundo revisor cuando el Estudiante reporta la calificación. En el diseño final no existe un segundo revisor y la rúbrica de 4 niveles por criterio es una guía: la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente, pero decide el Verificador, que registra una decisión de aprobación o rechazo con notas obligatorias (`rubricNotes`). Si el Estudiante está en desacuerdo con un rechazo, puede apelar una vez y otro Verificador común revisa el caso, con una decisión final (ver 2.6.4 y 2.6.7). La demostración final, en cambio, se califica de 0 a 100 y se aprueba con 70 o más. Los "criterios no cumplidos" que aparecen en los pasos anteriores corresponden, en el diseño final, a esas observaciones.
+* **Intentos y habilitación:** en la sesión se modelaron tres intentos por nodo, seguidos de un periodo de espera, y una prueba adicional para habilitar al Verificador. En el diseño final, los intentos de *quiz* no tienen límite, pero tras reprobar el Estudiante espera 24 horas (plan gratuito) o 4 horas (plan mensual) antes del siguiente intento en ese nodo; cada intento no aprobado abre un caso, siempre que el plan del Estudiante tenga escalamientos disponibles en el mes. No hay examen de ingreso ni prueba adicional: la habilitación como Verificador exige completar toda la ruta y aprobar la demostración final con 70 o más, y habilita en todas las habilidades de esa ruta. Los Verificadores fundadores los registra Innovify una sola vez, directamente en la base de datos, al lanzar la plataforma.
+* **Reentregas, reportes y sanciones:** en la sesión se modelaron reenvíos de entregables, reportes de la decisión y sanciones a cuentas. En el diseño final, un caso rechazado deja el nodo disponible para una nueva evaluación y una decisión revertida en una apelación reduce en 15 puntos la confiabilidad del Verificador original. Además, el Estudiante puede reportar la decisión de un caso resuelto, por ejemplo si no se revisó la evidencia o las notas son ofensivas: el reporte abre una disputa que un Verificador senior desestima o resuelve con una sanción, que descuenta 25 puntos de la confiabilidad del Verificador reportado.
+* **Demostración final:** en la sesión el Estudiante enviaba su demostración al completar la ruta. En el diseño final elige la modalidad y presiona «Iniciar»: ve el enunciado y tiene 3 días (proyecto avanzado) o 24 horas (examen supervisado) para subir el video; si el plazo vence sin video, la demostración queda vencida y puede iniciar otra. Todo es asíncrono: no hay horarios ni sesiones en vivo.
+* **Certificados:** en el diseño final, un certificado se trata según su nivel de riesgo: el de riesgo bajo se acepta automáticamente y completa el nodo si corresponde a la habilidad (afinidad de 0.7 o más); el de riesgo medio lo revisa un Verificador común de esa habilidad, como un caso de tipo certificado; y el de riesgo alto lo revisa un Verificador senior por posible fraude.
 * **Moderación:** el panel de moderación externo del modelado inicial se reemplaza por la supervisión que ejercen los Verificadores senior desde la aplicación.
 
 #### 2.5.1.1. Candidate Context Discovery
@@ -2521,11 +2582,11 @@ El resultado del proceso son ocho contextos candidatos, que se resumen en la tab
 | Contexto candidato | Tipo | Responsabilidad | Eventos representativos |
 |---|---|---|---|
 | Learning Path Engine | Core | Convertir el objetivo del Estudiante en una ruta de certificación, seguir el avance de sus nodos y emitir la certificación | Ruta de certificación generada, Nodo completado, Ruta completada, Certificación emitida |
-| Assessment & Peer Review | Core | Verificar el dominio de cada habilidad con quizzes, entregables y la demostración final revisados con rúbrica, y habilitar a los Verificadores | Caso de verificación abierto, Caso resuelto, Demostración final aprobada, Verificador habilitado para la habilidad |
-| Credential Verification | Soporte | Registrar los certificados previos del Estudiante y detectar los sospechosos | Certificado registrado, Certificado marcado como sospechoso |
+| Assessment & Peer Review | Core | Verificar el dominio de cada habilidad con quizzes, entregables y certificados de riesgo medio revisados por un Verificador guiado por una rúbrica, y con la demostración final calificada de 0 a 100, y habilitar a los Verificadores al aprobarse la demostración final | Caso de verificación abierto, Caso resuelto, Demostración final aprobada, Verificador habilitado para la habilidad |
+| Credential Verification | Soporte | Registrar los certificados previos del Estudiante, evaluar su riesgo documental y tratarlos según su nivel (bajo, medio o alto) | Certificado registrado, Certificado verificado, Certificado marcado como sospechoso |
 | Reputation | Soporte | Medir la confiabilidad de cada Verificador y la empleabilidad del Estudiante | Caso resuelto registrado, Decisión revertida registrada, Confiabilidad del Verificador recalculada |
 | Recognition & Incentives | Soporte | Acreditar SkillCredits por cada revisión, registrar su canje por beneficios y otorgar rangos según los casos resueltos | SkillCredits acreditados, SkillCredits canjeados, Rango de Verificador alcanzado |
-| Moderation & Disputes | Soporte | Resolver disputas y revisiones de certificados mediante la supervisión de los Verificadores senior | Disputa abierta, Decisión revertida, Revisión de certificado resuelta |
+| Moderation & Disputes | Soporte | Resolver las disputas por certificados de riesgo alto y por reportes de decisiones mediante la supervisión de los Verificadores senior | Disputa abierta, Decisión revertida, Revisión de certificado resuelta, Sanción aplicada |
 | Identity & Access | Genérico | Registrar al usuario, verificar su correo y autenticarlo | Estudiante registrado, Correo verificado |
 | Subscription & Billing | Genérico | Gestionar los planes gratuito y premium y el cobro de la suscripción | Plan gratuito asignado, Pago de suscripción cobrado, Suscripción vencida |
 
@@ -2564,7 +2625,7 @@ En el segundo escenario, el Estudiante declara su objetivo y Learning Path Engin
 
 *Nota.* Mensajes intercambiados entre actores, bounded contexts y sistemas externos en el escenario de declaración del objetivo y generación de la ruta. Los números indican el orden de los mensajes. Elaboración propia.
 
-El tercer escenario corresponde al flujo central de SkillSwap. El entregable del Estudiante se almacena en Cloudinary y se envía a Assessment & Peer Review, que consulta a Subscription & Billing los escalamientos disponibles y el plazo de revisión según el plan. Tras la asignación, el Verificador califica cada criterio de la rúbrica. Cuando el sistema calcula que el entregable se aprueba, Assessment & Peer Review publica el evento Entregable aprobado, que Learning Path Engine usa para completar el nodo, y el evento Entregable calificado por criterio, que Recognition & Incentives usa para acreditar SkillCredits y Reputation para recalcular la confiabilidad del Verificador. En el modelo implementado, el Verificador no registra un puntaje por criterio: aprueba o rechaza el caso con sus observaciones (`rubricNotes`), y Assessment & Peer Review publica el evento Caso resuelto (`VerificationCaseResolved`), al que reaccionan Learning Path Engine, Recognition & Incentives y Reputation.
+El tercer escenario corresponde al flujo central de SkillSwap. El entregable del Estudiante se almacena en Cloudinary y se envía a Assessment & Peer Review, que consulta a Subscription & Billing los escalamientos disponibles y el plazo de revisión según el plan. Tras la asignación, el Verificador califica cada criterio de la rúbrica. Cuando el sistema calcula que el entregable se aprueba, Assessment & Peer Review publica el evento Entregable aprobado, que Learning Path Engine usa para completar el nodo, y el evento Entregable calificado por criterio, que Recognition & Incentives usa para acreditar SkillCredits y Reputation para recalcular la confiabilidad del Verificador. En el diseño final, el Verificador no registra un puntaje por criterio: la rúbrica de 4 niveles es una guía que sugiere una decisión, y el Verificador aprueba o rechaza el caso con notas obligatorias (`rubricNotes`), y Assessment & Peer Review publica el evento Caso resuelto (`VerificationCaseResolved`), al que reaccionan Learning Path Engine, Recognition & Incentives y Reputation.
 
 **Figura 59**
 
@@ -2576,7 +2637,7 @@ El tercer escenario corresponde al flujo central de SkillSwap. El entregable del
 
 *Nota.* Mensajes intercambiados entre actores, bounded contexts y sistemas externos en el escenario de revisión de un entregable práctico aprobado. Los números indican el orden de los mensajes. Elaboración propia.
 
-El cuarto escenario muestra la moderación. El Estudiante reporta la decisión de un Verificador y Moderation & Disputes abre la disputa. Un Verificador senior, distinto del que tomó la decisión, consulta las disputas abiertas y ejecuta la resolución desde su panel de supervisión (en el diagrama, este rol aparece como el panel de moderación del modelado inicial). Cuando la decisión se revierte, Moderation & Disputes publica el evento Decisión revertida, que Reputation usa para recalcular la confiabilidad del Verificador y Assessment & Peer Review para aprobar el entregable, lo que a su vez completa el nodo en Learning Path Engine. En el modelo implementado, este escenario se resuelve con la apelación: el Estudiante apela una sola vez un caso rechazado, Assessment & Peer Review lo reasigna a un Verificador distinto del original y, si este lo aprueba, el evento Caso resuelto indica qué Verificador fue revertido para que Reputation reduzca su confiabilidad. Moderation & Disputes atiende las revisiones de certificados sospechosos.
+El cuarto escenario muestra la moderación. El Estudiante reporta la decisión de un Verificador y Moderation & Disputes abre la disputa. Un Verificador senior, distinto del que tomó la decisión, consulta las disputas abiertas y ejecuta la resolución desde su panel de supervisión (en el diagrama, este rol aparece como el panel de moderación del modelado inicial). Cuando la decisión se revierte, Moderation & Disputes publica el evento Decisión revertida, que Reputation usa para recalcular la confiabilidad del Verificador y Assessment & Peer Review para aprobar el entregable, lo que a su vez completa el nodo en Learning Path Engine. En el diseño final, este escenario se reparte en dos mecanismos. Con la apelación, el Estudiante apela una sola vez un caso rechazado, Assessment & Peer Review lo reasigna a otro Verificador común, distinto del original, cuya decisión es final, y, si este lo aprueba, el evento Caso resuelto indica qué Verificador fue revertido para que Reputation reduzca su confiabilidad. Con el reporte, el Estudiante reporta la decisión de un caso resuelto, por ejemplo si no se revisó la evidencia o las notas son ofensivas; Moderation & Disputes abre una disputa contra el Verificador que decidió y la asigna a un Verificador senior, que la desestima o sanciona al Verificador, y Reputation descuenta 25 puntos de su confiabilidad por la sanción. Moderation & Disputes atiende, además, las revisiones de certificados de riesgo alto.
 
 **Figura 60**
 
@@ -2588,7 +2649,7 @@ El cuarto escenario muestra la moderación. El Estudiante reporta la decisión d
 
 *Nota.* Mensajes intercambiados entre actores, bounded contexts y sistemas externos en el escenario de reporte de una decisión revertida por Moderación. Los números indican el orden de los mensajes. Elaboración propia.
 
-En el quinto escenario, Learning Path Engine publica el evento Ruta completada, que habilita la demostración final en Assessment & Peer Review. El Estudiante envía su demostración, el Verificador la califica con la rúbrica y, cuando se aprueba, Assessment & Peer Review publica el evento Demostración final aprobada. Learning Path Engine emite entonces la certificación, notifica al Estudiante por correo y publica el evento Certificación emitida.
+En el quinto escenario, Learning Path Engine publica el evento Ruta completada, que habilita la demostración final en Assessment & Peer Review. El Estudiante elige la modalidad y presiona «Iniciar»: ve el enunciado y sube el video antes del plazo (3 días para el proyecto avanzado y 24 horas para el examen supervisado), sin horarios ni sesiones en vivo. El Verificador asignado la califica de 0 a 100 y, con 70 o más, Assessment & Peer Review publica el evento Demostración final aprobada y habilita al Estudiante como Verificador en todas las habilidades de la ruta. Learning Path Engine emite entonces la certificación, notifica al Estudiante por correo y publica el evento Certificación emitida.
 
 **Figura 61**
 
@@ -2600,7 +2661,7 @@ En el quinto escenario, Learning Path Engine publica el evento Ruta completada, 
 
 *Nota.* Mensajes intercambiados entre actores, bounded contexts y sistemas externos en el escenario de demostración final y emisión de la certificación. Los números indican el orden de los mensajes. Elaboración propia.
 
-El último escenario muestra el registro de un certificado. La aplicación extrae sus datos en el dispositivo con ML Kit y los envía a Credential Verification, que evalúa el riesgo documental. Si el riesgo es alto, publica el evento Certificado marcado como sospechoso, que Moderation & Disputes recibe para su revisión. Cuando el Verificador senior resuelve el caso (en el diagrama, el panel de moderación del modelado inicial), Moderation & Disputes devuelve el resultado a Credential Verification mediante el evento Revisión de certificado resuelta.
+El último escenario muestra el registro de un certificado. La aplicación extrae sus datos en el dispositivo con ML Kit y los envía a Credential Verification, que evalúa el riesgo documental. Si el riesgo es bajo (0 a 19), el certificado se acepta como verificado y completa el nodo de la habilidad que cubre cuando la afinidad es de 0.7 o más; si es medio (20 a 49), al vincularlo a un nodo se abre un caso de verificación de tipo certificado que revisa un Verificador común de esa habilidad; y si es alto (50 o más), publica el evento Certificado marcado como sospechoso, que Moderation & Disputes recibe para su revisión. Cuando el Verificador senior resuelve el caso (en el diagrama, el panel de moderación del modelado inicial), Moderation & Disputes devuelve el resultado a Credential Verification mediante el evento Revisión de certificado resuelta.
 
 **Figura 62**
 
@@ -2625,7 +2686,7 @@ Con los contextos candidatos y sus flujos de mensajes definidos, se elaboró un 
 
 En los canvas, los comandos se muestran en azul, los eventos en amarillo y las consultas en verde, como en la plantilla original. Las preguntas abiertas recogen los puntos críticos identificados en el paso 3 del EventStorming.
 
-Se trabajó primero Assessment & Peer Review, por ser el contexto que materializa la propuesta de valor. En la definición general se estableció su propósito, verificar el dominio de cada habilidad, y se clasificó como core, custom built y de ejecución. Al destilar las reglas se fijó que el quiz de cada nodo tiene cinco preguntas y se aprueba con cuatro, con calificación automática; que un intento no aprobado abre un caso solo si se escala dentro de la cuota mensual del plan; que el Verificador asignado aprueba o rechaza el caso con notas basadas en la rúbrica; que el plazo de revisión es de 48 horas en el plan mensual y de hasta 5 días hábiles en el gratuito, y que un caso vencido se reasigna; y que un caso rechazado puede apelarse una vez y lo revisa un Verificador distinto. En el análisis de capacidades se identificaron tres grupos, que corresponden a sus capas: la evaluación automática de los quizzes, la revisión humana de los casos escalados y la habilitación de Verificadores por habilidad, que exige completar el nodo de esa habilidad en la propia ruta. En la captura de dependencias se observó que recibe las evaluaciones generadas por Learning Path Engine, consulta a Subscription & Billing los límites del plan y notifica sus resultados a Learning Path Engine, Reputation y Recognition & Incentives. En la crítica del diseño se evaluó separar la habilitación de Verificadores en un contexto propio; se descartó porque comparte el lenguaje de casos, rúbricas e intentos.
+Se trabajó primero Assessment & Peer Review, por ser el contexto que materializa la propuesta de valor. En la definición general se estableció su propósito, verificar el dominio de cada habilidad, y se clasificó como core, custom built y de ejecución. Al destilar las reglas se fijó que el quiz de cada nodo tiene cinco preguntas y se aprueba con cuatro, con calificación automática, intentos sin límite y una espera de 24 horas (plan gratuito) o 4 horas (plan mensual) tras reprobar; que un intento no aprobado abre un caso solo si se escala dentro de la cuota mensual del plan; que el Verificador asignado aprueba o rechaza el caso con notas obligatorias, guiado por una rúbrica que sugiere una decisión sin tomarla; que el plazo de revisión es de 48 horas en el plan mensual y de hasta 5 días hábiles en el gratuito, y que un caso vencido se reasigna; que un caso rechazado puede apelarse una vez y lo revisa otro Verificador común, cuya decisión es final; y que la demostración final se inicia con un plazo de entrega y se califica de 0 a 100, con 70 para aprobar. En el análisis de capacidades se identificaron tres grupos, que corresponden a sus capas: la evaluación automática de los quizzes, la revisión humana de los casos escalados y de las demostraciones finales, y la habilitación de Verificadores, que exige completar toda la ruta y aprobar la demostración final, y habilita en todas las habilidades de esa ruta. En la captura de dependencias se observó que recibe las evaluaciones generadas por Learning Path Engine, consulta a Subscription & Billing los límites del plan y notifica sus resultados a Learning Path Engine, Reputation y Recognition & Incentives. En la crítica del diseño se evaluó separar la habilitación de Verificadores en un contexto propio; se descartó porque comparte el lenguaje de casos, rúbricas e intentos.
 
 **Figura 63**
 
@@ -2649,7 +2710,7 @@ Learning Path Engine es el segundo contexto core. Su propósito es convertir el 
 
 *Nota.* Bounded Context Canvas del contexto Learning Path Engine, elaborado con la plantilla v5 de ddd-crew. Elaboración propia.
 
-Credential Verification se clasificó como un contexto de soporte orientado al cumplimiento, porque protege la confianza en el perfil del Estudiante. Su regla central es que registrar un certificado no completa ningún nodo: el certificado registrado complementa el perfil como evidencia, y solo cuando un Verificador senior lo confirma como verificado cuenta como habilidad ya demostrada y completa el nodo que cubre. Su capacidad principal es el registro con evaluación del riesgo documental, apoyada en ML Kit para la extracción en el dispositivo y en Cloudinary para el almacenamiento. Su única dependencia de dominio es Moderation & Disputes, que revisa los certificados sospechosos. Un certificado sospechoso no bloquea la ruta: el Estudiante sigue avanzando con sus evaluaciones mientras el Verificador senior lo revisa.
+Credential Verification se clasificó como un contexto de soporte orientado al cumplimiento, porque protege la confianza en el perfil del Estudiante. Su regla central es que cada certificado se trata según su nivel de riesgo documental: uno de riesgo bajo (0 a 19) se acepta automáticamente como verificado y completa el nodo si corresponde a la habilidad (afinidad de 0.7 o más); uno de riesgo medio (20 a 49) lo revisa un Verificador común de esa habilidad, como un caso de tipo certificado; y uno de riesgo alto (50 o más) lo revisa un Verificador senior por posible fraude. Solo un certificado verificado cuenta como habilidad ya demostrada y completa el nodo que cubre. Su capacidad principal es el registro con evaluación del riesgo documental, apoyada en ML Kit para la extracción en el dispositivo y en Cloudinary para el almacenamiento. Sus dependencias de dominio son Moderation & Disputes, que revisa los certificados sospechosos, y Assessment & Peer Review, que revisa los de riesgo medio como casos. Un certificado sospechoso no bloquea la ruta: el Estudiante sigue avanzando con sus evaluaciones mientras el Verificador senior lo revisa.
 
 **Figura 65**
 
@@ -2661,7 +2722,7 @@ Credential Verification se clasificó como un contexto de soporte orientado al c
 
 *Nota.* Bounded Context Canvas del contexto Credential Verification, elaborado con la plantilla v5 de ddd-crew. Elaboración propia.
 
-Reputation es un contexto de análisis: no ejecuta el proceso principal, sino que interpreta sus resultados para medir la confiabilidad de cada Verificador. Se alimenta de los eventos de Assessment & Peer Review: cada caso resuelto, cada decisión revertida tras una apelación y cada plazo de revisión vencido, que restan 15 y 5 puntos, respectivamente, a una confiabilidad que parte de 100. Su resultado vuelve a Assessment & Peer Review, que lo sincroniza en el perfil del Verificador, y a Moderation & Disputes, que lo usa para identificar a los Verificadores senior. En la crítica se discutió unirlo con Recognition & Incentives; se mantuvieron separados porque la confiabilidad mide la calidad de las revisiones, mientras que los SkillCredits premian su cantidad.
+Reputation es un contexto de análisis: no ejecuta el proceso principal, sino que interpreta sus resultados para medir la confiabilidad de cada Verificador. Se alimenta de los eventos de Assessment & Peer Review: cada caso resuelto, cada decisión revertida tras una apelación y cada plazo de revisión vencido, que restan 15 y 5 puntos, respectivamente, a una confiabilidad que parte de 100; y de Moderation & Disputes, que le comunica cada sanción aplicada al resolver un reporte, que resta 25 puntos. Su resultado vuelve a Assessment & Peer Review, que lo sincroniza en el perfil del Verificador, y a Moderation & Disputes, que lo usa para identificar a los Verificadores senior. En la crítica se discutió unirlo con Recognition & Incentives; se mantuvieron separados porque la confiabilidad mide la calidad de las revisiones, mientras que los SkillCredits premian su cantidad.
 
 **Figura 66**
 
@@ -2673,7 +2734,7 @@ Reputation es un contexto de análisis: no ejecuta el proceso principal, sino qu
 
 *Nota.* Bounded Context Canvas del contexto Reputation, elaborado con la plantilla v5 de ddd-crew. Elaboración propia.
 
-Recognition & Incentives reconoce el trabajo de los Verificadores. Sus reglas reflejan decisiones del modelo de negocio: los SkillCredits se ganan por cada revisión, apruebe o rechace, para no incentivar decisiones en un sentido; el monto depende del tipo de caso, 40 por un miniproyecto y 25 por un quiz, porque revisar un miniproyecto exige más trabajo; nunca se compran con dinero ni se transfieren, y el Verificador puede canjearlos por los cuatro beneficios de la tienda: una insignia, por 200 SkillCredits; un certificado de contribución, por 300; una ruta avanzada, por 500; o una certificación patrocinada, por 1 500, precios escalados para que un beneficio siga requiriendo varios casos resueltos. La certificación patrocinada es una meta aspiracional a largo plazo: cubre el costo o el derecho a rendir el examen de una certificación, sin garantizar la aprobación. El rango no depende del saldo de SkillCredits, sino de la cantidad de casos resueltos, de modo que canjear créditos no lo reduce. Sus capacidades son acreditar SkillCredits, registrar su canje y otorgar rangos por umbral de casos resueltos, y la acreditación depende únicamente de los eventos de Assessment & Peer Review. Los umbrales de rango quedaron definidos así: Bronce, de 0 a 29 casos resueltos; Plata, de 30 a 99; y Oro, desde 100. El rango Oro, junto con una confiabilidad de 90 o más, habilita al Verificador senior.
+Recognition & Incentives reconoce el trabajo de los Verificadores. Sus reglas reflejan decisiones del modelo de negocio: los SkillCredits se ganan por cada revisión, apruebe o rechace, para no incentivar decisiones en un sentido; el monto depende del tipo de caso, 40 por un miniproyecto, 25 por un quiz y 25 por un certificado de riesgo medio, porque revisar un miniproyecto exige más trabajo, y 40 por revisar una demostración final; nunca se compran con dinero ni se transfieren, y el Verificador puede canjearlos por los cuatro beneficios de la tienda: una insignia, por 200 SkillCredits; un certificado de contribución, por 300; una ruta avanzada, por 500; o una certificación patrocinada, por 1 500, precios escalados para que un beneficio siga requiriendo varios casos resueltos. La certificación patrocinada es una meta aspiracional a largo plazo: cubre el costo o el derecho a rendir el examen de una certificación, sin garantizar la aprobación. El rango no depende del saldo de SkillCredits, sino de la cantidad de casos resueltos, de modo que canjear créditos no lo reduce. Sus capacidades son acreditar SkillCredits, registrar su canje y otorgar rangos por umbral de casos resueltos, y la acreditación depende únicamente de los eventos de Assessment & Peer Review. Los umbrales de rango quedaron definidos así: Bronce, de 0 a 29 casos resueltos; Plata, de 30 a 99; y Oro, desde 100. Una confiabilidad de 90 o más, junto con el rango Oro o la condición de fundador, define al Verificador senior.
 
 **Figura 67**
 
@@ -2685,7 +2746,7 @@ Recognition & Incentives reconoce el trabajo de los Verificadores. Sus reglas re
 
 *Nota.* Bounded Context Canvas del contexto Recognition & Incentives, elaborado con la plantilla v5 de ddd-crew. Elaboración propia.
 
-Moderation & Disputes resuelve las disputas y las revisiones de certificados. Una decisión de diseño importante es que la moderación no corresponde a un actor aparte: la ejercen los propios Verificadores desde la aplicación, y un caso nunca lo resuelve el mismo Verificador que tomó la decisión cuestionada. Su capacidad principal es resolver las revisiones de certificados sospechosos: asigna cada disputa al Verificador senior con menos carga, distinto del dueño del certificado, y devuelve el resultado a Credential Verification, que marca el certificado como verificado o rechazado. Si no hay un Verificador senior disponible, la disputa queda pendiente y su asignación se reintenta periódicamente.
+Moderation & Disputes resuelve las disputas y las revisiones de certificados. Una decisión de diseño importante es que la moderación no corresponde a un actor aparte: la ejercen los propios Verificadores desde la aplicación, y un caso nunca lo resuelve el mismo Verificador que tomó la decisión cuestionada. Sus capacidades son resolver las revisiones de certificados de riesgo alto y los reportes de decisiones de Verificadores. Asigna cada disputa al Verificador senior con menos carga, distinto del dueño del certificado o del Verificador reportado; si no hay un Verificador senior disponible, la asigna al Verificador común con menos carga. En una revisión de certificado devuelve el resultado a Credential Verification, que marca el certificado como verificado o rechazado; en un reporte, el Verificador senior desestima la disputa o sanciona al Verificador reportado, y la sanción se comunica a Reputation.
 
 **Figura 68**
 
@@ -2697,7 +2758,7 @@ Moderation & Disputes resuelve las disputas y las revisiones de certificados. Un
 
 *Nota.* Bounded Context Canvas del contexto Moderation & Disputes, elaborado con la plantilla v5 de ddd-crew. Elaboración propia.
 
-Subscription & Billing se clasificó como genérico, porque la gestión de planes y cobros es común a muchas aplicaciones y se apoya en Google Play Billing: la política de pagos de Google Play exige que las aplicaciones distribuidas en Play Store que venden suscripciones digitales usen su sistema de facturación (Google Play Console Help, s. f.-a), y Perú no figura entre los países elegibles para los programas de facturación alternativa ni de elección del usuario (Google Play Console Help, s. f.-b). La integración se realiza mediante RevenueCat, que valida la compra en el servidor y notifica al backend sus cambios de estado, sin reemplazar a Google Play Billing ni actuar como procesador de pagos (RevenueCat, s. f.). Su regla principal refleja el modelo de negocio: ningún plan compra la aprobación, ya que la cantidad de intentos es igual en ambos, y el plan premium solo reduce las esperas y los plazos y amplía las rutas y los escalamientos: pasa de 1 a 3 rutas activas, elimina el tope de 3 rutas en total, sube de 3 a 10 los escalamientos al mes y reduce la revisión de hasta 5 días hábiles a 48 horas. En las dependencias se observa que es un contexto muy consultado: Learning Path Engine y Assessment & Peer Review le preguntan por los límites del plan antes de actuar.
+Subscription & Billing se clasificó como genérico, porque la gestión de planes y cobros es común a muchas aplicaciones y se apoya en Google Play Billing: la política de pagos de Google Play exige que las aplicaciones distribuidas en Play Store que venden suscripciones digitales usen su sistema de facturación (Google Play Console Help, s. f.-a), y Perú no figura entre los países elegibles para los programas de facturación alternativa ni de elección del usuario (Google Play Console Help, s. f.-b). La integración se realiza mediante RevenueCat, que valida la compra en el servidor y notifica al backend sus cambios de estado, sin reemplazar a Google Play Billing ni actuar como procesador de pagos (RevenueCat, s. f.). Su regla principal refleja el modelo de negocio: ningún plan compra la aprobación, ya que los intentos no tienen límite en ninguno y las evaluaciones son las mismas, y el plan premium solo reduce las esperas y los plazos y amplía las rutas y los escalamientos: reduce la espera tras reprobar un quiz de 24 a 4 horas, pasa de 1 a 3 rutas activas, elimina el tope de 3 rutas en total, sube de 3 a 10 los escalamientos al mes y reduce la revisión de hasta 5 días hábiles a 48 horas. En las dependencias se observa que es un contexto muy consultado: Learning Path Engine y Assessment & Peer Review le preguntan por los límites del plan antes de actuar.
 
 **Figura 69**
 
@@ -2727,7 +2788,7 @@ El Context Mapping de SkillSwap evidencia las relaciones estructurales entre los
 
 **Identity & Access** actúa como **Upstream** de todo el sistema bajo el patrón **Conformist**: su agregado `User` expone únicamente `userId` y `role` como datos públicos, y el resto de los Bounded Contexts (Credential Verification, Learning Path Engine, Assessment & Peer Review, Reputation, Recognition & Incentives, Subscription & Billing y Moderation & Disputes) se conforman a ese modelo sin negociar cambios, referenciando el identificador de usuario como un dato externo dentro de su propio esquema de persistencia. La cuenta tiene un único rol, `Student`; el perfil de Verificador (`VerifierProfile`) pertenece a Assessment & Peer Review y se crea cuando el Estudiante completa el nodo de una habilidad, sin agregar un rol a nivel de autenticación.
 
-**Credential Verification** mantiene una relación **Customer/Supplier** hacia **Learning Path Engine**: solo un certificado verificado completa los nodos de la habilidad que cubre, y uno que superó el análisis de riesgo puede vincularse a un nodo sin completarlo, por lo que Learning Path Engine actúa como Downstream, consumiendo el modelo de `Certificate` validado sin poder alterar las reglas de extracción o de detección de fraude definidas en el Upstream.
+**Credential Verification** mantiene una relación **Customer/Supplier** hacia **Learning Path Engine**: solo un certificado verificado completa los nodos de la habilidad que cubre (uno de riesgo bajo queda verificado automáticamente; uno de riesgo medio, tras el caso de tipo certificado que revisa un Verificador común en Assessment & Peer Review; y uno de riesgo alto, tras la revisión de un Verificador senior), por lo que Learning Path Engine actúa como Downstream, consumiendo el modelo de `Certificate` validado sin poder alterar las reglas de extracción o de detección de fraude definidas en el Upstream.
 
 **Learning Path Engine**, como núcleo de negocio (Core Domain) de la plataforma, es **Supplier** de **Assessment & Peer Review** bajo el patrón **Customer/Supplier**: cada `PathNode` de la ruta generada define la especificación de la evaluación (habilidad a demostrar, nivel de exigencia) que Assessment & Peer Review debe ejecutar como Downstream, sin negociar el contenido de dicha especificación.
 
@@ -2735,7 +2796,7 @@ El Context Mapping de SkillSwap evidencia las relaciones estructurales entre los
 
 **Subscription & Billing** opera de forma independiente al resto de los Bounded Contexts de negocio, sin ninguna relación Customer/Supplier hacia Recognition & Incentives: gestiona únicamente los planes del Estudiante, el gratuito y la suscripción mensual que amplía sus límites, sin intervenir en el balance ni la acreditación de SkillCredits, que permanecen como un sistema de reconocimiento estrictamente no monetario: no se adquieren con dinero ni se transfieren, y solo se canjean por beneficios dentro de la plataforma. Este Bounded Context mantiene una relación de **Anticorruption Layer (ACL)** hacia el servicio externo de terceros **Google Play Billing (vía RevenueCat)**, aislando el modelo de dominio interno `Subscription` de los contratos, webhooks y formatos propios de RevenueCat y de Google Play.
 
-**Moderation & Disputes** se relaciona como **Customer/Supplier** con **Identity & Access**, cuyo usuario autenticado identifica al Verificador senior que resuelve la disputa, y con **Reputation**, a la que consulta qué Verificadores son senior (`SeniorVerifierPolicy`) para asignar cada disputa. Recibe de **Credential Verification** el evento `CertificateFlaggedSuspicious` y le devuelve el resultado de la revisión mediante `CredentialContextFacade`. Además, mantiene una relación de **Anticorruption Layer (ACL)** hacia **Assessment & Peer Review**: en lugar de depender del modelo interno de `VerificationCase`, consulta la carga de casos abiertos de cada Verificador mediante `VerifierWorkload`, para asignar la disputa al Verificador senior menos cargado.
+**Moderation & Disputes** se relaciona como **Customer/Supplier** con **Identity & Access**, cuyo usuario autenticado identifica al Verificador senior que resuelve la disputa, y con **Reputation**, a la que consulta qué Verificadores son senior (`SeniorVerifierPolicy`) para asignar cada disputa. Recibe de **Credential Verification** el evento `CertificateFlaggedSuspicious` y le devuelve el resultado de la revisión mediante `CredentialContextFacade`; recibe también de **Assessment & Peer Review** los reportes de decisiones, que abren una disputa contra el Verificador que decidió, y comunica a **Reputation** las sanciones. Además, mantiene una relación de **Anticorruption Layer (ACL)** hacia **Assessment & Peer Review**: en lugar de depender del modelo interno de `VerificationCase`, consulta la carga de casos abiertos de cada Verificador mediante `VerifierWorkload`, para asignar la disputa al Verificador senior menos cargado o, si no hay uno disponible, al Verificador común menos cargado.
 
 Finalmente, **Credential Verification** mantiene una relación de **Anticorruption Layer (ACL)** hacia el servicio externo de terceros **ML Kit** (Text Recognition / Entity Extraction de Firebase, utilizado on-device para la extracción de datos del certificado), aislando el modelo de dominio interno `Certificate` de los contratos y formatos de respuesta propios del SDK externo. Del mismo modo, **Learning Path Engine** mantiene una relación de **Anticorruption Layer (ACL)** hacia la **Gemini API**: sus adaptadores traducen la respuesta del modelo a `skillTag` del catálogo interno y a preguntas del `AssessmentBlueprint`, descartando cualquier habilidad que no pertenezca al catálogo.
 
@@ -2768,19 +2829,19 @@ Muestra cómo la aplicación móvil se despliega en los dispositivos físicos de
 
 El diagrama de contexto (Context Diagram) bajo el enfoque C4 Model (Brown, s. f.) presenta al sistema SkillSwap como una caja central única, mostrando sus interacciones de alto nivel con los actores principales y los sistemas externos de terceros, sin exponer aún detalles de implementación.
 
-El sistema es utilizado por dos actores principales: el **Estudiante**, quien sube sus certificados, demuestra sus habilidades a través de las evaluaciones generadas por la plataforma y la usa con el plan gratuito o con una suscripción mensual que amplía sus límites; y el **Verificador** (un perfil vinculado a un Estudiante que completó en su propia ruta el nodo de la habilidad que revisa), quien revisa los casos que la IA no puede resolver con suficiente confianza y, como Verificador senior, supervisa la calidad e integridad del proceso de verificación, resolviendo disputas y consultando métricas agregadas del ecosistema. Por indicación del docente para este curso, cada actor se vincula a una aplicación: el Estudiante interactúa con el sistema a través del Landing Page y de la **aplicación móvil nativa (Android)**, y el Verificador, a través de la **aplicación cross-platform (Flutter)**.
+El sistema es utilizado por dos actores principales: el **Estudiante**, quien sube sus certificados, demuestra sus habilidades a través de las evaluaciones generadas por la plataforma y la usa con el plan gratuito o con una suscripción mensual que amplía sus límites; y el **Verificador** (un perfil vinculado a un Estudiante que completó su ruta y aprobó la demostración final, o a un Verificador fundador registrado por Innovify), quien revisa los casos que la IA no puede resolver con suficiente confianza y, como Verificador senior, supervisa la calidad e integridad del proceso de verificación, resolviendo disputas y consultando métricas agregadas del ecosistema. Por indicación del docente para este curso, cada actor se vincula a una aplicación: el Estudiante interactúa con el sistema a través del Landing Page y de la **aplicación móvil nativa (Android)**, y el Verificador, a través de la **aplicación cross-platform (Flutter)**.
 
-A nivel de sistemas externos, SkillSwap se integra con: **ML Kit** (Firebase), utilizado on-device para la extracción de datos de los certificados subidos por el Estudiante (institución, curso, fecha) — esta es la tecnología que satisface el requisito de aprendizaje autónomo del curso; **Google Play Billing (vía RevenueCat)**, utilizado para el cobro recurrente de la suscripción mensual: Google Play procesa el pago y RevenueCat valida la compra y notifica sus cambios de estado al backend; la **Gemini API**, servicio de IA generativa que interpreta la meta del Estudiante seleccionando habilidades solo del catálogo interno (con coincidencia por palabras clave como respaldo si no responde) y genera las preguntas de las evaluaciones; **Cloudinary**, servicio de almacenamiento en la nube para los archivos de los certificados; **Brevo (Email API)**, con el que el backend envía el correo con el enlace de verificación del correo institucional `.edu.pe`; y **Firebase Cloud Messaging**, con el que el backend envía notificaciones push al dispositivo del Estudiante cuando su certificado queda verificado o rechazado.
+A nivel de sistemas externos, SkillSwap se integra con: **ML Kit** (Firebase), utilizado on-device para la extracción de datos de los certificados subidos por el Estudiante (institución, curso, fecha) — esta es la tecnología que satisface el requisito de aprendizaje autónomo del curso; **RevenueCat (Google Play Billing)**, previsto para el cobro recurrente de la suscripción mensual: el backend ya integra la verificación de la compra con RevenueCat y el webhook que recibe sus cambios de estado, pero hoy el cobro está simulado porque el servidor no tiene una clave de producción de RevenueCat (4.1.4); la **Gemini API**, servicio de IA generativa que interpreta la meta del Estudiante seleccionando habilidades solo del catálogo interno (con coincidencia por palabras clave como respaldo si no responde) y genera las preguntas de las evaluaciones; **Cloudinary**, servicio de almacenamiento en la nube para los archivos de los certificados; **Brevo (Email API)**, con el que el backend envía el correo con el enlace de verificación del correo institucional `.edu.pe`; y **Firebase Cloud Messaging**, con el que el backend envía notificaciones push a las dos aplicaciones: al Estudiante, por ejemplo cuando su certificado queda verificado o rechazado, y al Verificador, cuando se le asigna un caso, una disputa o un certificado sospechoso.
 
 **Figura 72**
 
 *C4 Model: Context Diagram*
 
 <p align="center">
-  <img src="images-doc/SkillSwapSystemContext.svg" alt="System Context Diagram - Mobile" width="800">
+  <img src="images-doc/SkillSwapSystemContext.png" alt="System Context Diagram - Mobile" width="900">
 </p>
 
-*Nota.* Diagrama de contexto que muestra el sistema SkillSwap en el centro y sus interacciones directas con los dos actores principales (Estudiante, Verificador) a través de la aplicación móvil nativa, la aplicación cross-platform y el Landing Page, así como con los sistemas externos de terceros (ML Kit, Google Play Billing vía RevenueCat, Gemini API, Cloudinary, Brevo y Firebase Cloud Messaging). Elaboración propia.
+*Nota.* Diagrama de contexto que muestra el sistema SkillSwap en el centro y sus interacciones directas con los dos actores principales (Estudiante, Verificador) a través de la aplicación móvil nativa, la aplicación cross-platform y el Landing Page, así como con los sistemas externos de terceros (ML Kit, RevenueCat con Google Play Billing, Gemini API, Cloudinary, Brevo y Firebase Cloud Messaging). La relación con RevenueCat, en naranja, es una integración preparada con el cobro simulado. Elaborado con Structurizr DSL (`DB&C4/structurizr/workspace.dsl`). Elaboración propia.
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams
 
@@ -2793,6 +2854,7 @@ Los contenedores identificados son los siguientes:
 - **Cross-Platform Application (Flutter):** Aplicación móvil del Verificador (incluidas las funciones del Verificador senior), dirigida a Android y desarrollada en Flutter con Dart, que consume igualmente los Web Services RESTful expuestos por el backend.
 - **API / RESTful Web Services:** Backend desarrollado bajo arquitectura RESTful en Java 21 con Spring Boot (Spring Web MVC, Spring Data JPA/Hibernate y Spring Security con JWT), actuando como Published Language único para los dos clientes móviles (Android Native App y Flutter App); el Landing Page es informativo y no consume la API. Este contenedor expone los endpoints del dominio y orquesta la lógica de negocio de los ocho Bounded Contexts (Identity & Access, Credential Verification, Learning Path Engine, Assessment & Peer Review, Reputation, Recognition & Incentives, Subscription & Billing y Moderation & Disputes); el detalle interno de cada Bounded Context se desarrolla en su propio Component Diagram (ver 2.6.x.5).
 - **Database:** Repositorio central de persistencia (instancia única de PostgreSQL), donde cada Bounded Context mantiene sus propias tablas siguiendo los principios de Domain-Driven Design.
+- **Base de datos local (SQLite):** Base de datos en el dispositivo del Estudiante, administrada por la Aplicación Android Nativa con `SQLiteOpenHelper`, que guarda la ruta y sus nodos para consultarla sin conexión, los certificados registrados y las respuestas del quiz pendientes de reenvío. La Aplicación Flutter del Verificador no tiene base de datos local.
 
 Es importante resaltar que tanto la aplicación Android nativa como la aplicación Flutter cross-platform consumen el **mismo contrato de API RESTful** documentado con OpenAPI/Swagger, sin requerir endpoints adicionales ni lógica de backend duplicada, evidenciando así el desacoplamiento entre la capa de presentación y la capa de dominio/aplicación del sistema.
 
@@ -2801,19 +2863,19 @@ Es importante resaltar que tanto la aplicación Android nativa como la aplicaci�
 *C4 Model: Container Diagram*
 
 <p align="center">
-  <img src="images-doc/SkillSwapContainer.svg" alt="Container Diagram - Mobile" width="900">
+  <img src="images-doc/SkillSwapContainer.png" alt="Container Diagram - Mobile" width="900">
 </p>
 
-*Nota.* Diagrama de contenedores que muestra el Landing Page, la Aplicación Android Nativa, la Aplicación Cross-Platform (Flutter), el backend de API/RESTful Web Services y la Base de Datos, junto con sus interacciones y los sistemas externos ML Kit, Google Play Billing (vía RevenueCat), Gemini API, Cloudinary, Brevo (Email API) y Firebase Cloud Messaging, este último con las notificaciones push hacia las aplicaciones móviles. El Landing Page es informativo y no consume la API. En este diagrama, por indicación del docente para este curso, se diferencia al Estudiante (Landing Page y aplicación nativa) del Verificador (aplicación Flutter). Los ocho Bounded Contexts se detallan a nivel de Component Diagram, no en este nivel de contenedor. Elaboración propia.
+*Nota.* Diagrama de contenedores que muestra el Landing Page, la Aplicación Android Nativa, la Aplicación Cross-Platform (Flutter), el backend de API/RESTful Web Services, la Base de Datos PostgreSQL y la base de datos local SQLite de la aplicación del Estudiante, junto con sus interacciones y los sistemas externos ML Kit, RevenueCat (Google Play Billing), Gemini API, Cloudinary, Brevo (Email API) y Firebase Cloud Messaging, este último con las notificaciones push hacia las dos aplicaciones móviles. Solo la API se relaciona con RevenueCat (en naranja): la integración está preparada, pero hoy el cobro es simulado y la aplicación no usa un SDK de pagos. El Landing Page es informativo y no consume la API; en esta vista se omite la flecha del Verificador al Landing Page para no cruzar el diagrama, aunque el Landing Page enlaza la descarga de las dos aplicaciones. En este diagrama, por indicación del docente para este curso, se diferencia al Estudiante (Landing Page y aplicación nativa) del Verificador (aplicación Flutter). Los ocho Bounded Contexts se detallan a nivel de Component Diagram, no en este nivel de contenedor. Elaborado con Structurizr DSL (`DB&C4/structurizr/workspace.dsl`). Elaboración propia.
 
 
 #### 2.5.3.3. Software Architecture Deployment Diagrams
 
 El Deployment Diagram bajo el enfoque C4 Model muestra la distribución física de los contenedores de SkillSwap sobre la infraestructura de hardware y los entornos de ejecución, evidenciando cómo se despliega la solución en un ambiente real. El Landing Page, al ser un sitio web estático independiente de la aplicación móvil, no forma parte de este diagrama.
 
-- **Dispositivos móviles de usuario final:** El dispositivo Android del Estudiante (Android 10 o superior) aloja la Aplicación Android Nativa (Kotlin/Jetpack Compose, versión 1.3), distribuida como APK desde **GitHub Releases** y con **Firebase App Distribution**, y el del Verificador, la Aplicación Cross-Platform (Flutter, dirigida a Android, versión 1.0.1), que se instala como APK descargado desde **GitHub Releases**. En el dispositivo del Estudiante se ejecuta además **ML Kit**, de forma on-device, para la extracción de datos de los certificados, sin requerir una llamada a un servicio en la nube para dicho procesamiento, y una base de datos local SQLite conserva la ruta para consultarla sin conexión y las respuestas del quiz pendientes de reenvío; en ambos se usa la autenticación biométrica del sistema operativo (`BiometricPrompt` en la app nativa y `local_auth` en la app Flutter).
+- **Dispositivos móviles de usuario final:** El dispositivo Android del Estudiante (Android 10 o superior) aloja la Aplicación Android Nativa (Kotlin/Jetpack Compose; la versión 1.7 es la última publicada en **GitHub Releases**, el 4 de diciembre de 2026), distribuida como APK desde **GitHub Releases** y también con **Firebase App Distribution**, y el del Verificador, la Aplicación Cross-Platform (Flutter, dirigida a Android; la versión 1.2.1 es la última publicada en GitHub Releases, el 4 de diciembre de 2026), que se instala como APK descargado desde **GitHub Releases**. En el dispositivo del Estudiante se ejecuta además **ML Kit**, de forma on-device, para la extracción de datos de los certificados, sin requerir una llamada a un servicio en la nube para dicho procesamiento, y una base de datos local SQLite conserva la ruta para consultarla sin conexión y las respuestas del quiz pendientes de reenvío; en ambos se usa la autenticación biométrica del sistema operativo (`BiometricPrompt` en la app nativa y `local_auth` en la app Flutter).
 - **Servidor en la nube (AWS):** una instancia **Amazon EC2** `t3.small` (Ubuntu Server 24.04 LTS, región `us-east-1`, con IP elástica) ejecuta con **Docker Compose** tres contenedores definidos en el `docker-compose.yml` del backend: `caddy` (Caddy 2), único punto de entrada por los puertos 80 y 443, que publica el dominio `skillswap-innovify.duckdns.org` con HTTPS automático y reenvía las peticiones a la API; `app`, con el backend de Web Services RESTful (Java 21 / Spring Boot sobre la imagen `eclipse-temurin:21-jre`), donde se ejecuta la lógica de negocio de los ocho Bounded Contexts en un único servicio y se exponen los endpoints documentados con OpenAPI/Swagger, consumidos indistintamente por las dos aplicaciones móviles; y `db`, con una única instancia de **PostgreSQL 16** compartida por los ocho Bounded Contexts, sin puertos publicados, a la que solo accede la API por la red interna de Docker. El dominio se resuelve con **DuckDNS**. El Landing Page es informativo y no consume la API.
-- **Servicios externos en la nube:** Servicio de almacenamiento (Cloudinary) para los archivos de los certificados, **Brevo (Email API)** para el envío del correo de verificación del correo institucional, **Firebase Cloud Messaging** para las notificaciones push al dispositivo del Estudiante, la **Gemini API** para interpretar la meta del Estudiante sobre el catálogo interno de habilidades, generar las preguntas de los quizzes y evaluar de forma preliminar los miniproyectos, y **Google Play Billing (vía RevenueCat)** para el cobro recurrente de la suscripción mensual: el backend verifica la compra con RevenueCat y recibe sus cambios mediante un webhook. Esta última integración está preparada, pero el cobro está simulado mientras el servidor no tenga una clave de producción de RevenueCat (4.1.4), y la aplicación solicita el plan al backend sin un SDK de pagos.
+- **Servicios externos en la nube:** Servicio de almacenamiento (Cloudinary) para los archivos de los certificados, **Brevo (Email API)** para el envío del correo de verificación del correo institucional, **Firebase Cloud Messaging** para las notificaciones push a los dispositivos del Estudiante y del Verificador, la **Gemini API** para interpretar la meta del Estudiante sobre el catálogo interno de habilidades, generar las preguntas de los quizzes y evaluar de forma preliminar los miniproyectos, y **RevenueCat (Google Play Billing)** para el cobro recurrente de la suscripción mensual: el backend verifica la compra con RevenueCat y recibe sus cambios mediante un webhook. Esta última integración está preparada, pero el cobro está simulado mientras el servidor no tenga una clave de producción de RevenueCat (4.1.4), y la aplicación solicita el plan al backend sin un SDK de pagos.
 
 Las aplicaciones se comunican con el servidor mediante HTTPS (el certificado lo obtiene y renueva Caddy), y el backend usa HTTPS con cada servicio externo; dentro del servidor, Caddy, la API y PostgreSQL se comunican por la red interna de Docker Compose.
 
@@ -2822,10 +2884,10 @@ Las aplicaciones se comunican con el servidor mediante HTTPS (el certificado lo 
 *C4 Model: Deployment Diagram*
 
 <p align="center">
-  <img src="images-doc/SkillSwapDeployment.svg" alt="Deployment Diagram - Mobile" width="900">
+  <img src="images-doc/SkillSwapDeployment.png" alt="Deployment Diagram - Mobile" width="900">
 </p>
 
-*Nota.* Diagrama de despliegue que muestra la distribución física de la solución desde el 31 de octubre de 2026: el dispositivo Android del Estudiante, con la aplicación nativa v1.3 (distribuida con GitHub Releases y Firebase App Distribution), ML Kit on-device y la base de datos local SQLite; el dispositivo Android del Verificador, con la aplicación Flutter v1.0.1 instalada como APK desde GitHub Releases; la instancia EC2 `t3.small` de AWS con Docker Compose y sus contenedores Caddy (HTTPS en `skillswap-innovify.duckdns.org`), API Spring Boot y PostgreSQL 16; y los servicios externos DuckDNS, GitHub Releases, Firebase App Distribution, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat). Las líneas discontinuas marcan la integración con RevenueCat, cuyo cobro está simulado. El despliegue anterior en Render, usado en el Sprint 1, se describe en 4.2.1.8. Elaborado en PlantUML. Elaboración propia.
+*Nota.* Diagrama de despliegue que muestra la distribución física de la solución desde el 31 de octubre de 2026: el dispositivo Android del Estudiante, con la aplicación nativa (versión 1.7 en GitHub Releases; también se distribuye con Firebase App Distribution), ML Kit on-device y la base de datos local SQLite; el dispositivo Android del Verificador, con la aplicación Flutter (versión 1.2.1) instalada como APK desde GitHub Releases; la instancia EC2 `t3.small` de AWS con Docker Compose y sus contenedores Caddy (HTTPS en `skillswap-innovify.duckdns.org`), API Spring Boot y PostgreSQL 16; y los servicios externos DuckDNS, que apunta el dominio a la IP elástica, GitHub Releases, Firebase App Distribution, Firebase Cloud Messaging (push a los dos dispositivos), Cloudinary, Brevo (Email API), Gemini API y RevenueCat (Google Play Billing). La relación con RevenueCat, en naranja, marca la integración preparada con el cobro simulado. El despliegue anterior en Render, usado en el Sprint 1, se describe en 4.2.1.8. Elaborado con Structurizr DSL (`DB&C4/structurizr/workspace.dsl`). Elaboración propia.
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
@@ -3063,7 +3125,7 @@ Estos componentes aseguran que la lógica de negocio de Identity & Access se eje
 *C4 Model: Component Diagram del Bounded Context Identity & Access*
 
 <p align="center">
-  <img src="images-doc/IdentityComponent.svg" alt="Component Diagram - Identity & Access" width="1000">
+  <img src="images-doc/SkillSwapComponentIdentityAccess.png" alt="Component Diagram - Identity & Access" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre `AuthenticationController` y `UsersController`, los Command/Query Services, `EmailVerificationIssuer` y los puertos `EmailSender` (Brevo) y `PushNotificationSender` (Firebase Cloud Messaging), evidenciando las relaciones con los demás Bounded Contexts: el evento `UserRegistered`, con el que Recognition & Incentives crea la billetera inicial; la consulta del catálogo de habilidades de Learning Path Engine para normalizar los intereses, y las fachadas `IamContextFacade` y `UserNotificationsContextFacade`, que Credential Verification usa para comparar el titular del certificado y notificar su resultado. La biometría se valida en el dispositivo. Elaboración propia.
@@ -3106,7 +3168,7 @@ El modelado de base de datos de Identity & Access pertenece a la tabla `users`, 
 
 #### 2.6.2.1. Domain Layer
 
-La capa de dominio de Credential Verification encapsula la lógica de negocio para el registro, extracción de datos y evaluación de riesgo de los certificados subidos por el Estudiante, manteniendo el modelo desacoplado de la tecnología concreta de OCR y de los mecanismos de verificación externos de cada emisor.
+La capa de dominio de Credential Verification encapsula la lógica de negocio para el registro, extracción de datos y evaluación de riesgo de los certificados subidos por el Estudiante, manteniendo el modelo desacoplado de la tecnología concreta de OCR y de los mecanismos de verificación externos de cada emisor. En el diseño final, cada certificado se trata según su nivel de riesgo: el de riesgo bajo se acepta automáticamente, el de riesgo medio lo revisa un Verificador común de la habilidad como un caso de tipo certificado y el de riesgo alto lo revisa un Verificador senior por posible fraude.
 
 **1. Aggregate Root: Certificate**
 
@@ -3141,7 +3203,9 @@ Métodos
 
 - `Certificate(ownerId, fileHash, storageReference)` (Constructor): Registra el documento subido con estado inicial `PENDING`, antes de que se ejecute la extracción OCR.
 - `applyExtractedData(holderName, institutionName, courseName, issueDate, durationHours, certificateNumber, verificationCode, verificationUrl, qrPayload, ocrText)`: Completa el agregado con los datos obtenidos por el servicio de extracción, una vez procesado el documento.
-- `assessRisk(RiskAssessment riskAssessment)`: Asigna el resultado de la evaluación de riesgo y transiciona el estado del certificado: a `SUSPICIOUS` si el nivel es `HIGH_RISK`, o a `UNVERIFIED` si es `LOW_RISK` o `REVIEW` (a la espera de que el nivel `REVIEW` sea tratado manualmente en una futura iteración).
+- `assessRisk(RiskAssessment riskAssessment)`: Asigna el resultado de la evaluación de riesgo y transiciona el estado del certificado: a `VERIFIED` si el nivel es `LOW_RISK` (se acepta automáticamente), a `UNVERIFIED` si es `REVIEW` (riesgo medio, hasta que el Estudiante lo vincula a un nodo) o a `SUSPICIOUS` si es `HIGH_RISK`.
+- `startReview()`: Transiciona a `UNDER_REVIEW` un certificado `UNVERIFIED` de riesgo medio cuando el Estudiante lo vincula a un nodo y se abre el caso de tipo `CERTIFICATE` que revisa un Verificador común; la aplicación lo muestra «En revisión» mientras el caso está abierto.
+- `resolveReview(boolean approved, String resolutionNotes)`: Aplica la decisión del Verificador común que resolvió el caso de tipo `CERTIFICATE`: transiciona el certificado `UNDER_REVIEW` a `VERIFIED` o `REJECTED`, con el método `MANUAL`, y registra `verifiedAt`.
 - `flagHolderNameMismatch()`: Marca que el titular leído en el certificado no coincide con el nombre completo registrado del estudiante; solo aplica a un certificado `PENDING` con titular.
 - `resolveDispute(boolean isAuthentic)`: Aplica la decisión del Verificador senior tras la escalación a Moderation & Disputes, transicionando el certificado a `VERIFIED` o `REJECTED` y registrando `verifiedAt`.
 
@@ -3154,7 +3218,7 @@ Atributos
 | Atributo | Tipo | Descripción |
 |---|---|---|
 | score | int | Puntaje acumulado según las reglas de riesgo aplicadas. |
-| level | enum | Nivel derivado del score: `LOW_RISK` (0–19), `REVIEW` (20–49), `HIGH_RISK` (50+). |
+| level | enum | Nivel derivado del score: `LOW_RISK` (0–19, riesgo bajo), `REVIEW` (20–49, riesgo medio), `HIGH_RISK` (50+, riesgo alto). |
 
 Métodos
 
@@ -3168,7 +3232,7 @@ Atributos
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
-| value | enum | `PENDING`, `UNVERIFIED`, `SUSPICIOUS`, `VERIFIED`, `REJECTED`. |
+| value | enum | `PENDING`, `UNVERIFIED`, `UNDER_REVIEW`, `SUSPICIOUS`, `VERIFIED`, `REJECTED`. |
 
 **4. Value Object: VerificationMethod**
 
@@ -3302,10 +3366,10 @@ Estos componentes aseguran que la lógica de negocio de Credential Verification 
 *C4 Model: Component Diagram del Bounded Context Credential Verification*
 
 <p align="center">
-  <img src="images-doc/CredentialVerificationComponent.svg" alt="Component Diagram - Credential Verification" width="1000">
+  <img src="images-doc/SkillSwapComponentCredentialVerification.png" alt="Component Diagram - Credential Verification" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre el Controller, el Command/Query Service y los adaptadores de Persistencia, extracción OCR (ML Kit on-device) y almacenamiento de archivos (Cloudinary), evidenciando la escalación de certificados en estado SUSPICIOUS hacia Moderation & Disputes y la solicitud entrante de certificados verificados desde Learning Path Engine. Elaboración propia.
+*Nota.* Se detalla la segregación entre el Controller, el Command/Query Service, los servicios de dominio que puntúan el riesgo y los adaptadores de Persistencia y almacenamiento de archivos (Cloudinary); el OCR corre en el dispositivo con ML Kit y llega como campos del formulario. Se evidencia el enrutamiento del certificado por riesgo, la escalación de certificados en estado SUSPICIOUS hacia Moderation & Disputes y la solicitud entrante de certificados verificados desde Learning Path Engine. Elaboración propia.
 
 #### 2.6.2.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3370,7 +3434,7 @@ Métodos
 - `recalculate(SkillGap updatedGap)`: Regenera la secuencia de nodos pendientes cuando el estudiante certifica una nueva habilidad (por ejemplo, al aprobar un `Certificate` en Credential Verification), sin alterar los nodos ya completados.
 - `completeNode(int nodeId)`: Marca un `PathNode` como `completed` y, si era el último nodo pendiente, transiciona la ruta completa a `completed`.
 - `recognizeCertifiedSkill(String skillTag, int certificateId)`: Completa el nodo pendiente de esa habilidad con un certificado validado por un Verificador, lo vincula al certificado y desbloquea los nodos siguientes, sin alterar los nodos ya completados.
-- `associateCertificate(int nodeId, int certificateId)`: Vincula a un nodo pendiente un certificado cuyo contenido corresponde a su habilidad, como evidencia que habilita su evaluación práctica.
+- `associateCertificate(int nodeId, int certificateId)`: Vincula a un nodo pendiente un certificado cuyo contenido corresponde a su habilidad (afinidad de 0.7 o más). Si el certificado es de riesgo bajo y quedó verificado, el nodo se completa; si es de riesgo medio, se abre en Assessment & Peer Review un caso de tipo certificado, y el nodo se completa cuando un Verificador lo aprueba.
 - `pause()`: Transiciona la ruta de `active` a `paused`, conservando el estado de sus nodos; se usa cuando el Estudiante vuelve al plan gratuito con más rutas activas de las que permite ese plan, o cuando pausa su ruta activa para reactivar otra.
 - `resume()`: Transiciona la ruta de `paused` a `active`, siempre que el plan del Estudiante admita otra ruta activa.
 
@@ -3510,7 +3574,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | PathNodeResource | DTO de salida que representa un nodo individual de la ruta. |
 | AssessmentBlueprintResource | DTO de salida que representa las preguntas generadas para un nodo, sin exponer `correctAnswer`. |
 | LinkCertificateResource | DTO de entrada con el `certificateId` que el estudiante asocia a un nodo. |
-| CertificateLinkResource | DTO de salida con la afinidad calculada, el umbral y si la evaluación del nodo quedó habilitada. |
+| CertificateLinkResource | DTO de salida con la afinidad calculada, el umbral, si el nodo quedó completado y, para un certificado de riesgo medio, el caso de verificación abierto. |
 | AdvancedPathUnlockResource | DTO de salida que representa un desbloqueo de ruta avanzada y si está disponible. |
 
 **Controllers**
@@ -3523,7 +3587,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | LearningPathsController | PATCH | `/api/v1/learning-paths/{pathId}/pause` | Pausa una ruta activa del estudiante, que conserva su progreso. `409 PathNotActive` si la ruta no está activa. |
 | LearningPathsController | PATCH | `/api/v1/learning-paths/{pathId}/resume` | Reactiva una ruta pausada si el plan admite otra ruta activa; en el plan gratuito, primero debe pausarse la ruta activa. `409 PathNotPaused` o `409 PlanLimitReached`. |
 | AssessmentBlueprintsController | POST | `/api/v1/path-nodes/{nodeId}/assessment-blueprint` | Solicita la generación de la evaluación correspondiente a un nodo `available`. |
-| PathNodeCertificatesController | POST | `/api/v1/path-nodes/{nodeId}/certificate` (LinkCertificateResource) | Compara el contenido del certificado verificado (curso y texto OCR) con la habilidad del nodo: con una afinidad de al menos 0,7 lo vincula y habilita la evaluación práctica; por debajo del umbral responde `422 CertificateSkillMismatch` con los nodos pendientes que el certificado sí cubre. |
+| PathNodeCertificatesController | POST | `/api/v1/path-nodes/{nodeId}/certificate` (LinkCertificateResource) | Compara el contenido del certificado (curso y texto OCR) con la habilidad del nodo: con una afinidad de al menos 0,7 lo vincula y, según su riesgo, completa el nodo (riesgo bajo) o abre un caso de tipo `Certificate` que revisa un Verificador común (riesgo medio, sin consumir un escalamiento); la respuesta incluye `certificateStatus` (`Verified`, `UnderReview` o `Unverified`) y `verificationCaseId` (nulo si no se abrió un caso). Por debajo del umbral responde `422 CertificateSkillMismatch` con los nodos pendientes que el certificado sí cubre; `409 CertificateUnderReview` si el certificado ya está en revisión y `409 NodeHasOpenCase` si el nodo ya tiene un caso abierto. Un certificado registrado como `Unverified` antes de estas reglas recalcula su riesgo con los datos actuales al vincularse, y sigue las mismas reglas que uno nuevo: queda verificado, abre un caso o pasa a sospechoso (`409 CertificateNotVerified`). |
 | AdvancedPathUnlocksController | GET | `/api/v1/advanced-path-unlocks` | Lista los desbloqueos de ruta avanzada del estudiante autenticado, indicando cuáles están disponibles. |
 
 **Transformers / Assemblers**
@@ -3548,7 +3612,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Learning Path Eng
 | RecognizeValidatedCertificateEventHandler | Procesa la actualización de la ruta tras un certificado validado. | Reacciona al evento `CertificateVerified` de Credential Verification y completa, en las rutas no completadas del estudiante, los nodos pendientes cuya habilidad cubre el certificado, desbloqueando los siguientes y conservando los nodos ya completados. |
 | LinkCertificateToNodeCommandHandler | Procesa la asociación de un certificado a un nodo. | Obtiene el contenido del certificado mediante `CredentialContextFacade`, calcula su afinidad con la habilidad del nodo mediante el puerto `CertificateSkillAffinityScorer` y lo vincula si alcanza el umbral, o sugiere los nodos que sí cubre. |
 | GrantAdvancedPathUnlockEventHandler | Otorga el desbloqueo de ruta avanzada. | Reacciona al evento `AdvancedPathUnlockRedeemed` de Recognition & Incentives y crea un `AdvancedPathUnlock` por canje, de forma idempotente. |
-| GenerateAssessmentBlueprintCommandHandler | Procesa la solicitud de evaluación para un nodo. | Invoca `QuestionGenerationService` con el `skillTag` del nodo y las preguntas de los intentos anteriores como exclusiones, instancia `AssessmentBlueprint` y lo persiste, dejándolo disponible para que Assessment & Peer Review lo consuma. Si la variable `LEARNING_PATH_ASSESSMENT_REQUIRE_LINKED_CERTIFICATE` está activa, exige un certificado vinculado al nodo (`409 CertificateRequired`). |
+| GenerateAssessmentBlueprintCommandHandler | Procesa la solicitud de evaluación para un nodo. | Invoca `QuestionGenerationService` con el `skillTag` del nodo y las preguntas de los intentos anteriores como exclusiones, instancia `AssessmentBlueprint` y lo persiste, dejándolo disponible para que Assessment & Peer Review lo consuma. Si la variable `LEARNING_PATH_ASSESSMENT_REQUIRE_LINKED_CERTIFICATE` está activa, exige un certificado vinculado al nodo (`409 CertificateRequired`). Tras un quiz reprobado, rechaza la solicitud durante la espera del plan (24 horas en el plan gratuito y 4 horas en el mensual) con `409 QuizRetryNotYetAllowed` y `retryAt`. |
 | GetLearningPathQueryHandler | Recupera la ruta activa de un estudiante. | Consulta `LearningPathRepository.findByStudentId()`. |
 | LearningPathCommandService.handle(PauseLearningPathCommand / ResumeLearningPathCommand) | Procesa la pausa y la reanudación de una ruta. | Valida que el estudiante sea el dueño y el estado de la ruta; al reanudar, consulta los límites del plan vigente y responde `PlanLimitReached` si el estudiante ya tiene el máximo de rutas activas. |
 | EnforcePlanLimitsEventHandler | Reacciona al evento `SubscriptionExpired` de Subscription & Billing. | En una transacción propia, envía `EnforcePlanLimitsCommand`: mantiene activa la ruta con el `lastProgressAt` más reciente y pausa las demás rutas activas, sin eliminar nada; las rutas avanzadas nunca se pausan. |
@@ -3597,10 +3661,10 @@ En ambos adaptadores de `SkillTaxonomyMatcher`, el catálogo de habilidades es l
 *C4 Model: Component Diagram del Bounded Context Learning Path Engine*
 
 <p align="center">
-  <img src="images-doc/LearningPathEngineComponent.svg" alt="Component Diagram - Learning Path Engine" width="1000">
+  <img src="images-doc/SkillSwapComponentLearningPathEngine.png" alt="Component Diagram - Learning Path Engine" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `LearningPath` y `AssessmentBlueprint`, el Command/Query Service, el componente interno `SkillTaxonomy Matcher` (representado como un único componente; corresponde al puerto `SkillTaxonomyMatcher` descrito en 2.6.3.4, que solo selecciona habilidades del catálogo interno) y el adaptador de generación de preguntas `GeminiQuestionGenerator` hacia la Gemini API, evidenciando la solicitud de certificados verificados hacia Credential Verification, la notificación entrante de certificados verificados desde ese mismo Bounded Context, y las solicitudes entrantes de Assessment & Peer Review (blueprint del nodo y notificación de nodo demostrado), la consulta de los límites de rutas del plan a `SubscriptionContextFacade` y `EnforcePlanLimitsEventHandler`, que pausa las rutas activas adicionales al recibir `SubscriptionExpired`. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `LearningPath` y `AssessmentBlueprint`, el Command/Query Service, los adaptadores hacia la Gemini API (interpretación de la meta con el puerto `SkillTaxonomyMatcher` descrito en 2.6.3.4, que solo selecciona habilidades del catálogo interno, y generación de preguntas y miniproyectos) y los adaptadores por palabras clave que los respaldan, evidenciando la solicitud de certificados verificados hacia Credential Verification, la notificación entrante de certificados verificados desde ese mismo Bounded Context, y las solicitudes entrantes de Assessment & Peer Review (blueprint del nodo y notificación de nodo demostrado), la consulta de los límites de rutas del plan a `SubscriptionContextFacade` y `EnforcePlanLimitsEventHandler`, que pausa las rutas activas adicionales al recibir `SubscriptionExpired`. Elaboración propia.
 
 #### 2.6.3.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3638,7 +3702,7 @@ El modelado de base de datos de Learning Path Engine pertenece a las tablas `lea
 
 #### 2.6.4.1. Domain Layer
 
-La capa de dominio de Assessment & Peer Review concentra las reglas de negocio de la ejecución de la evaluación generada por la IA, y la asignación y resolución de un Verificador cuando dicha evaluación no es aprobada, sin depender de ninguna sesión de comunicación en tiempo real entre los participantes. En esta versión, un Estudiante se habilita como Verificador de una habilidad al completar el nodo correspondiente de su ruta, y cada intento no aprobado abre un caso de verificación mientras el Estudiante tenga escalamientos disponibles en el mes según su plan; no existe un examen de ingreso ni un límite de intentos por nodo.
+La capa de dominio de Assessment & Peer Review concentra las reglas de negocio de la ejecución de la evaluación generada por la IA, y la asignación y resolución de un Verificador cuando dicha evaluación no es aprobada, sin depender de ninguna sesión de comunicación en tiempo real entre los participantes. En el diseño final, un Estudiante se habilita como Verificador al completar toda su ruta y aprobar la demostración final con 70 o más, con lo que queda habilitado en todas las habilidades de esa ruta; completar un nodo o aprobar un quiz no habilita, y no existe un examen de ingreso. Los Verificadores fundadores los registra Innovify una sola vez, directamente en la base de datos. Cada intento no aprobado abre un caso de verificación mientras el Estudiante tenga escalamientos disponibles en el mes según su plan; los intentos de quiz no tienen límite, pero tras reprobar el Estudiante espera 24 horas (plan gratuito) o 4 horas (plan mensual) antes del siguiente intento en ese nodo. Un certificado de riesgo medio vinculado a un nodo también abre un caso, de tipo certificado, que no consume un escalamiento.
 
 **1. Aggregate Root: AssessmentAttempt**
 
@@ -3658,7 +3722,7 @@ Atributos
 
 Métodos
 
-- `AssessmentAttempt(blueprintId, studentId, selectedAnswers, blueprintQuestions)` (Constructor): Calcula el `score` comparando `selectedAnswers` contra `correctAnswer` de cada pregunta del blueprint, y determina `passed` cuando el puntaje alcanza 4 de 5 (umbral fijo del dominio, sin configuración por habilidad).
+- `AssessmentAttempt(blueprintId, studentId, selectedAnswers, blueprintQuestions)` (Constructor): Calcula el `score` comparando `selectedAnswers` contra `correctAnswer` de cada pregunta del blueprint, y determina `passed` cuando el puntaje alcanza 4 de 5 (umbral fijo del dominio, sin configuración por habilidad). Antes de registrarlo, se exige que haya pasado la espera desde el último intento reprobado en ese nodo (24 horas en el plan gratuito y 4 horas en el plan mensual); si no, el intento se rechaza con `409 QuizRetryNotYetAllowed` y `retryAt`.
 
 **2. Value Object: Score**
 
@@ -3671,7 +3735,7 @@ Atributos
 
 **3. Aggregate Root: VerifierProfile**
 
-Descripción: El agregado `VerifierProfile` representa la elegibilidad de un usuario `Student` (que ya completó el nodo correspondiente de su propia ruta) para revisar casos de otros estudiantes en esa misma habilidad.
+Descripción: El agregado `VerifierProfile` representa la elegibilidad de un usuario `Student` para revisar casos de otros estudiantes en las habilidades de su perfil. Se crea al aprobarse la demostración final de su ruta, con todas las habilidades de esa ruta, o, para los Verificadores fundadores, una sola vez directamente en la base de datos.
 
 Atributos
 
@@ -3681,15 +3745,16 @@ Atributos
 | verifierUserId | int | Referencia al usuario `Student` (Identity & Access) que posee este perfil. Único. |
 | skillTags | List\<String\> | Habilidades que el Verificador está habilitado para revisar, en el orden en que las fue habilitando. |
 | available | boolean | Indica si el Verificador puede recibir nuevos casos asignados. |
-| verified | boolean | Indica si el perfil se mantiene habilitado. Un perfil revocado (`false`) no puede reactivarse habilitando una nueva habilidad. |
+| verified | boolean | Indica si el perfil se mantiene habilitado. Un perfil revocado (`false`) no se modifica al aprobarse otra demostración final. |
+| founder | boolean | Indica si es un Verificador fundador, registrado por Innovify al lanzar la plataforma (falso por defecto). Un fundador es senior mientras mantenga una confiabilidad de 90 o más. |
 | rating | double | Confiabilidad del Verificador (0 a 100), escrita exclusivamente por Reputation vía facade. |
 | reviewCount | int | Cantidad de casos resueltos, incrementado por este mismo Bounded Context al resolver un caso. |
 | createdAt | timestamp | Fecha de creación del perfil. |
 
 Métodos
 
-- `VerifierProfile(verifierUserId, skillTag)` (Constructor): Crea el perfil en estado `available` y `verified`, exigiendo que el estudiante tenga ese nodo de habilidad ya `COMPLETED` en su ruta.
-- `AddSkill(String skillTag)`: Agrega una nueva habilidad habilitada para revisar, cuando el estudiante certifica un nodo adicional. Si el perfil no existe aún, esta operación lo crea (primera llamada → `201`; llamadas siguientes → `200`).
+- `VerifierProfile(verifierUserId, skillTag)` (Constructor): Crea el perfil en estado `available` y `verified` cuando se aprueba la demostración final de la ruta del estudiante; no existe un endpoint para que el estudiante lo cree.
+- `AddSkill(String skillTag)`: Agrega una habilidad habilitada para revisar. Al aprobarse una demostración final, se agregan todas las habilidades de la ruta que el perfil aún no tenía; un perfil revocado se deja como está.
 - `SetAvailability(boolean available)`: Actualiza si el Verificador puede recibir nuevos casos.
 - `IncrementReviewCount()`: Incrementa el conteo de casos resueltos. Lo invoca este mismo Bounded Context al resolver un `VerificationCase`.
 - `UpdateRating(double rating)`: Sincroniza la confiabilidad calculada por Reputation, vía `VerifierProfileContextFacade`.
@@ -3697,7 +3762,7 @@ Métodos
 
 **4. Aggregate Root: VerificationCase**
 
-Descripción: El agregado `VerificationCase` representa el caso abierto cuando un `AssessmentAttempt` no alcanza el umbral de aprobación, gobernando su asignación a un Verificador disponible y la resolución con rúbrica estructurada.
+Descripción: El agregado `VerificationCase` representa el caso abierto cuando un `AssessmentAttempt` no alcanza el umbral de aprobación o cuando el Estudiante vincula a un nodo un certificado de riesgo medio, gobernando su asignación a un Verificador disponible y su resolución. La rúbrica de 4 niveles por criterio es una guía: la aplicación sugiere aprobar si ningún criterio quedó en Insuficiente, pero decide el Verificador.
 
 Atributos
 
@@ -3709,11 +3774,13 @@ Atributos
 | verifierUserId | int (nullable) | Verificador asignado, nulo hasta la asignación o si no hay candidatos disponibles. |
 | pathNodeId | int | Nodo de la ruta (Learning Path Engine) al que corresponde el caso. |
 | skillTag | string | Habilidad en evaluación. |
-| caseType | enum | Tipo de caso, según la evaluación del nodo que lo originó: `QUIZ` o `MINI_PROJECT`. Determina cuántos SkillCredits recibe el Verificador al resolverlo (25 o 40). |
+| caseType | enum | Tipo de caso, según lo que lo originó: `QUIZ`, `MINI_PROJECT` o `CERTIFICATE` (certificado de riesgo medio, cuya evidencia es el archivo del certificado). Determina cuántos SkillCredits recibe el Verificador al resolverlo (25, 40 o 25). |
 | status | CaseStatus (VO) | Estado actual del caso. |
 | decision | ReviewDecision (VO, nullable) | Resultado de la revisión, nulo hasta resolverse. |
 | rubricNotes | string (nullable, 1-2000 caracteres) | Observaciones del Verificador al resolver el caso; obligatorias al resolver. |
-| evidenceUrl | string (nullable, máx. 500 caracteres) | URL externa aportada por el estudiante como evidencia (portafolio/proyecto). Una URL nueva reemplaza la anterior; no es una subida de archivo. |
+| evidenceUrl | string (nullable, máx. 500 caracteres) | URL externa aportada por el estudiante como evidencia (portafolio/proyecto). Una URL nueva reemplaza la anterior; no es una subida de archivo. En un caso `CERTIFICATE`, la evidencia que se muestra es un enlace firmado temporal (15 minutos) al archivo del certificado. |
+| certificateId | int (nullable) | Certificado en revisión en un caso `CERTIFICATE`; nulo en los demás casos. |
+| reportedAt | timestamp (nullable) | Momento en que el Estudiante reportó la decisión del caso; un caso se reporta una sola vez. El recurso lo expone como `reported` (booleano). |
 | openedAt | timestamp | Fecha de apertura del caso. |
 | assignedAt | timestamp (nullable) | Fecha en que se asignó un Verificador. |
 | resolvedAt | timestamp (nullable) | Fecha de resolución del caso. |
@@ -3724,10 +3791,12 @@ Atributos
 
 Métodos
 
-- `VerificationCase(attemptId, studentId, pathNodeId, skillTag, caseType, reviewDeadline)` (Constructor): Crea el caso en estado `PENDING`, inmediatamente después de un `AssessmentAttempt` fallido, y calcula `reviewDueAt` a partir del `ReviewDeadline` del plan. Solo se acepta un caso abierto por estudiante y nodo (`409 OpenCaseAlreadyExists` si ya existe uno sin resolver).
+- `VerificationCase(attemptId, studentId, pathNodeId, skillTag, caseType, reviewDeadline)` (Constructor): Crea el caso en estado `PENDING`, inmediatamente después de un `AssessmentAttempt` fallido o al vincular a un nodo un certificado de riesgo medio (este último no consume un escalamiento del mes), y calcula `reviewDueAt` a partir del `ReviewDeadline` del plan. Solo se acepta un caso abierto por estudiante y nodo (`409 OpenCaseAlreadyExists` si ya existe uno sin resolver).
+- `forCertificate(certificateId, studentId, pathNodeId, skillTag, reviewDeadline)`: Crea el caso de tipo `CERTIFICATE` de un certificado de riesgo medio vinculado a un nodo y guarda su `certificateId`. Este caso no se apela ni se reevalúa.
 - `assignVerifier(int verifierUserId)`: Asigna un Verificador disponible, transiciona el estado a `ASSIGNED` y registra `assignedAt`. Sin candidatos disponibles, el caso permanece `PENDING`.
 - `attachEvidence(String url)`: Registra o reemplaza la URL de evidencia aportada por el estudiante. Solo el estudiante dueño puede invocarlo, y solo mientras el caso siga abierto.
-- `resolve(ReviewDecision decision, String rubricNotes)`: Registra la decisión del Verificador asignado, transiciona el estado a `RESOLVED` y registra `resolvedAt`. Solo el Verificador asignado puede resolverlo.
+- `resolve(ReviewDecision decision, String rubricNotes)`: Registra la decisión del Verificador asignado, con notas obligatorias, transiciona el estado a `RESOLVED` y registra `resolvedAt`. Solo el Verificador asignado puede resolverlo. En un caso de tipo `CERTIFICATE`, aprobar marca el certificado como verificado y completa el nodo; rechazar lo marca como rechazado.
+- `markReported(Instant now)`: Registra `reportedAt` cuando el Estudiante dueño reporta la decisión; solo un caso `RESOLVED` y una sola vez. El reporte lo recibe Moderation & Disputes, que consulta y marca el caso mediante `VerificationCaseContextFacade` y abre una disputa `USER_REPORT` contra el Verificador que decidió (ver 2.6.7).
 - `isOverdue(Instant now)`: Indica si el caso asignado superó su `reviewDueAt` sin resolverse.
 - `recordMissedDeadline(Instant now)`: Registra el incumplimiento del plazo una sola vez por asignación.
 - `reassignAfterMissedDeadline(int newVerifierUserId, ReviewDeadline deadline, Instant now)`: Asigna el caso vencido a otro Verificador con el mismo plazo, contado desde la reasignación, e incrementa `reassignmentCount`.
@@ -3748,7 +3817,47 @@ Atributos
 |---|---|---|
 | value | enum | `APPROVED`, `REJECTED`. |
 
-**7. Aggregate Root: ReviewDeadlinePolicy**
+**7. Aggregate Root: FinalDemonstration**
+
+Descripción: El agregado `FinalDemonstration` representa la prueba integral y asíncrona que el Estudiante inicia al completar su ruta. Al iniciarla, el Estudiante ve el enunciado y empieza a correr el plazo de entrega: 3 días para el proyecto avanzado y 24 horas para el examen supervisado. No hay horarios ni sesiones en vivo: el Verificador asignado revisa el video cuando lo recibe.
+
+Atributos
+
+| Atributo | Tipo | Descripción |
+|---|---|---|
+| id | int | Identificador único de la demostración (autogenerado). |
+| studentId | int | Estudiante que inicia la demostración. |
+| learningPathId | int | Ruta completada que la demostración certifica. |
+| skillTag | string | Habilidad de la ruta en la que está habilitado el Verificador asignado. |
+| verifierUserId | int | Verificador asignado: el habilitado en alguna habilidad de la ruta, disponible y con menos carga; nunca el propio Estudiante. |
+| modality | DemonstrationModality (VO) | `AdvancedProject` (plazo de 3 días) o `SupervisedExam` (plazo de 24 horas). |
+| startedAt | timestamp | Momento en que el Estudiante presionó «Iniciar». |
+| dueAt | timestamp | Plazo de entrega del video: `startedAt` más el plazo de la modalidad. |
+| instructions | string | Enunciado fijo de la modalidad, construido a partir de las habilidades de la ruta, sin IA. |
+| status | DemonstrationStatus (VO) | Estado actual de la demostración. |
+| videoSubmittedAt | timestamp (nullable) | Momento en que el Estudiante subió el video (hasta 25 MB). |
+| score | int (nullable) | Puntaje de 0 a 100 que registra el Verificador; con 70 o más se aprueba. |
+| feedback | string (nullable, hasta 1000 caracteres) | Comentario del Verificador, obligatorio si rechaza. |
+| reviewedAt | timestamp (nullable) | Momento de la revisión. |
+
+Métodos
+
+- `FinalDemonstration(studentId, learningPathId, skillTag, verifierUserId, modality, startedAt, instructions)` (Constructor): Inicia la demostración en el momento en que el Estudiante presiona «Iniciar» y fija `dueAt` según la modalidad. Exige que la ruta esté completada y que el Verificador no sea el propio Estudiante.
+- `attachVideo(...)`: Registra el video solo mientras el momento actual no supere `dueAt`; después, el video se rechaza.
+- `expire(Instant now)`: Marca la demostración como vencida (`Expired`) cuando el plazo pasa sin video. El proceso periódico de 15 minutos o la consulta de la demostración la aplican; el Estudiante puede iniciar otra.
+- `cancel()`: Cancela la demostración mientras no se haya enviado el video.
+- `review(int score, String feedback)`: Registra el puntaje del Verificador asignado y la aprueba con 70 o más o la rechaza, con comentario obligatorio. Con la aprobación, `ReviewFinalDemonstrationCommandHandler` invoca en la misma transacción `VerifierEnablementService`, que habilita al Estudiante como Verificador en todas las habilidades de esa ruta; luego se publica `FinalDemonstrationReviewed`.
+
+**8. Value Objects: DemonstrationModality y DemonstrationStatus**
+
+Atributos
+
+| Atributo | Tipo | Descripción |
+|---|---|---|
+| DemonstrationModality.value | enum | `ADVANCED_PROJECT` (3 días), `SUPERVISED_EXAM` (24 horas). |
+| DemonstrationStatus.value | enum | `SCHEDULED` (iniciada y en espera del video), `VIDEO_SUBMITTED`, `APPROVED`, `REJECTED`, `CANCELLED`, `EXPIRED`. |
+
+**9. Aggregate Root: ReviewDeadlinePolicy**
 
 Descripción: Representa el plazo de revisión que un Verificador senior define para un plan y que se aplica a los casos abiertos desde ese momento. Sin una política definida, cada plan conserva su plazo por defecto.
 
@@ -3766,7 +3875,7 @@ Métodos
 - `ReviewDeadlinePolicy(plan, deadline, definedByUserId)` (Constructor) y `define(deadline, definedByUserId)`: Registran o actualizan el plazo del plan, validando que no supere el máximo permitido (`isValidFor`).
 - `defaultFor(String plan)`: Retorna el plazo por defecto del plan (48 horas o 5 días hábiles).
 
-**8. Domain Service: VerifierMatcher**
+**10. Domain Service: VerifierMatcher**
 
 Descripción: Encapsula el algoritmo de asignación de un Verificador disponible a un `VerificationCase`: el Estudiante no elige a su revisor, sino que el sistema lo asigna automáticamente.
 
@@ -3774,24 +3883,25 @@ Métodos
 
 - `findAvailableVerifier(String skillTag, int excludedStudentId, List<VerifierProfile> candidates)`: Filtra candidatos disponibles y verificados con el `skillTag` requerido, **excluyendo siempre al propio estudiante** que generó el caso (aunque tenga el perfil habilitado). Elige al candidato con **menos casos abiertos** en ese momento; en caso de empate, desempata por el `verifierUserId` menor (criterio determinístico). Retorna nulo si no hay candidatos, dejando el caso en `PENDING`.
 
-**9. Application Service: CaseAssignmentService**
+**11. Application Service: CaseAssignmentService**
 
 Descripción: Servicio interno de la Application Layer (`application/internal`) que orquesta la asignación inicial de un caso recién abierto, la reasignación de casos que quedaron `PENDING` sin Verificador disponible, activándose cuando un Verificador cambia su disponibilidad o habilita una nueva habilidad, y la reasignación de los casos vencidos al Verificador habilitado menos cargado, excluyendo al estudiante, al Verificador que incumplió y al que resolvió el caso antes de una apelación.
 
-**10. Domain Event: VerificationCaseDeadlineMissed**
+**12. Domain Events: VerificationCaseDeadlineMissed, FinalDemonstrationStarted y FinalDemonstrationReviewed**
 
-Descripción: Se publica una sola vez por asignación cuando el Verificador asignado no resuelve el caso dentro del plazo; Reputation lo consume para descontar 5 puntos de su confiabilidad.
+Descripción: `VerificationCaseDeadlineMissed` se publica una sola vez por asignación cuando el Verificador asignado no resuelve el caso dentro del plazo; Reputation lo consume para descontar 5 puntos de su confiabilidad. `FinalDemonstrationReviewed` se publica cuando el Verificador califica una demostración final, después de la transacción en la que, si está aprobada (70 o más), `VerifierEnablementService` ya habilitó al Estudiante como Verificador; el Estudiante recibe la notificación push del resultado y Recognition & Incentives acredita 40 SkillCredits al Verificador que la revisó. `FinalDemonstrationStarted` (`id`, `studentId`, `verifierUserId`, `skillTag`, `startedAt`, `dueAt`) se publica cuando el Estudiante inicia la demostración.
 
-**11. Repository: AssessmentAttemptRepository, VerifierProfileRepository, VerificationCaseRepository, ReviewDeadlinePolicyRepository**
+**13. Repository: AssessmentAttemptRepository, VerifierProfileRepository, VerificationCaseRepository, FinalDemonstrationRepository, ReviewDeadlinePolicyRepository**
 
 Métodos
 
 - `findById(int id)`, `save(AssessmentAttempt attempt)` (AssessmentAttemptRepository).
 - `findByVerifierUserId(int verifierUserId)`, `findAvailableBySkillTag(String skillTag)`, `save(VerifierProfile profile)` (VerifierProfileRepository).
 - `findById(int id)`, `findByVerifierUserId(int verifierUserId)`, `findOpenByStudentAndNode(int studentId, int pathNodeId)`, `findOverdueAssignedIds(Instant now)` y `save(VerificationCase verificationCase)` (VerificationCaseRepository).
+- `findById(int id)`, `findByStudentId(int studentId)`, `findByVerifierUserId(int verifierUserId)` y `save(FinalDemonstration demonstration)` (FinalDemonstrationRepository).
 - `findByPlan(String plan)` y `save(ReviewDeadlinePolicy policy)` (ReviewDeadlinePolicyRepository).
 
-En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer Review, `AssessmentAttempt` centraliza el cálculo del puntaje sobre el blueprint generado por Learning Path Engine, mientras que `VerificationCase` gobierna el flujo de escalamiento hacia un humano cuando dicho intento no es aprobado, apoyándose en `VerifierMatcher` para la asignación algorítmica — que excluye siempre al propio estudiante y desempata de forma determinística — de un `VerifierProfile` disponible, sin recurrir a ninguna sesión de comunicación en tiempo real ni a la subida de archivos.
+En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer Review, `AssessmentAttempt` centraliza el cálculo del puntaje sobre el blueprint generado por Learning Path Engine, mientras que `VerificationCase` gobierna el flujo de escalamiento hacia un humano cuando dicho intento no es aprobado o un certificado tiene riesgo medio, y `FinalDemonstration` gobierna la demostración final con su plazo de entrega, apoyándose en `VerifierMatcher` para la asignación algorítmica — que excluye siempre al propio estudiante y desempata de forma determinística — de un `VerifierProfile` disponible, sin recurrir a ninguna sesión de comunicación en tiempo real ni a la subida de archivos.
 
 #### 2.6.4.2. Interface Layer
 
@@ -3804,7 +3914,8 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | VerificationCaseResource | DTO de salida que representa un caso con su estado, decisión, rúbrica y evidencia. Al consultar el detalle, incluye además el intento asociado y las preguntas falladas con la respuesta elegida por el estudiante (sin exponer la respuesta correcta). |
 | ResolveCaseResource | DTO de entrada con la decisión (`Approved`/`Rejected`) y las notas de rúbrica (obligatorias). |
 | AttachEvidenceResource | DTO de entrada con la URL de evidencia adjunta por el estudiante. |
-| CreateVerifierProfileResource | DTO de entrada con el `skillTag` a habilitar. |
+| StartFinalDemonstrationResource | DTO de entrada con la ruta completada (`learningPathId`) y la modalidad (`AdvancedProject` o `SupervisedExam`). |
+| FinalDemonstrationResource | DTO de salida con la modalidad, el estado, `startedAt`, `dueAt`, el enunciado (`instructions`), el puntaje y el comentario de una demostración final. |
 | VerifierAvailabilityResource | DTO de entrada para actualizar la disponibilidad del Verificador. |
 | DefineReviewDeadlinesResource | DTO de entrada con el plazo de revisión de cada plan (cantidad y unidad). |
 | ReviewDeadlinePolicyResource | DTO de salida con el plazo vigente de un plan, quién lo definió y cuándo. |
@@ -3813,14 +3924,19 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 
 | Nombre | Método HTTP | Ruta / Resource | Descripción |
 |---|---|---|---|
-| AssessmentAttemptsController | POST | `/api/v1/assessment-attempts` (SubmitAssessmentAttemptResource) | Registra el intento, calcula el puntaje y, si no aprueba, dispara la apertura de un `VerificationCase`. Si el estudiante agotó los escalamientos del mes, el intento igual se registra (`201`) con `planLimitReached` y no se abre caso. Solo `Student`. |
+| AssessmentAttemptsController | POST | `/api/v1/assessment-attempts` (SubmitAssessmentAttemptResource) | Registra el intento, calcula el puntaje y, si no aprueba, dispara la apertura de un `VerificationCase`. Si el estudiante agotó los escalamientos del mes, el intento igual se registra (`201`) con `planLimitReached` y no se abre caso. Durante la espera tras reprobar (24 horas en el plan gratuito, 4 horas en el mensual) responde `409 QuizRetryNotYetAllowed` con `retryAt`. Solo `Student`. |
 | AssessmentAttemptsController | GET | `/api/v1/assessment-attempts/{id}` | Retorna el resultado de un intento. Solo el estudiante dueño. |
 | VerificationCasesController | GET | `/api/v1/verification-cases` | Lista los casos **del Verificador autenticado** (no admite filtrar por otro `verifierId`). |
 | VerificationCasesController | GET | `/api/v1/verification-cases/{id}` | Retorna el detalle de un caso. Estudiante dueño o Verificador asignado. |
-| VerificationCasesController | PUT | `/api/v1/verification-cases/{id}/evidence` (AttachEvidenceResource) | Registra evidencia adicional. Solo el estudiante dueño, y solo con el caso abierto. |
+| VerificationCasesController | PUT | `/api/v1/verification-cases/{id}/evidence` (AttachEvidenceResource) | Registra evidencia adicional. Solo el estudiante dueño, y solo con el caso abierto. En un caso de tipo `Certificate` responde `409 CaseEvidenceNotAccepted`, porque su evidencia es el propio archivo del certificado. |
 | VerificationCasesController | PATCH | `/api/v1/verification-cases/{id}/decision` (ResolveCaseResource) | Registra la decisión del Verificador asignado y resuelve el caso. |
-| VerifierProfilesController | POST | `/api/v1/verifier-profiles` (CreateVerifierProfileResource) | Habilita al estudiante como Verificador de una habilidad, o agrega una habilidad a un perfil existente. |
-| VerifierProfilesController | GET | `/api/v1/verifier-profiles/me` | Retorna el perfil de Verificador del usuario autenticado. |
+| FinalDemonstrationsController | POST | `/api/v1/final-demonstrations` (StartFinalDemonstrationResource) | Inicia la demostración final de una ruta completada en ese momento: fija `startedAt` y `dueAt` (3 días o 24 horas, según la modalidad), retorna el enunciado (`instructions`) y asigna al Verificador (`201`). Solo el estudiante dueño de la ruta. `400 InvalidModality`, `403 NotPathOwner`, `404 LearningPathNotFound` y `409 PathNotCompleted`, `NoVerifierAvailable` o `DemonstrationAlreadyActive`. |
+| FinalDemonstrationsController | GET | `/api/v1/final-demonstrations/me` · `/assigned` · `/{id}` | Retornan las demostraciones del Estudiante, las asignadas al Verificador o el detalle de una; una demostración cuyo plazo venció sin video se muestra como `Expired`. |
+| FinalDemonstrationsController | PATCH | `/api/v1/final-demonstrations/{id}/cancel` | Cancela la demostración mientras no se haya enviado el video. Solo el estudiante dueño. |
+| FinalDemonstrationsController | POST | `/api/v1/final-demonstrations/{id}/video` (multipart) | Sube el video (hasta 25 MB) solo mientras no venza `dueAt`; después, `409 DemonstrationDeadlinePassed`. Solo el estudiante dueño. |
+| FinalDemonstrationsController | GET | `/api/v1/final-demonstrations/{id}/video` | Retorna el enlace temporal del video. Estudiante dueño o Verificador asignado. |
+| FinalDemonstrationsController | PATCH | `/api/v1/final-demonstrations/{id}/review` | Registra el puntaje (0 a 100; 70 o más aprueba) y el comentario, obligatorio si rechaza. Solo el Verificador asignado. |
+| VerifierProfilesController | GET | `/api/v1/verifier-profiles/me` | Retorna el perfil de Verificador del usuario autenticado, incluido si es fundador (`founder`). El perfil no se crea por un endpoint: se crea al aprobarse la demostración final. |
 | VerifierProfilesController | PATCH | `/api/v1/verifier-profiles/me/availability` (VerifierAvailabilityResource) | Actualiza la disponibilidad del propio Verificador. |
 | ReviewDeadlinePoliciesController | GET | `/api/v1/review-deadline-policies` | Retorna el plazo de revisión vigente de cada plan a cualquier usuario autenticado. |
 | ReviewDeadlinePoliciesController | PUT | `/api/v1/review-deadline-policies` (DefineReviewDeadlinesResource) | Define el plazo de revisión de cada plan, aplicado a los casos abiertos desde ese momento: hasta 48 horas en el plan mensual y hasta 5 días hábiles en el plan gratuito (`400` fuera de rango, `403` si no es un Verificador senior). |
@@ -3834,9 +3950,11 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 | SubmitAssessmentAttemptCommandFromResourceAssembler | Transforma `SubmitAssessmentAttemptResource` en `SubmitAssessmentAttemptCommand`. |
 | ResolveCaseCommandFromResourceAssembler | Transforma `ResolveCaseResource` en `ResolveCaseCommand`. |
 
-**Errores (`AssessmentError`)**
+**Errores (`AssessmentPeerReviewError`)**
 
-`InvalidAnswers`, `InvalidEvidenceUrl`, `InvalidSkillTag`, `InvalidDecision`, `InvalidAvailability`, `RubricNotesRequired`, `RubricNotesTooLong` (400) · `NotBlueprintOwner`, `NotAttemptOwner`, `NotCaseOwner`, `NotAssignedVerifier`, `NotAVerifier` (403) · `BlueprintNotFound`, `AttemptNotFound`, `CaseNotFound`, `VerifierProfileNotFound` (404) · `BlueprintOutdated`, `AttemptAlreadySubmitted`, `NodeNotAvailable`, `OpenCaseAlreadyExists`, `CaseAlreadyResolved`, `SkillNotCompleted`, `VerifierSkillAlreadyEnabled` (409) · `DatabaseError`, `InternalServerError` (500).
+`InvalidAnswers`, `InvalidEvidenceUrl`, `InvalidSkillTag`, `InvalidDecision`, `InvalidAvailability`, `RubricNotesRequired`, `RubricNotesTooLong` (400) · `NotBlueprintOwner`, `NotAttemptOwner`, `NotCaseOwner`, `NotAssignedVerifier`, `NotAVerifier` (403) · `BlueprintNotFound`, `AttemptNotFound`, `CaseNotFound`, `VerifierProfileNotFound` (404) · `BlueprintOutdated`, `AttemptAlreadySubmitted`, `NodeNotAvailable`, `OpenCaseAlreadyExists`, `CaseAlreadyResolved`, `QuizRetryNotYetAllowed`, `CaseEvidenceNotAccepted`, `CaseNotAppealable` (409) · `DatabaseError`, `InternalServerError` (500).
+
+La demostración final agrega `InvalidModality` (400) · `NotPathOwner` (403) · `LearningPathNotFound` (404) · `PathNotCompleted`, `NoVerifierAvailable`, `DemonstrationAlreadyActive` y `DemonstrationDeadlinePassed` (409).
 
 #### 2.6.4.3. Application Layer
 
@@ -3844,11 +3962,13 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Assessment & Peer
 
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
-| SubmitAssessmentAttemptCommandHandler | Procesa el envío de respuestas del estudiante. | Exige que el `blueprintId` sea el más reciente del nodo y que el nodo siga disponible. Solicita a Learning Path Engine (vía `LearningPathContextFacade`) el blueprint con `correctAnswer` incluido, instancia `AssessmentAttempt` y lo persiste. Si `passed` es verdadero, completa el nodo vía la misma facade y publica el evento `AssessmentAttemptPassed`. Si es falso, cuenta los casos que el estudiante abrió en el mes calendario en curso (hora de Lima) y los compara con el cupo del plan vigente, obtenido con `SubscriptionContextFacade.getPlanLimits(studentId)`, bajo un bloqueo `pg_advisory_xact_lock` por estudiante; si quedan escalamientos, delega en `OpenVerificationCaseCommandHandler`, y si no, registra el intento sin abrir caso y retorna `planLimitReached`. El cupo se compara siempre con el plan actual: tras volver al plan gratuito, los casos ya abiertos en el mes cuentan contra el límite de 3. |
-| OpenVerificationCaseCommandHandler | Abre y asigna un nuevo caso tras un intento fallido. | Instancia `VerificationCase` con `caseType = QUIZ` y el `reviewDueAt` del plan vigente, invoca `CaseAssignmentService` (que usa `VerifierMatcher.findAvailableVerifier()` excluyendo al propio estudiante) y persiste el caso, asignado o `PENDING` según haya candidatos. |
+| SubmitAssessmentAttemptCommandHandler | Procesa el envío de respuestas del estudiante. | Exige que el `blueprintId` sea el más reciente del nodo, que el nodo siga disponible y que haya pasado la espera tras el último intento reprobado en ese nodo (24 horas en el plan gratuito y 4 horas en el mensual; si no, `409 QuizRetryNotYetAllowed` con `retryAt`). Solicita a Learning Path Engine (vía `LearningPathContextFacade`) el blueprint con `correctAnswer` incluido, instancia `AssessmentAttempt` y lo persiste. Si `passed` es verdadero, completa el nodo vía la misma facade y publica el evento `AssessmentAttemptPassed`. Si es falso, cuenta los casos que el estudiante abrió en el mes calendario en curso (hora de Lima) y los compara con el cupo del plan vigente, obtenido con `SubscriptionContextFacade.getPlanLimits(studentId)`, bajo un bloqueo `pg_advisory_xact_lock` por estudiante; si quedan escalamientos, delega en `OpenVerificationCaseCommandHandler`, y si no, registra el intento sin abrir caso y retorna `planLimitReached`. El cupo se compara siempre con el plan actual: tras volver al plan gratuito, los casos ya abiertos en el mes cuentan contra el límite de 3. |
+| OpenVerificationCaseCommandHandler | Abre y asigna un nuevo caso tras un intento fallido o al vincular a un nodo un certificado de riesgo medio (`caseType = CERTIFICATE`, sin consumir un escalamiento). | Instancia `VerificationCase` con el `caseType` que corresponde (`QUIZ` en un intento de quiz) y el `reviewDueAt` del plan vigente, invoca `CaseAssignmentService` (que usa `VerifierMatcher.findAvailableVerifier()` excluyendo al propio estudiante) y persiste el caso, asignado o `PENDING` según haya candidatos. |
 | AttachEvidenceCommandHandler | Procesa la evidencia adicional del estudiante. | Recupera el `VerificationCase`, valida que el estudiante sea el dueño y que el caso siga abierto, invoca `attachEvidence()` y lo persiste. |
 | ResolveVerificationCaseCommandHandler | Procesa la decisión del Verificador asignado. | Recupera el caso, valida que el Verificador autenticado sea el asignado, invoca `resolve()` e `IncrementReviewCount()` sobre el `VerifierProfile`. Publica el evento `VerificationCaseResolved` (consumido por Reputation y Recognition & Incentives con independencia del resultado). Si la decisión es `Approved`, además completa el nodo vía `LearningPathContextFacade`. |
-| CreateOrUpdateVerifierProfileCommandHandler | Procesa la habilitación como Verificador. | Exige que el nodo de esa habilidad esté `COMPLETED` en la ruta del estudiante. Crea el perfil (`201`) o agrega la habilidad a uno existente (`200`); un perfil revocado no se reactiva por este camino. |
+| VerifierEnablementService | Servicio interno (`application/internal`) que procesa la habilitación como Verificador. | No es un manejador de eventos: `ReviewFinalDemonstrationCommandHandler` lo invoca en la misma transacción que aprueba la demostración (70 o más). Crea el `VerifierProfile` del estudiante con todas las habilidades de la ruta o agrega las que faltan a uno existente con `addSkill()`, y asigna de inmediato los casos pendientes de esas habilidades con `CaseAssignmentService.assignPending()`. Un perfil revocado se deja como está. Completar un nodo o aprobar un quiz no habilita. |
+| StartFinalDemonstrationCommandHandler | Procesa el inicio de la demostración final. | Exige que la ruta esté completada y que no haya otra demostración en curso, construye el enunciado fijo de la modalidad a partir de las habilidades de la ruta, fija `dueAt` y asigna al Verificador habilitado en alguna habilidad de la ruta, disponible y con menos carga. |
+| SubmitDemonstrationVideoCommandHandler / ReviewFinalDemonstrationCommandHandler | Procesan el video y la revisión de la demostración final. | Aceptan el video solo hasta `dueAt` (después, `409 DemonstrationDeadlinePassed`) y registran el puntaje del Verificador asignado; si la demostración queda aprobada, invocan `VerifierEnablementService` en la misma transacción, y publican `FinalDemonstrationReviewed`. |
 | UpdateVerifierAvailabilityCommandHandler | Procesa el cambio de disponibilidad. | Recupera el `VerifierProfile` del usuario autenticado, invoca `SetAvailability()` y lo persiste; dispara `CaseAssignmentService` para reasignar casos `PENDING` compatibles. |
 | GetVerificationCaseQueryHandler / GetAssessmentAttemptQueryHandler / ListCasesByVerifierQueryHandler | Recuperan el detalle o listado solicitado. | Consultan el repositorio correspondiente, filtrando siempre por el usuario del token. |
 | DefineReviewDeadlinesCommandHandler | Procesa la definición del plazo de revisión por plan. | Verifica mediante `ReputationContextFacade.isSeniorVerifier()` que el usuario sea un Verificador senior (perfil habilitado, rango Oro y confiabilidad de al menos 90), valida el rango de cada plazo y persiste las `ReviewDeadlinePolicy`. `ReviewDeadlineResolver` aplica el plazo vigente al abrir cada caso. |
@@ -3879,8 +3999,9 @@ En la Application Layer de Assessment & Peer Review, `SubmitAssessmentAttemptCom
 | Nombre | Descripción |
 |---|---|
 | OverdueCaseReassignmentScheduler | Busca periódicamente (cada `REVIEW_DEADLINE_CHECK_INTERVAL`, 15 minutos por defecto) los casos asignados cuyo `reviewDueAt` venció y envía su reasignación. |
+| FinalDemonstrationExpiryScheduler | Con el mismo intervalo, marca como `Expired` las demostraciones finales cuyo `dueAt` venció sin video. |
 
-Este Bounded Context no integra ningún servicio de almacenamiento de archivos: la evidencia del estudiante es una URL externa que el propio dominio valida como texto (`evidenceUrl`), sin que el backend descargue, almacene o procese ningún archivo — a diferencia de Credential Verification, que sí integra Cloudinary para los certificados.
+Los casos de verificación no integran ningún servicio de almacenamiento de archivos: la evidencia del estudiante es una URL externa que el propio dominio valida como texto (`evidenceUrl`), sin que el backend descargue, almacene o procese ningún archivo — a diferencia de Credential Verification, que sí integra Cloudinary para los certificados. Los videos de la demostración final, en cambio, se almacenan mediante la fachada de almacenamiento de archivos de Credential Verification (`FileStorageContextFacade`).
 
 #### 2.6.4.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -3889,10 +4010,10 @@ Este Bounded Context no integra ningún servicio de almacenamiento de archivos: 
 *C4 Model: Component Diagram del Bounded Context Assessment & Peer Review*
 
 <p align="center">
-  <img src="images-doc/AssessmentPeerReviewComponent.svg" alt="Component Diagram - Assessment & Peer Review" width="1000">
+  <img src="images-doc/SkillSwapComponentAssessmentPeerReview.png" alt="Component Diagram - Assessment & Peer Review" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `AssessmentAttempt`, `VerificationCase` y `VerifierProfile`, el Command/Query Service y el componente interno `VerifierMatcher`, evidenciando la solicitud del blueprint hacia Learning Path Engine vía `LearningPathContextFacade`, la publicación de los eventos de dominio consumidos por Reputation y Recognition & Incentives, la exposición de `VerifierProfileContextFacade` para que Reputation sincronice la confiabilidad del Verificador y la consulta del cupo de escalamientos y del plazo de revisión del plan a `SubscriptionContextFacade`. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `AssessmentAttempt`, `VerificationCase` y `VerifierProfile`, el Command/Query Service, `VerifierEnablementService` y los servicios de asignación (con `VerifierMatcher` en el dominio), evidenciando las fachadas `QuizRetryContextFacade` y `CertificateCaseContextFacade` que usa Learning Path Engine, la solicitud del blueprint hacia Learning Path Engine vía `LearningPathContextFacade`, la publicación de los eventos de dominio consumidos por Reputation y Recognition & Incentives, la exposición de `VerifierProfileContextFacade` para que Reputation sincronice la confiabilidad del Verificador y la consulta del cupo de escalamientos y del plazo de revisión del plan a `SubscriptionContextFacade`. Elaboración propia.
 
 #### 2.6.4.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -3922,7 +4043,7 @@ El modelado de clases de Assessment & Peer Review pertenece a los agregados raí
 
 *Nota.* Diagrama elaborado en PlantUML a partir de las migraciones Flyway V1–V10. Elaboración propia.
 
-El modelado de base de datos de Assessment & Peer Review pertenece a las tablas `assessment_attempts`, `verifier_profiles`, `verification_cases` y `review_deadline_policies`, debido a que estas tablas persisten de forma independiente los agregados raíz del Bounded Context. `assessment_attempts` guarda el `score` como texto (`"aciertos/total"`, ej. `"4/5"`) en una sola columna, con índice único en `blueprint_id`. `verification_cases` lleva un índice único **parcial** sobre `(student_id, path_node_id)` que solo aplica mientras `status <> 'Resolved'` — este índice es el que materializa la regla de negocio de un único caso abierto por estudiante y nodo. La tabla guarda además `case_type` (`Quiz` o `MiniProject`), `review_due_at`, el plazo con el que se abrió el caso (`review_deadline_amount` y `review_deadline_unit`), `deadline_missed_at` y `reassignment_count`; el índice `ix_verification_cases_student_id_opened_at` permite contar los casos que un estudiante abrió en el mes y el índice parcial `ix_verification_cases_assigned_review_due_at` permite encontrar los casos asignados vencidos. La tabla `review_deadline_policies` (migración V10) guarda el plazo definido por un Verificador senior para cada plan. Se destaca el campo `evidence_url`, que reemplaza por completo la infraestructura de chat en tiempo real del modelo de tutorías original, sin requerir integración con ningún servicio de almacenamiento de archivos.
+El modelado de base de datos de Assessment & Peer Review pertenece a las tablas `assessment_attempts`, `verifier_profiles`, `verification_cases` y `review_deadline_policies`, debido a que estas tablas persisten de forma independiente los agregados raíz del Bounded Context. `assessment_attempts` guarda el `score` como texto (`"aciertos/total"`, ej. `"4/5"`) en una sola columna, con índice único en `blueprint_id`. `verification_cases` lleva un índice único **parcial** sobre `(student_id, path_node_id)` que solo aplica mientras `status <> 'Resolved'` — este índice es el que materializa la regla de negocio de un único caso abierto por estudiante y nodo. La tabla guarda además `case_type` (`Quiz` o `MiniProject`), `review_due_at`, el plazo con el que se abrió el caso (`review_deadline_amount` y `review_deadline_unit`), `deadline_missed_at` y `reassignment_count`; el índice `ix_verification_cases_student_id_opened_at` permite contar los casos que un estudiante abrió en el mes y el índice parcial `ix_verification_cases_assigned_review_due_at` permite encontrar los casos asignados vencidos. La tabla `review_deadline_policies` (migración V10) guarda el plazo definido por un Verificador senior para cada plan. Con las reglas finales de negocio, `verifier_profiles` incorpora la columna `founder` (booleano, falso por defecto), que marca a los Verificadores fundadores registrados una sola vez por Innovify, `case_type` admite además `Certificate` y `verification_cases` incorpora `reported_at` (reporte del Estudiante) y `certificate_id` (certificado de un caso `Certificate`); el diagrama de la figura corresponde a las migraciones V1–V10. Se destaca el campo `evidence_url`, que reemplaza por completo la infraestructura de chat en tiempo real del modelo de tutorías original, sin requerir integración con ningún servicio de almacenamiento de archivos.
 
 
 ---
@@ -3946,7 +4067,7 @@ Atributos
 | verifierUserId | int | Referencia al usuario `Student` (Identity & Access) con perfil de Verificador. |
 | resolvedCasesCount | int | Cantidad total de `VerificationCase` resueltos por el Verificador. |
 | overturnedDecisionsCount | int | Cantidad de decisiones revertidas por otro Verificador tras una apelación. |
-| sanctionsCount | int | Cantidad de sanciones aplicadas sobre la cuenta del Verificador. |
+| sanctionsCount | int | Cantidad de sanciones aplicadas al Verificador cuando un Verificador senior resuelve un reporte de una de sus decisiones con `SANCTIONED`. |
 | missedDeadlinesCount | int | Cantidad de casos que el Verificador no resolvió dentro del plazo de revisión y que se reasignaron. |
 | score | ReliabilityScore (VO) | Puntaje de confiabilidad vigente. |
 | updatedAt | timestamp | Fecha del último recálculo. |
@@ -3956,10 +4077,10 @@ Métodos
 - `VerifierReliability(verifierUserId)` (Constructor): Inicializa los contadores en cero y el `score` en el valor base máximo.
 - `recordResolution()`: Incrementa `resolvedCasesCount` y recalcula el `score` mediante `VerifierReliabilityCalculator`.
 - `recordOverturn()`: Incrementa `overturnedDecisionsCount` y recalcula el `score`, aplicando la penalización correspondiente.
-- `applySanction()`: Incrementa `sanctionsCount` y recalcula el `score`, aplicando la penalización más severa del modelo.
+- `applySanction()`: Incrementa `sanctionsCount` y recalcula el `score`, aplicando la penalización más severa del modelo (25 puntos). La invoca la sanción de un reporte resuelto por un Verificador senior.
 - `recordMissedDeadline()`: Incrementa `missedDeadlinesCount` y recalcula el `score`, descontando 5 puntos.
 - `getRank()`: Retorna el rango del Verificador (`VerifierRank`) según sus casos resueltos: Bronce de 0 a 29, Plata de 30 a 99 y Oro desde 100.
-- `isSeniorVerifier()`: Indica si es un Verificador senior: rango Oro y confiabilidad de al menos 90.
+- `isSeniorVerifier()`: Indica si es un Verificador senior: confiabilidad de al menos 90 y rango Oro o condición de fundador (`founder` en su `VerifierProfile`). Si la confiabilidad baja de 90, pierde el estatus, también un fundador.
 
 **2. Aggregate Root: StudentEmployabilityScore**
 
@@ -4014,7 +4135,7 @@ Métodos
 
 **7. Value Object: VerifierRank y Domain Service: SeniorVerifierPolicy**
 
-Descripción: `VerifierRank` (`Bronze`, `Silver`, `Gold`) se alcanza por la cantidad de casos resueltos, nunca por los SkillCredits, de modo que canjearlos no reduce el rango. `SeniorVerifierPolicy` define al Verificador senior (rango Oro y confiabilidad de al menos 90), criterio que consultan Assessment & Peer Review y Moderation & Disputes.
+Descripción: `VerifierRank` (`Bronze`, `Silver`, `Gold`) se alcanza por la cantidad de casos resueltos, nunca por los SkillCredits, de modo que canjearlos no reduce el rango. `SeniorVerifierPolicy` define al Verificador senior (confiabilidad de al menos 90 y rango Oro o condición de fundador), criterio que consultan Assessment & Peer Review y Moderation & Disputes.
 
 **8. Repository: VerifierReliabilityRepository, StudentEmployabilityScoreRepository**
 
@@ -4031,7 +4152,7 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Reputation, `Veri
 
 | Nombre | Descripción |
 |---|---|
-| VerifierReliabilityResource | DTO de salida con el puntaje de confiabilidad y los contadores de un Verificador. |
+| VerifierReliabilityResource | DTO de salida con el puntaje de confiabilidad, los contadores de un Verificador y si es fundador (`founder`). |
 | StudentEmployabilityResource | DTO de salida con el puntaje de empleabilidad y la cantidad de habilidades certificadas de un Estudiante. |
 
 **Controllers**
@@ -4059,6 +4180,7 @@ Reputation no expone ningún endpoint de creación consumido directamente por el
 | RecordCaseResolutionEventHandler | Procesa la resolución de un `VerificationCase` por un Verificador. | Recibe el evento desde Assessment & Peer Review, invoca `recordResolution()` sobre el `VerifierReliability` del Verificador; si la decisión fue `APPROVED`, invoca además `recordSkillVerified()` sobre el `StudentEmployabilityScore` del Estudiante. |
 | RecordAutomaticApprovalEventHandler | Procesa la aprobación automática de un `AssessmentAttempt` sin intervención de un Verificador. | Recibe el evento desde Assessment & Peer Review, invoca `recordSkillVerified()` sobre el `StudentEmployabilityScore` del Estudiante. |
 | RecordCaseResolutionEventHandler (reversión) | Procesa la reversión de una decisión de un Verificador. | Cuando el evento `VerificationCaseResolved` informa el Verificador cuya decisión se revirtió en una apelación, invoca `recordOverturn()` sobre su `VerifierReliability`. |
+| ReputationContextFacade.applySanction | Aplica la sanción de un Verificador. | Moderation & Disputes lo invoca al resolver un reporte con `Sanctioned`, dentro de la misma transacción de la resolución: invoca `applySanction()` sobre el `VerifierReliability` del Verificador reportado (−25) y actualiza su calificación. Si la sanción no se puede guardar, toda la resolución se revierte y la disputa sigue pendiente, sin quedar sancionada a medias. |
 | RecordMissedDeadlineEventHandler | Procesa un plazo de revisión incumplido. | Recibe el evento `VerificationCaseDeadlineMissed` desde Assessment & Peer Review e invoca `recordMissedDeadline()` sobre el `VerifierReliability` del Verificador original. |
 | GetVerifierReliabilityQueryHandler / GetStudentEmployabilityQueryHandler | Recuperan el puntaje vigente solicitado. | Consultan el repositorio correspondiente. |
 
@@ -4069,7 +4191,7 @@ Reputation no expone ningún endpoint de creación consumido directamente por el
 | VerifierReliabilityDto | Objeto que transporta el puntaje de confiabilidad entre capas. |
 | StudentEmployabilityDto | Objeto que transporta el puntaje de empleabilidad entre capas. |
 
-En la Application Layer de Reputation, los event handlers aseguran que tanto la confiabilidad del Verificador como la empleabilidad del Estudiante permanezcan sincronizadas con cada evento relevante ocurrido en Assessment & Peer Review, sin que Reputation dependa de una acción explícita del usuario final. La fachada `ReputationContextFacade` (`isSeniorVerifier`, `findSeniorVerifiers`) permite a Assessment & Peer Review y a Moderation & Disputes identificar a los Verificadores senior sin depender del agregado.
+En la Application Layer de Reputation, los event handlers aseguran que tanto la confiabilidad del Verificador como la empleabilidad del Estudiante permanezcan sincronizadas con cada evento relevante ocurrido en Assessment & Peer Review y en Moderation & Disputes, sin que Reputation dependa de una acción explícita del usuario final. La fachada `ReputationContextFacade` (`isSeniorVerifier`, `findSeniorVerifiers`) permite a Assessment & Peer Review y a Moderation & Disputes identificar a los Verificadores senior sin depender del agregado.
 
 #### 2.6.5.4. Infrastructure Layer
 
@@ -4095,7 +4217,7 @@ Este adaptador permite que Assessment & Peer Review mantenga sincronizado el `ra
 *C4 Model: Component Diagram del Bounded Context Reputation*
 
 <p align="center">
-  <img src="images-doc/ReputationComponent.svg" alt="Component Diagram - Reputation" width="1000">
+  <img src="images-doc/SkillSwapComponentReputation.png" alt="Component Diagram - Reputation" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre los Controllers de solo lectura (`VerifierReliability`, `StudentEmployability`), el Command/Query Service y el adaptador de sincronización hacia Assessment & Peer Review, evidenciando que toda escritura ocurre exclusivamente mediante eventos entrantes de Assessment & Peer Review (resolución de caso, reversión tras una apelación, aprobación automática y plazo de revisión incumplido), sin ningún endpoint de creación consumido directamente por el cliente, y la fachada `ReputationContextFacade`, que consultan Assessment & Peer Review y Moderation & Disputes para identificar a los Verificadores senior. Elaboración propia.
@@ -4137,7 +4259,7 @@ El modelado de base de datos de Reputation pertenece a las tablas `verifier_reli
 
 #### 2.6.6.1. Domain Layer
 
-La capa de dominio de Recognition & Incentives concentra las reglas de negocio de la billetera de SkillCredits — créditos internos no monetarios — que un Verificador acumula al resolver casos de verificación (según el tipo de caso: 40 SkillCredits por un miniproyecto y 25 por un quiz, lo apruebe o lo rechace), y que ese mismo Verificador puede canjear por beneficios dentro de la plataforma; los SkillCredits nunca se compran con dinero ni se transfieren entre usuarios. A diferencia del modelo de tutorías original, no existe transferencia de dinero real entre usuarios ni comisión de plataforma.
+La capa de dominio de Recognition & Incentives concentra las reglas de negocio de la billetera de SkillCredits — créditos internos no monetarios — que un Verificador acumula al resolver casos de verificación (según el tipo de caso: 40 SkillCredits por un miniproyecto, 25 por un quiz y 25 por un certificado de riesgo medio, lo apruebe o lo rechace) y al revisar demostraciones finales (40 SkillCredits), y que ese mismo Verificador puede canjear por beneficios dentro de la plataforma; los SkillCredits nunca se compran con dinero ni se transfieren entre usuarios. A diferencia del modelo de tutorías original, no existe transferencia de dinero real entre usuarios ni comisión de plataforma.
 
 **1. Aggregate Root: Wallet**
 
@@ -4259,7 +4381,7 @@ Del lado del cliente móvil, el endpoint de canje (`redeem`) requiere que el usu
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
 | CreateWalletCommandHandler | Procesa la creación de la billetera inicial. | Recibe el evento desde Identity & Access tras el registro de un nuevo usuario, instancia `Wallet` con saldo en cero y lo persiste. |
-| CreditVerifierCommandHandler | Procesa la acreditación de créditos ganados. | Recibe el evento desde Assessment & Peer Review tras la resolución de un `VerificationCase`, sea `APPROVED` o `REJECTED`, ejecuta `credit()` con el monto que `CreditRewards` asigna al `caseType` del caso (40 SkillCredits para `MINI_PROJECT` y 25 para `QUIZ`) sobre el `Wallet` del Verificador y registra la `CreditTransaction` de tipo `EARNED`. |
+| CreditVerifierCommandHandler | Procesa la acreditación de créditos ganados. | Recibe el evento desde Assessment & Peer Review tras la resolución de un `VerificationCase`, sea `APPROVED` o `REJECTED`, ejecuta `credit()` con el monto que `CreditRewards` asigna al `caseType` del caso (40 SkillCredits para `MINI_PROJECT`, 25 para `QUIZ` y 25 para `CERTIFICATE`) sobre el `Wallet` del Verificador y registra la `CreditTransaction` de tipo `EARNED`. Al recibir `FinalDemonstrationReviewed`, acredita 40 SkillCredits al Verificador que revisó la demostración final. |
 | RedeemCommandHandler | Procesa el canje de un beneficio. | Calcula el costo mediante `RedemptionPricing`, valida saldo suficiente, ejecuta `debit()` sobre el `Wallet` y registra la `CreditTransaction` de tipo `REDEEMED` con su `redemptionItem`. Si el beneficio es `ADVANCED_PATH_UNLOCK`, publica `AdvancedPathUnlockRedeemed`, con el que Learning Path Engine otorga el desbloqueo de la ruta avanzada; `RecognitionContextFacade` permite además sincronizar los canjes cuyo evento no llegó a procesarse. |
 | GetWalletBalanceQueryHandler / GetWalletTransactionsQueryHandler | Recuperan el saldo o historial solicitado. | Consultan el repositorio correspondiente. |
 
@@ -4290,10 +4412,10 @@ Este Bounded Context no incluye integraciones con pasarelas de pago externas: al
 *C4 Model: Component Diagram del Bounded Context Recognition & Incentives*
 
 <p align="center">
-  <img src="images-doc/WalletIncentivesComponent.svg" alt="Component Diagram - Recognition & Incentives" width="1000">
+  <img src="images-doc/SkillSwapComponentRecognitionIncentives.png" alt="Component Diagram - Recognition & Incentives" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre los Controllers de `Wallet` y `CreditTransaction`, el Command/Query Service y el Repository, evidenciando la creación de la billetera inicial solicitada por Identity & Access al registrarse, la acreditación de SkillCredits notificada por Assessment & Peer Review tras un caso resuelto, y la confirmación de biometría consultada hacia Identity & Access antes de un canje — sin ninguna integración con pasarelas de pago externas. Elaboración propia.
+*Nota.* Se detalla la segregación entre los Controllers de `Wallet` y `CreditTransaction`, el Command/Query Service y el Repository, evidenciando la creación de la billetera inicial solicitada por Identity & Access al registrarse, la acreditación de SkillCredits notificada por Assessment & Peer Review tras un caso resuelto, y la publicación de `AdvancedPathUnlockRedeemed` hacia Learning Path Engine tras canjear una ruta avanzada, sin ninguna integración con pasarelas de pago externas. Elaboración propia.
 
 #### 2.6.6.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -4331,7 +4453,7 @@ El modelado de base de datos de Recognition & Incentives pertenece a las tablas 
 
 #### 2.6.7.1. Domain Layer
 
-La capa de dominio de Moderation & Disputes concentra las reglas de negocio de la escalación final ante un Verificador senior, es decir, un Verificador con rango Oro (100 casos resueltos o más) y una confiabilidad de 90 o más, en la escala de 0 a 100 que calcula Reputation. El modelo de `Dispute` contempla tres orígenes de escalación (un certificado marcado como `SUSPICIOUS` por Credential Verification, una apelación sobre la decisión de un Verificador y un reporte entre usuarios); el backend crea disputas del primer origen, la revisión de certificados sospechosos (US13 y US14), mientras que la apelación de un caso rechazado (US27) se resuelve dentro de Assessment & Peer Review, reasignando el caso a otro Verificador.
+La capa de dominio de Moderation & Disputes concentra las reglas de negocio de la escalación final ante un Verificador senior, es decir, un Verificador con una confiabilidad de 90 o más, en la escala de 0 a 100 que calcula Reputation, y con rango Oro (100 casos resueltos o más) o la condición de fundador. El modelo de `Dispute` contempla tres orígenes de escalación (un certificado de riesgo alto marcado como `SUSPICIOUS` por Credential Verification, una apelación sobre la decisión de un Verificador y un reporte de una decisión); en el diseño final se crean disputas de dos orígenes, la revisión de certificados de riesgo alto (US35) y el reporte de la decisión de un Verificador (US46), mientras que la apelación de un caso rechazado (US27) se resuelve dentro de Assessment & Peer Review, reasignando el caso a otro Verificador común, cuya decisión es final.
 
 **1. Aggregate Root: Dispute**
 
@@ -4360,6 +4482,7 @@ Métodos
 
 - `Dispute(sourceType, sourceReferenceId, raisedByUserId, respondentUserId, reason)` (Constructor): Crea el caso en estado `PENDING`.
 - `certificateReview(int certificateId, int ownerId, List<String> reasons)`: Crea la disputa de revisión de un certificado sospechoso, con su propietario como `respondentUserId`.
+- Reporte de una decisión: crea una disputa `USER_REPORT` sobre el caso de verificación reportado (`sourceReferenceId`), con el Estudiante como `raisedByUserId`, el Verificador que decidió como `respondentUserId` y el motivo del reporte (de 1 a 1000 caracteres). Solo se admite un reporte por caso.
 - `assignReviewer(int verifierUserId, boolean senior)`: Asigna el revisor y registra si es un Verificador senior; rechaza a las partes de la disputa.
 - `resolve(DisputeOutcome outcome, String resolutionNotes, DisputeResolutionValidator validator)`: Valida que el caso siga `PENDING` y que el `outcome` sea coherente con el `sourceType`, exige las observaciones, transiciona el estado a `RESOLVED` y registra `resolvedAt`.
 - `isAssignedTo(int userId)` / `isParty(int userId)`: Indican si el usuario es el revisor asignado o una de las partes.
@@ -4386,7 +4509,7 @@ Atributos
 
 | Atributo | Tipo | Descripción |
 |---|---|---|
-| value | enum | `UPHELD` (se confirma la decisión o el certificado original; en una revisión de certificado, el certificado es legítimo), `OVERTURNED` (se revierte; en una revisión de certificado, el certificado es fraudulento), `DISMISSED` (el reporte no amerita sanción), `SANCTIONED` (el reporte amerita sanción). |
+| value | enum | `UPHELD` (se confirma la decisión o el certificado original; en una revisión de certificado, el certificado es legítimo), `OVERTURNED` (se revierte; en una revisión de certificado, el certificado es fraudulento), `DISMISSED` (el reporte no amerita sanción), `SANCTIONED` (el reporte amerita sanción: se descuentan 25 puntos de la confiabilidad del Verificador reportado). |
 
 **5. Domain Service: DisputeResolutionValidator**
 
@@ -4411,7 +4534,7 @@ Métodos
 
 - `findById(int id)`, `findByIdForUpdate(int id)`, `findBySource(DisputeSourceType sourceType, int sourceReferenceId)`, `findByAssignedVerifier(int verifierUserId, DisputeStatus status)`, `findUnassignedPendingIds()`, `countPendingByVerifierUserIds(Collection<Integer> verifierUserIds)` y `save(Dispute dispute)`.
 
-En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disputes, el agregado `Dispute` modela bajo un único concepto los orígenes de escalación posibles, evitando que Moderation dependa directamente de los modelos internos de `Certificate` o `VerificationCase` — exactamente el rol de Anticorruption Layer que se definió en el Context Mapping. Las transiciones se validan mediante `DisputeResolutionValidator`, y `DisputeReviewerSelector` garantiza que la decisión final llegue a un Verificador senior siempre que exista uno disponible.
+En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disputes, el agregado `Dispute` modela bajo un único concepto los orígenes de escalación posibles, evitando que Moderation dependa directamente de los modelos internos de `Certificate` o `VerificationCase` — exactamente el rol de Anticorruption Layer que se definió en el Context Mapping. Las transiciones se validan mediante `DisputeResolutionValidator`, y `DisputeReviewerSelector` garantiza que la decisión final llegue a un Verificador senior siempre que exista uno disponible; si no hay ninguno, la disputa va al Verificador habilitado menos cargado.
 
 #### 2.6.7.2. Interface Layer
 
@@ -4419,7 +4542,8 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disp
 
 | Nombre | Descripción |
 |---|---|
-| DisputeResource | DTO de salida que representa un caso (sourceType, sourceReferenceId, reason, status, outcome, resolutionNotes, assignedVerifierUserId, assignedToSenior y sus fechas). |
+| DisputeResource | DTO de salida que representa un caso (sourceType, sourceReferenceId, reason, status, outcome, resolutionNotes, assignedVerifierUserId, assignedToSenior y sus fechas). En un reporte incluye además `verificationCaseId`, `reportedVerifierUserId` y la decisión y las notas reportadas. |
+| ReportVerificationCaseResource | DTO de entrada con el motivo (`reason`, de 1 a 1000 caracteres) con el que el Estudiante reporta la decisión de un caso resuelto. |
 | DisputeEvidenceResource | DTO de salida con la disputa y la evidencia del certificado en revisión (`CertificateEvidenceResource`: datos extraídos por OCR, evaluación de riesgo, si el titular difiere del nombre registrado y un enlace temporal al archivo). |
 | ResolveDisputeResource | DTO de entrada con la decisión del revisor (`outcome`, `resolutionNotes`). |
 
@@ -4429,7 +4553,8 @@ En la Domain Layer de SkillSwap, dentro del Bounded Context de Moderation & Disp
 |---|---|---|---|
 | DisputesController | GET | `/api/v1/disputes?status=` | Retorna las disputas asignadas al Verificador autenticado, de la más antigua a la más reciente: las pendientes por defecto, o las resueltas o todas (`Resolved`, `All`). `403` si el usuario no es un Verificador habilitado. |
 | DisputesController | GET | `/api/v1/disputes/{id}/evidence` | Retorna la disputa con la evidencia del certificado en revisión. Solo su revisor (`403` en otro caso). |
-| DisputesController | PATCH | `/api/v1/disputes/{id}/resolve` (ResolveDisputeResource) | Aplica la resolución del revisor: en una revisión de certificado, `Upheld` lo verifica y `Overturned` lo rechaza. `400` si el `outcome` no es coherente con el origen o faltan las observaciones, `403` si no es el revisor asignado y `409` si la disputa ya se resolvió o el certificado ya no está en estado sospechoso. |
+| VerificationCaseReportsController | POST | `/api/v1/verification-cases/{id}/report` (ReportVerificationCaseResource) | Reporta la decisión de un caso resuelto y abre una disputa `USER_REPORT` contra el Verificador que decidió, asignada a un Verificador senior, que recibe una notificación push (US46). Responde `201` con un `UserReportResource` reducido (`id`, `status`, `verificationCaseId`, `reason`), que no revela qué Verificador revisará el reporte. `400 ReportReasonRequired` o `ReportReasonTooLong`, `403 NotCaseOwner` si no es el estudiante dueño del caso, `404 CaseNotFound` y `409 CaseNotResolved`, `CaseAlreadyReported` u `OwnDecisionNotReportable` (quien reporta fue quien decidió). |
+| DisputesController | PATCH | `/api/v1/disputes/{id}/resolve` (ResolveDisputeResource) | Aplica la resolución del revisor: en una revisión de certificado, `Upheld` lo verifica y `Overturned` lo rechaza; en un reporte, `Dismissed` lo desestima y `Sanctioned` sanciona al Verificador reportado (−25 de confiabilidad). Las observaciones son obligatorias. `400` si el `outcome` no es coherente con el origen o faltan las observaciones, `403` si no es el revisor asignado y `409` si la disputa ya se resolvió o el certificado ya no está en estado sospechoso. |
 
 **Transformers / Assemblers**
 
@@ -4447,13 +4572,14 @@ El endpoint de evidencia consulta directamente a Credential Verification, sin co
 | Nombre | Descripción | Resumen de Lógica |
 |---|---|---|
 | EscalateCertificateReviewEventHandler | Procesa la escalación automática de un certificado `SUSPICIOUS`. | Reacciona al evento `CertificateFlaggedSuspicious` de Credential Verification y envía `EscalateCertificateReviewCommand`: crea la disputa con `sourceType = CERTIFICATE_REVIEW` (una sola por certificado, aunque el evento se entregue más de una vez) y le asigna un revisor mediante `DisputeReviewerSelector`, consultando a Assessment & Peer Review los Verificadores disponibles y su carga (`VerifierProfileContextFacade`) y a Reputation quiénes son senior (`ReputationContextFacade`). Sin revisor disponible, la disputa queda pendiente. |
-| ResolveDisputeCommandHandler | Procesa la resolución del revisor. | Bloquea la disputa, valida que el usuario sea el revisor asignado y el `outcome` con `DisputeResolutionValidator`, invoca `resolve()` y, en la misma transacción, aplica la decisión sobre el certificado mediante `CredentialContextFacade.resolveSuspiciousCertificate()`: `VERIFIED` si es legítimo o `REJECTED` si es fraudulento. Un certificado verificado completa en Learning Path Engine los nodos que cubre, y el estudiante recibe la notificación push de la resolución. |
+| ReportVerifierDecisionCommandHandler | Procesa el reporte de una decisión (US46). | Recibe `ReportVerifierDecisionCommand` (`caseId`, `studentId`, `reason`), consulta el caso mediante `VerificationCaseContextFacade.getReportableCase()` (Assessment & Peer Review), valida que el estudiante sea su dueño, que esté resuelto y que no se haya reportado antes, lo marca como reportado con `markReported()`, crea la disputa `USER_REPORT` contra el Verificador que decidió y le asigna un revisor con `DisputeReviewerSelector`, como en la revisión de certificados. |
+| ResolveDisputeCommandHandler | Procesa la resolución del revisor. | Bloquea la disputa, valida que el usuario sea el revisor asignado y el `outcome` con `DisputeResolutionValidator`, invoca `resolve()` y, en la misma transacción, aplica la decisión sobre el certificado mediante `CredentialContextFacade.resolveSuspiciousCertificate()`: `VERIFIED` si es legítimo o `REJECTED` si es fraudulento. Un certificado verificado completa en Learning Path Engine los nodos que cubre, y el estudiante recibe la notificación push de la resolución. En un reporte, `Sanctioned` aplica la sanción mediante `ReputationContextFacade.applySanction()` en la misma transacción, de modo que la disputa nunca queda sancionada sin que baje la confiabilidad. |
 | AssignPendingDisputesCommandHandler | Reintenta la asignación de las disputas sin revisor. | Invocado periódicamente por `PendingDisputeAssignmentScheduler`, recorre las disputas pendientes sin revisor y les asigna uno cuando ya hay Verificadores disponibles. |
 | GetDisputesByReviewerQueryHandler / GetDisputeByIdQueryHandler | Recuperan las disputas del revisor o una disputa con su evidencia. | Consultan `DisputeRepository` y, para la evidencia, la vista del certificado (`CertificateReviewView`) mediante `CredentialContextFacade`. |
 
 En la Application Layer de Moderation & Disputes, `ResolveDisputeCommandHandler` es el único punto donde la decisión del revisor se traduce en efectos sobre otro Bounded Context, de modo que Credential Verification no necesita conocer la existencia de `Dispute` como concepto.
 
-La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /api/v1/verification-cases/{id}/appeal` reabre el caso rechazado, que solo puede apelarse una vez, y lo reasigna a otro Verificador habilitado, distinto del que lo rechazó y del propio Estudiante.
+La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /api/v1/verification-cases/{id}/appeal` reabre el caso rechazado, que solo puede apelarse una vez, y lo reasigna a otro Verificador común habilitado, distinto del que lo rechazó y del propio Estudiante; su decisión es final.
 
 #### 2.6.7.4. Infrastructure Layer
 
@@ -4476,8 +4602,9 @@ La apelación (US27) se implementa dentro de Assessment & Peer Review: `POST /ap
 | CredentialContextFacade | Fachada de Credential Verification con la que Moderation & Disputes consulta la vista del certificado en revisión y aplica la resolución final. |
 | VerifierProfileContextFacade | Fachada de Assessment & Peer Review con la que obtiene los Verificadores disponibles, su carga de trabajo y si un usuario es un Verificador habilitado. |
 | ReputationContextFacade | Fachada de Reputation con la que identifica a los Verificadores senior. |
+| VerificationCaseContextFacade | Fachada de Assessment & Peer Review con la que consulta el caso reportado (`getReportableCase`: su dueño, su estado, el Verificador que decidió y la decisión y las notas) y lo marca como reportado (`markReported`). |
 
-Estas fachadas permiten que Moderation & Disputes coordine la revisión de certificados sospechosos con Credential Verification, Assessment & Peer Review y Reputation sin duplicar en su propio modelo de persistencia la información de certificados, perfiles de Verificador ni confiabilidad.
+Estas fachadas permiten que Moderation & Disputes coordine la revisión de certificados sospechosos y de los reportes con Credential Verification, Assessment & Peer Review y Reputation sin duplicar en su propio modelo de persistencia la información de certificados, perfiles de Verificador ni confiabilidad.
 
 #### 2.6.7.5. Bounded Context Software Architecture Component Level Diagrams
 
@@ -4486,7 +4613,7 @@ Estas fachadas permiten que Moderation & Disputes coordine la revisión de certi
 *C4 Model: Component Diagram del Bounded Context Moderation & Disputes*
 
 <p align="center">
-  <img src="images-doc/ModerationDisputesComponent.svg" alt="Component Diagram - Moderation & Disputes" width="1000">
+  <img src="images-doc/SkillSwapComponentModerationDisputes.png" alt="Component Diagram - Moderation & Disputes" width="1000">
 </p>
 
 *Nota.* Se detalla la segregación entre `DisputesController`, el Command/Query Service, `EscalateCertificateReviewEventHandler`, `PendingDisputeAssignmentScheduler` y el repositorio, evidenciando la escalación automática de los certificados en estado SUSPICIOUS publicada por Credential Verification, la selección del revisor con las fachadas de Assessment & Peer Review (Verificadores disponibles) y Reputation (Verificadores senior), y la resolución final aplicada sobre el certificado mediante `CredentialContextFacade`. Elaboración propia.
@@ -4720,10 +4847,10 @@ RevenueCat no es un procesador de pagos ni reemplaza a Google Play Billing: el c
 *C4 Model: Component Diagram del Bounded Context Subscription & Billing*
 
 <p align="center">
-  <img src="images-doc/SubscriptionBillingComponent.svg" alt="Component Diagram - Subscription & Billing" width="1000">
+  <img src="images-doc/SkillSwapComponentSubscriptionBilling.png" alt="Component Diagram - Subscription & Billing" width="1000">
 </p>
 
-*Nota.* Se detalla la segregación entre `SubscriptionsController`, `RevenueCatWebhookController`, el Command/Query Service, `SubscriptionExpirationScheduler` y el puerto `PaymentGateway` con sus adaptadores `RevenueCatGatewayAdapter` y `SimulatedPaymentGatewayAdapter`, evidenciando el registro idempotente de los eventos del webhook en `processed_webhook_events`, la publicación de `SubscriptionExpired` hacia Learning Path Engine y `SubscriptionContextFacade`, por la que Learning Path Engine y Assessment & Peer Review leen los límites del plan. Este Bounded Context opera de forma completamente independiente de Recognition & Incentives. Elaboración propia.
+*Nota.* Se detalla la segregación entre `SubscriptionsController`, `RevenueCatWebhookController`, el Command/Query Service, `SubscriptionExpirationScheduler` y el puerto `PaymentGateway` con sus adaptadores `RevenueCatGatewayAdapter` y `SimulatedPaymentGatewayAdapter`, evidenciando el registro idempotente de los eventos del webhook en `processed_webhook_events`, la publicación de `SubscriptionExpired` hacia Learning Path Engine y `SubscriptionContextFacade`, por la que Learning Path Engine y Assessment & Peer Review leen los límites del plan. Hoy el adaptador activo es `SimulatedPaymentGatewayAdapter`; las relaciones con RevenueCat, en naranja y discontinuas, están preparadas y se activan con `REVENUECAT_API_KEY`. Este Bounded Context opera de forma completamente independiente de Recognition & Incentives. Elaboración propia.
 
 #### 2.6.8.6. Bounded Context Software Architecture Code Level Diagrams
 
@@ -4840,11 +4967,12 @@ Esta sección presenta los elementos de optimización para motores de búsqueda 
 
 | Página | Title | Meta Description | Keywords |
 |---|---|---|---|
-| Home (`index.html`) | SkillSwap \| Verificación de Habilidades con IA | SkillSwap verifica tus habilidades con IA: sube tus certificados, recibe una ruta de certificación personalizada y demuestra lo que sabes. | verificación de habilidades, inteligencia artificial, certificaciones, ruta de aprendizaje, estudiantes universitarios, SkillSwap, Perú, empleabilidad |
-| Sobre Nosotros (`aboutUs.html`) | SkillSwap \| Sobre Nosotros | Conoce a Innovify, el equipo detrás de SkillSwap, nuestra misión, visión y las personas que hacen posible la red interuniversitaria más grande del Perú. | — |
-| Alianzas (`partnerships.html`) | SkillSwap \| Alianzas Institucionales | Afilia tu universidad a SkillSwap y ofrece a tus estudiantes verificación de habilidades con IA y certificaciones confiables. | — |
-| Registro (`signup.html`) | SkillSwap \| Registro | Regístrate en SkillSwap, sube tus certificados y deja que la IA arme tu ruta de certificación. | — |
-| Iniciar Sesión (`login.html`) | SkillSwap \| Verificación de Habilidades con IA | Inicia sesión en SkillSwap y sigue tu ruta de certificación de habilidades generada por IA. | — |
+| Home (`index.html`) | SkillSwap \| Verificación de Habilidades con IA | SkillSwap es la app para Android que certifica tus habilidades: declara tu meta, sube tus certificados, sigue tu ruta y rinde quizzes generados por IA. Gratis para empezar. | verificación de habilidades, inteligencia artificial, certificaciones, ruta de aprendizaje, estudiantes universitarios, SkillSwap, Perú, empleabilidad |
+| Sobre Nosotros (`aboutUs.html`) | SkillSwap \| Sobre Nosotros | Conoce a Innovify, el equipo detrás de SkillSwap, nuestra misión, visión y las personas que hacen posible la red interuniversitaria más grande del Perú. | SkillSwap, Innovify, sobre nosotros, about us, equipo, team, misión, visión, mission, vision |
+| Alianzas (`partnerships.html`) | SkillSwap \| Alianzas Institucionales | Afilia tu universidad a SkillSwap y ofrece a tus estudiantes verificación de habilidades con IA y certificaciones confiables. | alianzas universitarias, university partnerships, afiliación, affiliation, SkillSwap, universidades, Perú |
+| Registro (`signup.html`) | SkillSwap \| Registro | Regístrate en SkillSwap, sube tus certificados y deja que la IA arme tu ruta de certificación. | registro, sign up, SkillSwap, correo institucional .edu.pe, certificados, certificates |
+| Iniciar Sesión (`login.html`) | SkillSwap \| La Red Interuniversitaria Más Grande del Perú | Inicia sesión en SkillSwap y sigue tu ruta de certificación de habilidades generada por IA. | iniciar sesión, log in, SkillSwap, cuenta, account, correo institucional |
+| Términos y Condiciones (`terms.html`) | SkillSwap \| Términos y Condiciones | Términos y Condiciones de Uso de SkillSwap: servicio, cuentas, SkillCredits, verificación humana, datos personales (Ley 29733) y nuestro compromiso ético. | términos y condiciones, terms and conditions, SkillSwap, privacidad, privacy, Ley 29733, SkillCredits, ética profesional |
 
 *Nota.* Elaboración propia.
 
@@ -4861,7 +4989,7 @@ Para la publicación de la aplicación móvil en Google Play se definieron los s
 | App Title | SkillSwap: Valida tus habilidades |
 | App Subtitle (descripción corta) | Convierte tus certificados en habilidades verificadas con IA y revisión de pares. |
 | App Keywords | verificación de habilidades, certificados, ruta de aprendizaje, quiz con IA, empleabilidad, estudiantes universitarios, prácticas, Perú |
-| App Description | SkillSwap ayuda a los estudiantes universitarios a demostrar lo que saben, no solo lo que estudiaron. Declara tu meta profesional y la IA arma una ruta de certificación con tus certificados previos; valida cada habilidad con quizzes generados por IA y, si lo necesitas, con la revisión de un Verificador. Los Verificadores ganan SkillCredits por cada caso resuelto y los Verificadores senior revisan las apelaciones para cuidar la calidad del proceso. |
+| App Description | SkillSwap ayuda a los estudiantes universitarios a demostrar lo que saben, no solo lo que estudiaron. Declara tu meta profesional y la IA arma una ruta de certificación con tus certificados previos; valida cada habilidad con quizzes generados por IA y, si lo necesitas, con la revisión de un Verificador. Los Verificadores ganan SkillCredits por cada caso resuelto y los Verificadores senior resuelven los certificados sospechosos y los reportes de decisiones para cuidar la calidad del proceso. |
 | Categoría | Educación |
 
 *Nota.* Elaboración propia.
@@ -4940,7 +5068,7 @@ El Landing Page está desplegado en: [https://aplicaciones-dispositivos-moviles.
 
 ### 3.1.4. Mobile Applications UX/UI Design
 
-Esta sección presenta el diseño visual y de interacción de las aplicaciones móviles (Android Nativo y Flutter), cubriendo las pantallas core de los dos roles: registro, suscripción e inicio de sesión, declaración de la meta, carga de certificado, consulta de la ruta de aprendizaje y resolución del quiz (Estudiante); y gestión de casos de verificación, SkillCredits y examen de ingreso (Verificador). Las apelaciones y los certificados con riesgo documental alto los revisa un Verificador senior.
+Esta sección presenta el diseño visual y de interacción de las aplicaciones móviles (Android Nativo y Flutter), cubriendo las pantallas core de los dos roles: registro, suscripción e inicio de sesión, declaración de la meta, carga de certificado, consulta de la ruta de aprendizaje y resolución del quiz (Estudiante); y gestión de casos de verificación, SkillCredits y la pantalla «Cómo ser Verificador», con los requisitos del rol (Verificador). Las apelaciones las revisa otro Verificador común; los certificados con riesgo documental alto y los reportes de decisiones, un Verificador senior.
 
 #### 3.1.4.1. Mobile Applications Wireframes
 
@@ -5010,7 +5138,7 @@ Esta sección presenta los Wireflows de la aplicación, uno por cada User Goal r
   <img src="images-doc/cap3-wireflow-05-certificado.png" alt="WF-05 - Subir y validar un certificado" width="1000">
 </p>
 
-*Nota.* User goal: Registrar su certificado de Coursera como evidencia del nodo para habilitar el quiz. Persona: Valeria Ramos (Estudiante) · US11, US12, US13, US14, US15, US16. Valeria sube la foto o el archivo y ML Kit extrae los datos en su dispositivo. Si todo es correcto, el quiz se habilita. Hay tres caminos alternativos: el archivo ya estaba registrado (duplicado), el contenido no cubre la habilidad del nodo (afinidad baja) o el análisis detecta riesgo documental y el caso pasa a un Verificador senior. Elaboración propia.
+*Nota.* User goal: Registrar su certificado de Coursera como evidencia del nodo para habilitar el quiz. Persona: Valeria Ramos (Estudiante) · US11, US12, US13, US14, US15, US16. Valeria sube la foto o el archivo y ML Kit extrae los datos en su dispositivo. Si todo es correcto, el quiz se habilita. Hay tres caminos alternativos: el archivo ya estaba registrado (duplicado), el contenido no cubre la habilidad del nodo (afinidad baja) o el análisis detecta riesgo documental y el caso pasa a un Verificador senior. Con las reglas finales de negocio, un certificado de riesgo bajo que cubre la habilidad completa el nodo, uno de riesgo medio lo revisa un Verificador común como un caso y solo uno de riesgo alto pasa a un Verificador senior (US15). Elaboración propia.
 
 **Figura 112**
 
@@ -5020,7 +5148,7 @@ Esta sección presenta los Wireflows de la aplicación, uno por cada User Goal r
   <img src="images-doc/cap3-wireflow-06-quiz.png" alt="WF-06 - Rendir el quiz de un nodo" width="1000">
 </p>
 
-*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber qué reforzar. Persona: Valeria Ramos (Estudiante) · US17, US18, US20, US21. Con el certificado validado, Valeria rinde el quiz de cinco preguntas. Si responde correctamente al menos cuatro (80%), aprueba y ve su diagnóstico por sub-tema. Si pierde la conexión, sus respuestas se guardan en el dispositivo y se sincronizan al volver. Si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre el caso SK-2057 para un Verificador. Elaboración propia.
+*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber qué reforzar. Persona: Valeria Ramos (Estudiante) · US17, US18, US20, US21. Con el certificado validado, Valeria rinde el quiz de cinco preguntas. Si responde correctamente al menos cuatro (80%), aprueba y ve su diagnóstico por sub-tema. Si pierde la conexión, sus respuestas se guardan en el dispositivo y se sincronizan al volver. Si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre el caso SK-2057 para un Verificador; puede volver a intentarlo, con preguntas nuevas y sin límite de intentos, tras una espera de 24 horas (plan gratuito) o 4 horas (plan mensual). Elaboración propia.
 
 **Figura 113**
 
@@ -5054,7 +5182,7 @@ Esta sección presenta los mock-ups de alta fidelidad de la aplicación, resulta
   <img src="images-doc/cap3-mobile-mockups-verificador.png" alt="Mock-ups de la aplicación móvil - Verificador" width="1000">
 </p>
 
-*Nota.* Pantallas del Verificador. El acceso al rol se habilita al completar en la propia ruta el nodo de la habilidad; el home prioriza los casos por urgencia del plazo y aplica revisión ciega ("Estudiante anónimo") para reducir el sesgo; la revisión del caso combina la evidencia, el puntaje preliminar de la IA con su nivel de confianza y una rúbrica de 4 niveles que sirve de guía para la decisión, que el Verificador registra como aprobación o rechazo con sus observaciones; y la billetera muestra los SkillCredits ganados, su historial y la tienda de beneficios, que ofrece cuatro beneficios canjeables: la insignia (200 SkillCredits), el certificado de contribución (300 SkillCredits), la ruta avanzada (500 SkillCredits) y la certificación patrocinada (1 500 SkillCredits). Elaboración propia.
+*Nota.* Pantallas del Verificador. La pantalla 04b «Cómo ser Verificador» muestra al Estudiante que aún no es Verificador los requisitos reales del rol: completar toda su ruta y aprobar la demostración final con 70 o más, con lo que queda habilitado en todas las habilidades de esa ruta; no existe un examen de ingreso. El home prioriza los casos por urgencia del plazo y aplica revisión ciega ("Estudiante anónimo") para reducir el sesgo; la revisión del caso combina la evidencia, el puntaje preliminar de la IA con su nivel de confianza y una rúbrica de 4 niveles que sirve de guía para la decisión, que el Verificador registra como aprobación o rechazo con sus observaciones; y la billetera muestra los SkillCredits ganados, su historial y la tienda de beneficios, que ofrece cuatro beneficios canjeables: la insignia (200 SkillCredits), el certificado de contribución (300 SkillCredits), la ruta avanzada (500 SkillCredits) y la certificación patrocinada (1 500 SkillCredits). Elaboración propia.
 
 #### 3.1.4.4. Mobile Applications User Flow Diagrams
 
@@ -5088,7 +5216,7 @@ Esta sección presenta los User Flows de la aplicación, uno por cada User Goal 
   <img src="images-doc/cap3-userflow-03-subir-certificado.png" alt="User Flow para subir y validar un certificado" width="1000">
 </p>
 
-*Nota.* User goal: Registrar su certificado para que la plataforma lo valide y le habilite el quiz del nodo (Estudiante · US11 a US16). Desde el nodo disponible, el Estudiante toma una foto o sube el archivo y la verificación avanza de forma automática. Si el certificado es validado, se habilita el quiz. Las rutas alternativas cubren un archivo ya usado (duplicado), un certificado que no cubre la habilidad del nodo (afinidad baja, con opción de subir otro) y un riesgo documental alto, que deriva el certificado a revisión manual de un Verificador senior. Elaboración propia.
+*Nota.* User goal: Registrar su certificado para que la plataforma lo valide y le habilite el quiz del nodo (Estudiante · US11 a US16). Desde el nodo disponible, el Estudiante toma una foto o sube el archivo y la verificación avanza de forma automática. Si el certificado es validado, se habilita el quiz. Las rutas alternativas cubren un archivo ya usado (duplicado), un certificado que no cubre la habilidad del nodo (afinidad baja, con opción de subir otro) y un riesgo documental alto, que deriva el certificado a revisión manual de un Verificador senior. Con las reglas finales de negocio, un certificado de riesgo bajo que cubre la habilidad completa el nodo y uno de riesgo medio lo revisa un Verificador común como un caso (US15). Elaboración propia.
 
 **Figura 119**
 
@@ -5098,7 +5226,7 @@ Esta sección presenta los User Flows de la aplicación, uno por cada User Goal 
   <img src="images-doc/cap3-userflow-04-rendir-quiz.png" alt="User Flow para rendir el quiz de un nodo" width="1000">
 </p>
 
-*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber exactamente qué reforzar (Estudiante · US17, US18, US20, US21). Con el certificado validado, el Estudiante rinde el quiz. Si pierde la conexión, sus respuestas se guardan en el dispositivo y el quiz continúa al recuperarla. El quiz tiene cinco preguntas: si responde correctamente al menos cuatro (80%), aprueba el nodo; si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre automáticamente un caso de revisión asignado a un Verificador. Elaboración propia.
+*Nota.* User goal: Demostrar con un quiz que domina la habilidad del nodo y saber exactamente qué reforzar (Estudiante · US17, US18, US20, US21). Con el certificado validado, el Estudiante rinde el quiz. Si pierde la conexión, sus respuestas se guardan en el dispositivo y el quiz continúa al recuperarla. El quiz tiene cinco preguntas: si responde correctamente al menos cuatro (80%), aprueba el nodo; si no alcanza el mínimo, ve el sub-tema exacto a reforzar y se abre automáticamente un caso de revisión asignado a un Verificador; puede volver a intentarlo, sin límite de intentos, tras una espera de 24 horas (plan gratuito) o 4 horas (plan mensual). Elaboración propia.
 
 **Figura 120**
 
@@ -5221,7 +5349,7 @@ El despliegue abarca los tres productos digitales de la solución:
 
 - **Web Services:** desde el 31 de octubre de 2026, una instancia **Amazon EC2** (`t3.small`, región `us-east-1`) con **Docker Compose**: el contenedor del backend, **PostgreSQL 16** y **Caddy** como proxy inverso con HTTPS automático, publicados en `https://skillswap-innovify.duckdns.org`. Hasta esa fecha, y durante el Sprint 1, el backend y su base de datos estuvieron en **Render** (plan gratuito), hasta que la base de datos gratuita expiró. El detalle del cambio está en 4.2.2.8.
 - **Landing Page:** sitio estático (HTML5/CSS3/JavaScript) publicado con **GitHub Pages** desde la rama `main` del repositorio `SkillSwap-LandingPage`.
-- **Aplicaciones móviles:** la app nativa del Estudiante (Kotlin / Jetpack Compose, versión 1.3) y la app Flutter del Verificador (versión 1.0.1) se distribuyen como APK mediante **GitHub Releases**, con descarga directa desde el Landing Page; la app del Estudiante también se distribuye con **Firebase App Distribution**, en el proyecto `skillswap-moviles`, mediante subida manual a un grupo de probadores llamado `equipo`. Las dos apps consumen el backend desplegado en AWS: la nativa desde su versión 1.2 y la Flutter desde el PR #7 de su repositorio (9 de noviembre de 2026). El procedimiento y las evidencias están en 4.2.2.8.
+- **Aplicaciones móviles:** la app nativa del Estudiante (Kotlin / Jetpack Compose, versión 1.7, publicada el 4 de diciembre de 2026) y la app Flutter del Verificador (versión 1.2.1, publicada el 4 de diciembre de 2026 con los cambios del Sprint 3, las notificaciones push y la revisión de las demostraciones finales) se distribuyen como APK mediante **GitHub Releases**, con descarga directa desde el Landing Page; la app del Estudiante también se distribuye con **Firebase App Distribution**, en el proyecto `skillswap-moviles`, mediante subida manual a un grupo de probadores llamado `equipo`. Las dos apps consumen el backend desplegado en AWS: la nativa desde su versión 1.2 y la Flutter desde el PR #7 de su repositorio (9 de noviembre de 2026). El procedimiento y las evidencias están en 4.2.2.8.
 
 El Landing Page es un sitio estático independiente de la aplicación móvil, por lo que no se incluye en el Deployment Diagram de este apartado.
 
@@ -5275,10 +5403,10 @@ El Landing Page es un sitio estático independiente de la aplicación móvil, po
 *Deployment Diagram de SkillSwap (C4 Model)*
 
 <p align="center">
-  <img src="images-doc/SkillSwapDeployment.svg" alt="Deployment Diagram de SkillSwap" width="900">
+  <img src="images-doc/SkillSwapDeployment.png" alt="Deployment Diagram de SkillSwap" width="900">
 </p>
 
-*Nota.* Aplicaciones Android nativa (v1.2, distribuida con Firebase App Distribution) y cross-platform (instalada como APK) como clientes de la API por HTTPS; instancia EC2 `t3.small` de AWS con Docker Compose, donde Caddy publica `skillswap-innovify.duckdns.org` con HTTPS y reenvía las peticiones al contenedor de la API Spring Boot (JRE 21), que usa el contenedor de PostgreSQL 16 por la red interna; y los servicios externos DuckDNS, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat, con el cobro simulado). Es el mismo diagrama de la Figura 74; el procedimiento de despliegue en AWS está en 4.2.2.8. Elaboración propia.
+*Nota.* Aplicaciones Android nativa (versión 1.7 en GitHub Releases; también se distribuye con Firebase App Distribution) y cross-platform (versión 1.2.1, instalada como APK desde GitHub Releases) como clientes de la API por HTTPS; instancia EC2 `t3.small` de AWS con Docker Compose, donde Caddy publica `skillswap-innovify.duckdns.org` con HTTPS y reenvía las peticiones al contenedor de la API Spring Boot (JRE 21), que usa el contenedor de PostgreSQL 16 por la red interna; y los servicios externos DuckDNS, GitHub Releases, Firebase App Distribution, Cloudinary, Brevo (Email API), Firebase Cloud Messaging, Gemini API y Google Play Billing (vía RevenueCat, con el cobro simulado). Es el mismo diagrama de la Figura 74; el procedimiento de despliegue en AWS está en 4.2.2.8. Elaboración propia.
 
 ---
 
@@ -5818,7 +5946,7 @@ Todos los endpoints del Sprint 1 están documentados con **OpenAPI 3.1** (`Skill
 | PATCH | `/api/v1/learning-paths/{pathId}/pause` | pause-learning-path | Sí (Student dueño) | Path: `pathId` | `200` `LearningPathResource` · `403` · `404` · `409` `PathNotActive` |
 | PATCH | `/api/v1/learning-paths/{pathId}/resume` | resume-learning-path | Sí (Student dueño) | Path: `pathId` | `200` `LearningPathResource` · `403` · `404` · `409` `PathNotPaused` o `PlanLimitReached` |
 | POST | `/api/v1/path-nodes/{nodeId}/assessment-blueprint` | generate-blueprint | Sí (Student) | Path: `nodeId` | `201` `AssessmentBlueprintResource` (sin respuestas correctas ni preguntas de intentos anteriores) · `403` · `404` · `409` nodo bloqueado o completado · `503` IA no disponible |
-| POST | `/api/v1/path-nodes/{nodeId}/certificate` | link-certificate | Sí (Student dueño) | Path: `nodeId`; Body: `certificateId` | `200` `CertificateLinkResource` (`affinity`, `threshold`, `assessmentEnabled`) · `403` · `404` · `409` `CertificateNotVerified` o `NodeAlreadyCompleted` · `422` `CertificateSkillMismatch` con `suggestedNodes` |
+| POST | `/api/v1/path-nodes/{nodeId}/certificate` | link-certificate | Sí (Student dueño) | Path: `nodeId`; Body: `certificateId` | `200` `CertificateLinkResource` (`affinity`, `threshold`, `assessmentEnabled`; con las reglas finales de negocio del 04/12/2026, además `certificateStatus` y `verificationCaseId`) · `403` · `404` · `409` `CertificateNotVerified` o `NodeAlreadyCompleted` (y, con las reglas finales, `CertificateUnderReview` o `NodeHasOpenCase`) · `422` `CertificateSkillMismatch` con `suggestedNodes` |
 | GET | `/api/v1/advanced-path-unlocks` | list-advanced-path-unlocks | Sí (Student) | — | `200` arreglo de `AdvancedPathUnlockResource` |
 | POST | `/api/v1/assessment-attempts` | submit-attempt | Sí (Student) | Body: `blueprintId`, `selectedAnswers` (5 enteros entre 0 y 3) | `201` `AssessmentAttemptResource` (con `passed` y, si no aprueba, `verificationCaseId`; con `planLimitReached` y sin caso si se agotaron los escalamientos del mes) · `400` · `403` · `404` · `409` |
 | GET | `/api/v1/assessment-attempts/{attemptId}` | get-attempt | Sí | Path: `attemptId` | `200` `AssessmentAttemptResource` · `403` · `404` |
@@ -5827,14 +5955,14 @@ Todos los endpoints del Sprint 1 están documentados con **OpenAPI 3.1** (`Skill
 | PUT | `/api/v1/verification-cases/{caseId}/evidence` | attach-evidence | Sí (Student) | Path: `caseId`; Body: `evidenceUrl` (http/https, máx. 500) | `200` `VerificationCaseResource` · `400` · `403` · `404` · `409` caso resuelto |
 | PATCH | `/api/v1/verification-cases/{caseId}/decision` | resolve-case | Sí (Verificador asignado) | Path: `caseId`; Body: `decision` (`Approved` o `Rejected`), `rubricNotes` (máx. 2000) | `200` `VerificationCaseResource` · `400` · `403` · `404` · `409` |
 | POST | `/api/v1/verification-cases/{caseId}/appeal` | appeal-case | Sí (Student dueño del caso) | Path: `caseId` | `200` `VerificationCaseResource` (reasignado a otro Verificador o `Pending`) · `403` · `404` · `409` caso no rechazado o ya apelado |
-| POST | `/api/v1/verifier-profiles` | create-verifier-profile | Sí (Student) | Body: `skillTag` | `201` perfil creado · `200` habilidad agregada · `400` · `403` · `409` |
+| POST | `/api/v1/verifier-profiles` | create-verifier-profile (retirado con las reglas finales de negocio del 04/12/2026: el perfil se crea al aprobarse la demostración final) | Sí (Student) | Body: `skillTag` | `201` perfil creado · `200` habilidad agregada · `400` · `403` · `409` |
 | GET | `/api/v1/verifier-profiles/me` | get-my-verifier-profile | Sí | — | `200` `VerifierProfileResource` · `404` |
 | PATCH | `/api/v1/verifier-profiles/me/availability` | update-availability | Sí (Verificador) | Body: `available` (booleano) | `200` `VerifierProfileResource` · `400` · `403` |
 | GET | `/api/v1/review-deadline-policies` | get-review-deadlines | Sí | — | `200` arreglo de `ReviewDeadlinePolicyResource` (plazo vigente de cada plan) |
 | PUT | `/api/v1/review-deadline-policies` | define-review-deadlines | Sí (Verificador senior) | Body: `premiumPlanHours` (máx. 48), `freePlanBusinessDays` (máx. 5) | `200` arreglo de `ReviewDeadlinePolicyResource` · `400` fuera de rango · `403` no es Verificador senior |
 | GET | `/api/v1/disputes` | list-my-disputes | Sí (Verificador) | Query: `status` (`Pending` por defecto, `Resolved` o `All`) | `200` arreglo de `DisputeResource` asignadas al usuario · `400` · `403` no es Verificador habilitado |
 | GET | `/api/v1/disputes/{id}/evidence` | get-dispute-evidence | Sí (revisor asignado) | Path: `id` | `200` `DisputeEvidenceResource` (disputa y certificado en revisión) · `403` · `404` |
-| PATCH | `/api/v1/disputes/{id}/resolve` | resolve-dispute | Sí (revisor asignado) | Path: `id`; Body: `outcome` (`Upheld` u `Overturned` en una revisión de certificado), `resolutionNotes` (obligatorias, máx. 2000) | `200` `DisputeResource` · `400` `InvalidOutcome`, `ResolutionNotesRequired` o `ResolutionNotesTooLong` · `403` · `404` · `409` ya resuelta o certificado no sospechoso |
+| PATCH | `/api/v1/disputes/{id}/resolve` | resolve-dispute | Sí (revisor asignado) | Path: `id`; Body: `outcome` (`Upheld` u `Overturned` en una revisión de certificado; con las reglas finales de negocio del 04/12/2026, `Dismissed` o `Sanctioned` en un reporte), `resolutionNotes` (obligatorias, máx. 2000) | `200` `DisputeResource` · `400` `InvalidOutcome`, `ResolutionNotesRequired` o `ResolutionNotesTooLong` · `403` · `404` · `409` ya resuelta o certificado no sospechoso |
 | GET | `/api/v1/verifier-reliabilities/{verifierUserId}` | get-reliability | Sí | Path: `verifierUserId` | `200` `VerifierReliabilityResource` · `403` · `404` |
 | GET | `/api/v1/student-employability-scores/{studentId}` | get-employability | Sí | Path: `studentId` | `200` `StudentEmployabilityResource` · `403` · `404` |
 | GET | `/api/v1/wallets/{userId}` | get-wallet | Sí | Path: `userId` | `200` `WalletResource` · `403` · `404` |
@@ -6109,8 +6237,8 @@ El objetivo del Sprint 2 es dejar completa la aplicación móvil del Estudiante 
 | US40 | Consulta de métricas de la plataforma | T64 | Pantalla de métricas | Pantalla de métricas para el Verificador senior | 5 | Becerra Ninahuanca, Luis Angel | Done |
 | US03 | Acceso mediante biometría del dispositivo | T65 | Activación del acceso biométrico | Opción para activar la huella o el reconocimiento facial con BiometricPrompt y guardado seguro de la sesión | 5 | Lopez Montalvo, Kevin Edu | Done |
 | US03 | Acceso mediante biometría del dispositivo | T66 | Inicio de sesión con biometría | Ingreso a la cuenta con la huella o el rostro del dispositivo, con la contraseña como alternativa | 3 | Lopez Montalvo, Kevin Edu | Done |
-| US28 | Programación de la demostración final | T67 | Endpoint de programación de la demostración final | Programación de la demostración final de una ruta completada en un horario disponible de un Verificador (backend) | 5 | Sulca Sánchez, Piero Angel | Done |
-| US28 | Programación de la demostración final | T68 | Pantalla de programación de la demostración | Pantalla para elegir la modalidad y el horario de la demostración final | 5 | Becerra Ninahuanca, Luis Angel | Done |
+| US28 | Programación de la demostración final | T67 | Endpoint de programación de la demostración final | Programación de la demostración final de una ruta completada, con su modalidad y su fecha (backend); las reglas finales de negocio del 04/12/2026 la reemplazan por el inicio con un plazo de entrega (US28) | 5 | Sulca Sánchez, Piero Angel | Done |
+| US28 | Programación de la demostración final | T68 | Pantalla de programación de la demostración | Pantalla para elegir la modalidad y la fecha de la demostración final; las reglas finales de negocio del 04/12/2026 la reemplazan por el aviso del plazo, el botón «Iniciar» y la cuenta regresiva (US28) | 5 | Becerra Ninahuanca, Luis Angel | Done |
 | US29 | Demostración final por video | T69 | Endpoint de entrega del video de la demostración | Recepción y almacenamiento del video de la demostración final (backend) | 8 | Alberca Saavedra, Víctor Manuel | Done |
 | US29 | Demostración final por video | T70 | Pantalla de grabación y subida del video | Grabación del video con la cámara del dispositivo y subida desde la aplicación | 8 | Komatsu Dueñas, David | Done |
 | US25 | Revisión del caso con notas de rúbrica | T71 | Pantalla de revisión del caso | Pantalla del Verificador (Flutter) para revisar un caso con la rúbrica y registrar su decisión; el backend se entregó en el Sprint 1 | 8 | Becerra Ninahuanca, Luis Angel | Done |
@@ -6422,7 +6550,7 @@ En esta imagen se presenta la captura del certificado con la cámara del disposi
 
 *Nota.* Elaboración propia.
 
-En esta imagen se presenta el detalle del nodo 2 de 7, «Programming fundamentals», ya completado. La aplicación muestra los pasos para completar un nodo (subir el certificado, la confirmación de la IA y el quiz o el proyecto) y el botón «Habilitarme como Verificador», con el mensaje que confirma que el Estudiante quedó habilitado como Verificador de esa habilidad.
+En esta imagen se presenta el detalle del nodo 2 de 7, «Programming fundamentals», ya completado. La aplicación muestra los pasos para completar un nodo (subir el certificado, la confirmación de la IA y el quiz o el proyecto) y el botón «Habilitarme como Verificador», con el mensaje que confirma que el Estudiante quedó habilitado como Verificador de esa habilidad. Con las reglas finales de negocio del 4 de diciembre de 2026, este botón se retira: el Estudiante queda habilitado al completar toda su ruta y aprobar la demostración final con 70 o más.
 
 **Figura 144**
 
@@ -6523,15 +6651,15 @@ Los endpoints incorporados en el Sprint 2 se documentan con OpenAPI 3.1 mediante
 | GET | `/api/v1/metrics/demand` | Consultar las habilidades más pedidas y las certificaciones más subidas (US40) | Sí (Verificador senior) | Query: `from` y `to` (`yyyy-MM-dd`, últimos 30 días por defecto, máximo 366) · `limit` (1 a 50, por defecto 10) | `200` métricas de demanda · `400` · `403` no es Verificador senior |
 | GET | `/api/v1/metrics/difficulty` | Consultar las habilidades con más fallos y los sub-temas más débiles (US40) | Sí (Verificador senior) | Los mismos parámetros de `demand` | `200` métricas de dificultad · `400` · `403` |
 | GET | `/api/v1/metrics/verifiers` | Consultar a los Verificadores ordenados por confiabilidad (US40) | Sí (Verificador senior) | Query: `order` (`asc` o `desc`, por defecto `desc`) | `200` actividad y confiabilidad de los Verificadores · `400` · `403` |
-| POST | `/api/v1/final-demonstrations` | Programar la demostración final de una ruta completada (US28) | Sí (Student dueño de la ruta) | Body: `learningPathId`, `modality` (`AdvancedProject` o `SupervisedExam`) y `scheduledAt` (ISO-8601 en UTC, con al menos 24 horas de anticipación) | `201` demostración programada y Verificador asignado (habilitado en una habilidad de la ruta, disponible y con menos carga) · `400` · `403` · `404` · `409` ruta no completada, fecha con menos de 24 horas, sin Verificador disponible o ya hay una demostración programada, entregada o aprobada |
+| POST | `/api/v1/final-demonstrations` | Iniciar la demostración final de una ruta completada (US28; con las reglas finales de negocio del 04/12/2026 se inicia en ese momento, sin `scheduledAt`, con un plazo de 3 días o 24 horas según la modalidad) | Sí (Student dueño de la ruta) | Body: `learningPathId` y `modality` (`AdvancedProject` o `SupervisedExam`) | `201` `FinalDemonstrationResource` con `startedAt`, `dueAt` e `instructions`, y Verificador asignado (habilitado en una habilidad de la ruta, disponible y con menos carga) · `400` `InvalidModality` · `403` `NotPathOwner` · `404` `LearningPathNotFound` · `409` `PathNotCompleted`, `NoVerifierAvailable` o `DemonstrationAlreadyActive` |
 | GET | `/api/v1/final-demonstrations/me` | Consultar las demostraciones del Estudiante, la más reciente primero (US28) | Sí (Student) | — | `200` lista de demostraciones |
 | GET | `/api/v1/final-demonstrations/assigned` | Consultar las demostraciones asignadas al Verificador, la más próxima primero (US29) | Sí (Verificador) | — | `200` lista (vacía si no es Verificador) |
 | GET | `/api/v1/final-demonstrations/{id}` | Consultar una demostración (US28) | Sí (Student dueño o Verificador asignado) | Path: `id` | `200` · `403` · `404` |
-| PATCH | `/api/v1/final-demonstrations/{id}/reschedule` | Reprogramar una demostración programada (US28) | Sí (Student dueño) | Path: `id` · Body: `scheduledAt` | `200` · `400` · `403` · `404` · `409` fecha con menos de 24 horas o la demostración ya no está programada |
-| PATCH | `/api/v1/final-demonstrations/{id}/cancel` | Cancelar una demostración programada (US28) | Sí (Student dueño) | Path: `id` | `200` · `403` · `404` · `409` la demostración ya no está programada |
-| POST | `/api/v1/final-demonstrations/{id}/video` | Subir el video de la demostración (US29) | Sí (Student dueño) | Path: `id` · Body: `multipart/form-data`, parte `file` (MP4, WebM o QuickTime, hasta 25 MB); se puede reemplazar hasta que el Verificador lo revise | `200` estado `VideoSubmitted` · `400` sin archivo · `403` · `404` · `409` cancelada, aprobada o rechazada · `413` más de 25 MB · `415` formato no admitido · `502` falla del almacenamiento |
+| PATCH | `/api/v1/final-demonstrations/{id}/reschedule` | Cambiar la fecha de una demostración programada (US28; retirado con las reglas finales de negocio del 04/12/2026) | Sí (Student dueño) | Path: `id` · Body: `scheduledAt` | `200` · `400` · `403` · `404` · `409` fecha con menos de 24 horas o la demostración ya no está programada |
+| PATCH | `/api/v1/final-demonstrations/{id}/cancel` | Cancelar una demostración iniciada mientras no se haya enviado el video (US28) | Sí (Student dueño) | Path: `id` | `200` · `403` · `404` · `409` la demostración ya no está en estado `Scheduled` |
+| POST | `/api/v1/final-demonstrations/{id}/video` | Subir el video de la demostración (US29) | Sí (Student dueño) | Path: `id` · Body: `multipart/form-data`, parte `file` (MP4, WebM o QuickTime, hasta 25 MB); se puede reemplazar hasta que el Verificador lo revise | `200` estado `VideoSubmitted` · `400` sin archivo · `403` · `404` · `409` cancelada, aprobada, rechazada o vencida, o `DemonstrationDeadlinePassed` después de `dueAt` · `413` más de 25 MB · `415` formato no admitido · `502` falla del almacenamiento |
 | GET | `/api/v1/final-demonstrations/{id}/video` | Obtener el enlace temporal (15 minutos) del video (US29) | Sí (Student dueño o Verificador asignado) | Path: `id` | `200` enlace · `403` · `404` sin demostración o sin video |
-| PATCH | `/api/v1/final-demonstrations/{id}/review` | Calificar el video con la rúbrica (US29) | Sí (Verificador asignado) | Path: `id` · Body: `score` (0 a 100; 70 o más aprueba) y `feedback` (hasta 1000 caracteres, obligatorio si rechaza) | `200` · `400` puntaje o retroalimentación inválidos · `403` · `404` · `409` el video no se entregó o ya fue revisado; el Estudiante recibe una notificación push de aprobación o rechazo |
+| PATCH | `/api/v1/final-demonstrations/{id}/review` | Calificar el video de 0 a 100 (US29) | Sí (Verificador asignado) | Path: `id` · Body: `score` (0 a 100; 70 o más aprueba) y `feedback` (hasta 1000 caracteres, obligatorio si rechaza) | `200` · `400` puntaje o retroalimentación inválidos · `403` · `404` · `409` el video no se entregó o ya fue revisado; el Estudiante recibe una notificación push de aprobación o rechazo |
 
 *Nota.* Endpoints implementados a la fecha (tasks T46, T52, T54, T56, T57, T59, T61, T63, T67 y T69). `GET /api/v1/reevaluations/candidates` se agregó con el PR #37 del backend para la pantalla de reevaluación de la app Flutter (T60); al 11 de noviembre de 2026 figura en la especificación OpenAPI publicada en AWS (`/v3/api-docs`, operación `getCandidates` del grupo `Reevaluations`). El acceso con biometría (US03) no agrega endpoints, porque se resuelve en el dispositivo. La demostración final (US28 y US29, tasks T67 y T69) se calcula con la rúbrica de 0 a 100 y acredita SkillCredits al Verificador que la revisa. Elaboración propia.
 
@@ -6606,13 +6734,13 @@ Durante el Sprint 2 el backend cambió de entorno de despliegue. El 31 de octubr
 | Repositorio | `SkillSwap-MobileApp` | `SkillSwap-MobileApp-Flutter` |
 | Tecnología | Kotlin / Jetpack Compose | Flutter / Dart |
 | Identificador de la app | `com.innovify.skillswap` | `com.innovify.skillswap_verifier` |
-| Versión | 1.3, disponible en GitHub Releases al 12 de noviembre de 2026; la versión 1.2 (código de versión 2), desde el 1 de noviembre de 2026, se publicó en Firebase App Distribution según confirmó el equipo el 11 de noviembre de 2026; la captura de la Figura 153 corresponde a la versión 1.2 (código de versión 2) | 1.0.1, disponible en GitHub Releases al 12 de noviembre de 2026 |
+| Versión | 1.4 (código de versión 4), disponible en GitHub Releases desde el 13 de noviembre de 2026 (etiqueta `v1.4`); la versión 1.3, del 12 de noviembre de 2026, fue la del cierre del AV2, y la versión 1.2 (código de versión 2), desde el 1 de noviembre de 2026, se publicó en Firebase App Distribution según confirmó el equipo el 11 de noviembre de 2026; la captura de la Figura 153 corresponde a la versión 1.2 (código de versión 2) | 1.0.2, disponible en GitHub Releases desde el 13 de noviembre de 2026 (etiqueta `v1.0.2`); la versión 1.0.1, del 12 de noviembre de 2026, fue la del cierre del AV2 |
 | Android mínimo | Android 10 (API 29) | El que define Flutter para el proyecto (`flutter.minSdkVersion`) |
 | Plataforma de distribución | GitHub Releases (descarga directa del APK) y Firebase App Distribution, proyecto `skillswap-moviles` | GitHub Releases (descarga directa del APK) |
 | Método de publicación | APK adjunto a un release de GitHub con el nombre `skillswap-student.apk`; subida manual del APK en la consola de Firebase | APK adjunto a un release de GitHub con el nombre `skillswap-verificador.apk` |
 | Grupo de probadores | Descarga abierta desde el Landing Page, sin invitación (GitHub Releases); grupo `equipo` en Firebase | Descarga abierta desde el Landing Page, sin invitación |
 | Backend que consume | `https://skillswap-innovify.duckdns.org` (AWS), configurado en `RetrofitClient` desde el PR #23 (commit `ea1753a`, 1 de noviembre de 2026) | `https://skillswap-innovify.duckdns.org` (AWS), configurado en `lib/shared/infrastructure/network/api_config.dart` desde el PR #7 (commit `907f7c8`, 9 de noviembre de 2026) |
-| Estado | Versión 1.3 disponible para descarga directa desde el Landing Page; la versión 1.0 se distribuyó y se descargó en un dispositivo físico, y la versión 1.2, que consume el backend en AWS, se publicó en Firebase App Distribution (confirmación del equipo, 11 de noviembre de 2026) | Versión 1.0.1 disponible para descarga directa desde el Landing Page, con siete pantallas del Verificador integradas en `develop` y cliente configurado con el backend en AWS |
+| Estado | Versión 1.4 disponible para descarga directa mediante el enlace del último release que usa el Landing Page; la versión 1.0 se distribuyó y se descargó en un dispositivo físico, y la versión 1.2, que consume el backend en AWS, se publicó en Firebase App Distribution (confirmación del equipo, 11 de noviembre de 2026) | Versión 1.0.2 disponible para descarga directa desde el Landing Page, con siete pantallas del Verificador integradas en `develop` y cliente configurado con el backend en AWS |
 | Enlace de descarga directa | [`skillswap-student.apk`](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp/releases/latest/download/skillswap-student.apk) (unos 84 MB) | [`skillswap-verificador.apk`](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter/releases/latest/download/skillswap-verificador.apk) (unos 54 MB) |
 
 *Nota.* El identificador y la versión de la app nativa se toman de `app/build.gradle.kts`, y los de la app Flutter, de `android/app/build.gradle.kts` y `pubspec.yaml`, en la rama `develop` de cada repositorio. La URL del backend vigente desde el 31 de octubre de 2026 es la de AWS, y las dos apps apuntan a ella; las pruebas de integración de ambas apps contra ella quedan pendientes. Elaboración propia.
@@ -6631,9 +6759,9 @@ Durante el Sprint 2 el backend cambió de entorno de despliegue. El 31 de octubr
 
 La app se instaló desde Firebase en un dispositivo físico y se conectó al backend, que entonces estaba desplegado en Render (ver 4.2.1.8), con el que se probó el flujo del Estudiante del Sprint 2. Como el plan gratuito de Render suspendía el servicio tras 15 minutos sin tráfico, la primera pantalla de la sesión podía tardar en responder. Desde el 31 de octubre de 2026 el backend está en AWS, como se describe al inicio de esta sección, y la versión 1.2 (código de versión 2), que apunta a ese backend, ya está publicada en Firebase App Distribution con este mismo procedimiento, según confirmó el equipo el 11 de noviembre de 2026. El archivo `google-services.json` no se sube al repositorio, que es público, sino que se comparte entre el equipo por un canal privado.
 
-Del lado del Verificador, la app Flutter (`com.innovify.skillswap_verifier`, versión 1.0.1) tiene sus siete pantallas (T58, T60, T62, T64, T71, T72 y T76) integradas en la rama `develop` de su repositorio, su cliente HTTP apunta al backend en AWS desde el PR #7 (9 de noviembre de 2026) y se distribuye como APK mediante GitHub Releases.
+Del lado del Verificador, la app Flutter (`com.innovify.skillswap_verifier`, versión 1.0.2) tiene sus siete pantallas (T58, T60, T62, T64, T71, T72 y T76) integradas en la rama `develop` de su repositorio, su cliente HTTP apunta al backend en AWS desde el PR #7 (9 de noviembre de 2026) y se distribuye como APK mediante GitHub Releases.
 
-**Descarga directa con GitHub Releases:** para que cualquier persona pueda instalar las aplicaciones sin una invitación, el equipo publica cada APK como un *release* en el repositorio de la app. El Landing Page enlaza al archivo del último release (`releases/latest/download/<archivo>`), por lo que, al publicar una nueva versión, basta con adjuntar el APK con el mismo nombre. Al 12 de noviembre de 2026 están disponibles la versión 1.3 de la app nativa del Estudiante (`skillswap-student.apk`, unos 84 MB) y la versión 1.0.1 de la app Flutter del Verificador (`skillswap-verificador.apk`, unos 54 MB); se comprobó que ambos enlaces descargan el archivo.
+**Descarga directa con GitHub Releases:** para que cualquier persona pueda instalar las aplicaciones sin una invitación, el equipo publica cada APK como un *release* en el repositorio de la app. El Landing Page enlaza al archivo del último release (`releases/latest/download/<archivo>`), por lo que, al publicar una nueva versión, basta con adjuntar el APK con el mismo nombre. Al cierre del AV2 (12 de noviembre de 2026) estaban publicadas la versión 1.3 de la app nativa del Estudiante y la versión 1.0.1 de la app Flutter del Verificador, que son las que muestran las Figuras 155 y 156. Desde el 13 de noviembre de 2026 están disponibles la versión 1.4 (`skillswap-student.apk`, unos 84 MB) y la versión 1.0.2 (`skillswap-verificador.apk`, unos 54 MB), que se documentan en 4.2.3.8; al 25 de noviembre de 2026 se comprobó que ambos enlaces descargan el archivo.
 
 **Procedimiento de publicación en GitHub Releases:**
 
@@ -6695,7 +6823,7 @@ Del lado del Verificador, la app Flutter (`com.innovify.skillswap_verifier`, ver
 
 *Nota.* Elaboración propia.
 
-El Landing Page sigue publicado en GitHub Pages desde la rama `main` (ver 4.1.4). En el Sprint 2 se le agregó la sección de descarga con el enlace de instalación de la app (T77). Después, el PR #13 de `SkillSwap-LandingPage` (9 de noviembre de 2026) dejó el inglés como idioma por defecto, completó las traducciones de las claves `data-i18n` y corrigió los enlaces `hreflang` de `partnerships.html`. El 12 de noviembre de 2026 se integraron los PR #15 y #16, que ofrecen la descarga directa de los APK desde GitHub Releases con un rediseño de la sección principal y un selector de rol, y muestran las versiones 1.3 del Estudiante y 1.0.1 del Verificador, y el PR #17, que deja Firebase App Distribution como opción secundaria, agrega la página de términos y condiciones en español e inglés, detecta el idioma `es-419` y suma un enlace para saltar al contenido, el foco visible y metadatos SEO. Todo ello está en `main` desde el PR #18 (12 de noviembre de 2026).
+El Landing Page sigue publicado en GitHub Pages desde la rama `main` (ver 4.1.4). En el Sprint 2 se le agregó la sección de descarga con el enlace de instalación de la app (T77). Después, el PR #13 de `SkillSwap-LandingPage` (9 de noviembre de 2026) dejó el inglés como idioma por defecto, completó las traducciones de las claves `data-i18n` y corrigió los enlaces `hreflang` de `partnerships.html`. El 12 de noviembre de 2026 se integraron los PR #15 y #16, que ofrecen la descarga directa de los APK desde GitHub Releases con un rediseño de la sección principal y un selector de rol, y muestran las versiones 1.3 del Estudiante y 1.0.1 del Verificador, y el PR #17, que deja Firebase App Distribution como opción secundaria, agrega la página de términos y condiciones en español e inglés, detecta el idioma `es-419` y suma un enlace para saltar al contenido, el foco visible y metadatos SEO. Todo ello está en `main` desde el PR #18 (12 de noviembre de 2026). El 13 de noviembre de 2026 los PR #19 y #20 actualizaron la versión mostrada de la app del Verificador a 1.0.2.
 
 **Figura 158**
 
@@ -6731,28 +6859,406 @@ En el período, los cinco repositorios suman 196 commits sin merge: 159 de Alber
 
 **Figura 160**
 
-*Gráficos de contribuciones de los repositorios durante el Sprint 2*
+*Gráfico de contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2*
 
 <p align="center">
   <img src="images-doc/github-insights-contributors-backend.png" alt="Contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2" width="900">
 </p>
 
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-WebServices-Java` (backend), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 161**
+
+*Gráfico de contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2*
+
 <p align="center">
   <img src="images-doc/github-insights-contributors-app-nativa.png" alt="Contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2" width="900">
 </p>
+
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp` (aplicación nativa del Estudiante), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 162**
+
+*Gráfico de contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2*
 
 <p align="center">
   <img src="images-doc/github-insights-contributors-flutter.png" alt="Contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2" width="900">
 </p>
 
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp-Flutter` (aplicación Flutter del Verificador), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
+
+**Figura 163**
+
+*Gráfico de contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2*
+
 <p align="center">
   <img src="images-doc/github-insights-contributors-landing.png" alt="Contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2" width="900">
 </p>
 
-*Nota.* Gráficos de Insights → Contributors de los cuatro repositorios, del 10 de octubre al 11 de noviembre de 2026. De arriba abajo: `SkillSwap-WebServices-Java`, `SkillSwap-MobileApp`, `SkillSwap-MobileApp-Flutter` y `SkillSwap-LandingPage`. Elaboración propia.
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-LandingPage` (Landing Page), del 10 de octubre al 11 de noviembre de 2026, con los commits de cada integrante por semana. Elaboración propia.
 
-En estas imágenes se presenta, para cada repositorio, el gráfico de contribuciones con los commits de cada integrante por semana durante el período del Sprint 2. La primera corresponde al backend, la segunda a la aplicación nativa del Estudiante, la tercera a la aplicación Flutter del Verificador y la cuarta al Landing Page. Los totales de commits y de Pull Requests de cada repositorio se detallan en la lista anterior; el repositorio del informe se evidencia en la sección Project Report Collaboration Insights (AV2).
+Las Figuras 160 a 163 presentan, para cada repositorio, el gráfico de contribuciones con los commits de cada integrante por semana durante el período del Sprint 2: la Figura 160 corresponde al backend, la 161 a la aplicación nativa del Estudiante, la 162 a la aplicación Flutter del Verificador y la 163 al Landing Page. Los totales de commits y de Pull Requests de cada repositorio se detallan en la lista anterior; el repositorio del informe se evidencia en la sección Project Report Collaboration Insights (AV2).
 
+
+### 4.2.3. Sprint 3
+
+#### 4.2.3.1. Sprint Planning 3
+
+El Sprint 3 es la tercera y última iteración de desarrollo. Su meta es completar la aplicación Flutter del Verificador con las tres pantallas del rol senior que seguían pendientes al cierre del Sprint 2: el plazo de actividad (US39), las disputas pendientes (US34) y los certificados sospechosos (US35), cuyo backend se entregó en el Sprint 1. Por eso las tres historias no suman Story Points nuevos, como las pantallas de historias con backend ya entregado en el Sprint 2. A ellas se suma la identidad visual de la aplicación (ícono, pantalla de lanzamiento, pantalla de bienvenida y logo en el inicio de sesión). El Sprint Planning 3 se realiza el 29 de noviembre de 2026 a las 15:00, por Google Meet, con los cinco integrantes; las cinco tasks se desarrollaron antes de la reunión, el 25 de noviembre de 2026, y la reunión las formaliza y revisa el cierre del proyecto. Después de la reunión, el 2 y el 3 de diciembre de 2026, el Sprint 3 incorporó dos frentes más: las mejoras que necesitaba la resolución de certificados sospechosos (el motivo del rechazo visible al Estudiante y la comparación con los certificados ya registrados, T83 a T85) y los requisitos de internacionalización, accesibilidad y Términos y Condiciones del enunciado en las dos aplicaciones (T86 a T93), que en el Sprint 2 habían quedado pendientes (recomendación 7 de Conclusiones).
+
+**Tabla 34**
+
+*Sprint Planning 3*
+
+| Sprint # | Sprint 3 |
+|---|---|
+| **Sprint Planning Background** | |
+| Date | 2026-11-29 |
+| Time | 03:00 PM |
+| Location | Virtual (Google Meet) |
+| Prepared By | Alberca Saavedra, Víctor Manuel |
+| Attendees (to planning meeting) | Alberca Saavedra, Víctor Manuel<br>Becerra Ninahuanca, Luis Angel<br>Lopez Montalvo, Kevin Edu<br>Komatsu Dueñas, David<br>Sulca Sánchez, Piero Angel |
+| Sprint n − 1 Review Summary | En el Sprint 2 se completaron 13 historias (57 SP) y 34 tasks (197 horas estimadas): la aplicación nativa del Estudiante quedó completa, la aplicación Flutter del Verificador llegó a 7 de sus 14 historias y el backend y las dos aplicaciones pasaron a funcionar sobre AWS. |
+| Sprint n − 1 Retrospective Summary | **Aciertos:** la aplicación del Estudiante quedó completa y se distribuyó por GitHub Releases y Firebase App Distribution; el backend se trasladó a AWS; y las versiones 1.4 y 1.0.2 del 13 de noviembre de 2026 corrigieron los problemas de experiencia de usuario detectados.<br>**Oportunidades de mejora:** al Verificador le faltaban tres pantallas del rol senior (plazo de actividad, disputas pendientes y certificados sospechosos), por lo que el Sprint 3 se concentra en la aplicación Flutter. |
+| **Sprint Goal & User Stories** | |
+| Sprint 3 Goal | Our focus is on completar la aplicación Flutter del Verificador con las pantallas de su rol senior. We believe it delivers un proceso de verificación supervisado de principio a fin desde el celular a los Verificadores senior. This will be confirmed when un Verificador senior puede, desde la aplicación instalada en un dispositivo físico, definir el plazo de actividad, consultar las disputas pendientes, leer su evidencia y resolverlas, y verificar o rechazar un certificado sospechoso. |
+| Sprint 3 Velocity | 0 SP (las historias US34, US35 y US39 ya sumaron sus Story Points en el Sprint 1) |
+| Sum of Story Points | 0 SP |
+
+*Nota.* Historias del Sprint 3: US39, US34 y US35 (Verificador, pantallas) y, después de la reunión, US16 y US01 (Estudiante, mejoras en la aplicación nativa), además de la internacionalización y la accesibilidad de las dos aplicaciones, que no corresponden a una historia del Product Backlog. Ninguna suma Story Points nuevos. Elaboración propia.
+
+**Figura 164**
+
+*Reunión de Sprint Planning 3*
+
+<p align="center">
+  <img src="images-doc/sprint-planning-3-meeting.png" alt="Reunión de Sprint Planning 3" width="900">
+</p>
+
+*Nota.* Reunión de Sprint Planning 3, realizada el 29 de noviembre de 2026 por Google Meet. Elaboración propia.
+
+#### 4.2.3.2. Aspect Leaders and Collaborators
+
+En el Sprint 3, las cinco tasks de las pantallas del Verificador senior y de su identidad visual (T78 a T82) se reparten una por integrante, porque se trabajaron en sesiones conjuntas del equipo (4.2.3.4). Komatsu Dueñas, David lidera la aplicación del Estudiante y la del Verificador, porque tiene a su cargo la internacionalización, la accesibilidad y los Términos y Condiciones de las dos aplicaciones (T86 a T93); Alberca Saavedra, Víctor Manuel lidera Moderation & Disputes, por los cambios del backend en la resolución de certificados sospechosos (T83 y T84), y el despliegue, por la publicación de las versiones 1.5, 1.6 y 1.7 de la app del Estudiante. En los demás aspectos el Sprint 3 no agrega tasks, por lo que se mantienen los líderes del Sprint 2.
+
+**Tabla 35**
+
+*Leadership-and-Collaboration Matrix del Sprint 3*
+
+| Team Member (Last Name, First Name) | GitHub Username | Learning Path Engine | Assessment & Peer Review | Moderation & Disputes | Reputation & Recognition | App móvil: Estudiante | App móvil: Verificador | Despliegue | Landing Page |
+|---|---|---|---|---|---|---|---|---|---|
+| Alberca Saavedra, Víctor Manuel | Agnizzz | | | L | | C | C | L | |
+| Becerra Ninahuanca, Luis Angel | blafyy | | | | | | C | | |
+| Lopez Montalvo, Kevin Edu | lopescamos | | | | | | C | | |
+| Komatsu Dueñas, David | dakoduz | | | | | L | L | | |
+| Sulca Sánchez, Piero Angel | psulca | | | | | | C | | |
+
+*Nota.* L = Leader, C = Collaborator. La matriz se deriva de la asignación de tasks del Sprint Backlog 3 (4.2.3.3): cada integrante tiene una de las tasks T78 a T82 de la aplicación del Verificador; Alberca Saavedra, Víctor Manuel tiene además T83 a T85 (backend, aplicación del Verificador y aplicación del Estudiante) y la publicación de las versiones 1.5, 1.6 y 1.7, y Komatsu Dueñas, David, T86 a T93 (aplicación del Estudiante y aplicación del Verificador). Elaboración propia.
+
+#### 4.2.3.3. Sprint Backlog 3
+
+El Sprint Backlog 3 reúne 16 tasks: las cinco que completan la aplicación Flutter del Verificador (T78 a T82), repartidas una por integrante; las tres que mejoran la resolución de certificados sospechosos en el backend y en las dos aplicaciones (T83 a T85); y las ocho de internacionalización, accesibilidad y Términos y Condiciones de las dos aplicaciones (T86 a T93). El tablero del Sprint 3 se gestiona en el mismo tablero de Trello del Product Backlog.
+
+**Figura 165**
+
+*Sprint Backlog 3 en Trello*
+
+<p align="center">
+  <img src="images-doc/sprint-3-trello-backlog.png" alt="Sprint Backlog 3 en Trello" width="300">
+</p>
+
+*Nota.* Lista Sprint 3 del tablero del Product Backlog en Trello, con las 16 tasks del Sprint Backlog 3 (Tabla 36), todas completadas. URL público del Board: [https://trello.com/b/sTMGwnPf/skillswap-product-backlog](https://trello.com/b/sTMGwnPf/skillswap-product-backlog). Elaboración propia.
+
+**Tabla 36**
+
+*Sprint Backlog 3*
+
+| Sprint # | Sprint 3 | | | | | | |
+|---|---|---|---|---|---|---|---|
+| **User Story** | | **Work-Item / Task** | | | | | |
+| Id | Title | Id | Title | Description | Estimation (Hours) | Assigned To | Status |
+| US39 | Definición del plazo de actividad de los Verificadores | T78 | Pantalla del plazo de actividad | Pantalla del Verificador senior (Flutter) para consultar y definir el plazo de revisión de cada plan, con validación del rango y sus pruebas; el backend se entregó en el Sprint 1 | 8 | Alberca Saavedra, Víctor Manuel | Done |
+| US34 | Consulta de disputas pendientes | T79 | Pantalla de disputas pendientes | Lista de disputas pendientes y resueltas asignadas al Verificador senior, con su bloc, modelo, repositorio y pruebas; el backend se entregó en el Sprint 1 | 8 | Becerra Ninahuanca, Luis Angel | Done |
+| US34 | Consulta de disputas pendientes | T80 | Evidencia y resolución de una disputa | Lectura de la evidencia de una disputa y registro de su resolución con notas validadas (`DisputeDetailBloc`); el backend se entregó en el Sprint 1 | 8 | Sulca Sánchez, Piero Angel | Done |
+| US35 | Resolución de certificados sospechosos | T81 | Pantalla de certificados sospechosos | Pantalla del Verificador senior para verificar o rechazar un certificado sospechoso y sus pruebas; el backend se entregó en el Sprint 1 | 8 | Komatsu Dueñas, David | Done |
+| — | Identidad visual de la aplicación del Verificador | T82 | Marca de la aplicación del Verificador | Ícono de la aplicación, pantalla de lanzamiento, pantalla de bienvenida y logo de SkillSwap con Verifier en el inicio de sesión | 5 | Lopez Montalvo, Kevin Edu | Done |
+| US16 | Consulta del estado de verificación | T83 | Motivo del rechazo de un certificado | Backend: guarda en el certificado rechazado las observaciones del Verificador senior que resolvió su disputa (migración V24) y las expone como `resolutionNotes` (PR #43); app nativa: muestra al Estudiante por qué se rechazó su certificado (PR #29); con pruebas | 6 | Alberca Saavedra, Víctor Manuel | Done |
+| US35 | Resolución de certificados sospechosos | T84 | Certificados coincidentes y comparación del titular | Backend: busca los certificados de otras cuentas con el mismo archivo, número de certificado o código de verificación y los agrega, con la comparación del nombre del titular, a la evidencia de la disputa (PR #45); app Flutter: muestra los datos que no se leyeron, la comparación del titular y los certificados ya registrados (PR #20); con pruebas | 8 | Alberca Saavedra, Víctor Manuel | Done |
+| US39 | Definición del plazo de actividad de los Verificadores | T85 | Plazo de revisión en la app del Estudiante | App nativa: muestra en el plan del Estudiante el plazo de revisión definido por el Verificador senior (PR #29), con pruebas | 4 | Alberca Saavedra, Víctor Manuel | Done |
+| — | Internacionalización de la aplicación del Estudiante | T86 | Recursos de texto en_US y es_419 | `res/values` en inglés, por defecto, y `res/values-b+es+419` en español latinoamericano (714 cadenas y 10 plurales), textos de los ViewModels desde los recursos, encabezado `Accept-Language` en las peticiones al backend e idioma por aplicación en Android 13 o superior | 6 | Komatsu Dueñas, David | Done |
+| — | Internacionalización de la aplicación del Estudiante | T87 | Traducción de las pantallas del Estudiante | Inicio de sesión, perfil, intereses y billetera; meta, confirmación de la habilidad, ruta y nodos; carga y lista de certificados; quiz, resultado, caso de verificación, miniproyecto y demostración final; plan y sus límites, con fechas en el formato del idioma | 8 | Komatsu Dueñas, David | Done |
+| US01 | Registro con correo institucional | T88 | Términos y Condiciones en el registro | Casilla obligatoria para aceptar los Términos y Condiciones y la Política de Privacidad, con enlaces a sus páginas del Landing Page; el botón para crear la cuenta se habilita solo cuando el Estudiante los acepta (validación en la aplicación) | 4 | Komatsu Dueñas, David | Done |
+| — | Internacionalización de la aplicación del Estudiante | T89 | Pruebas de localización de la app del Estudiante | `LocalizationTest` (cada cadena en inglés tiene su traducción, con los mismos marcadores) y pruebas de los textos traducidos y de la aceptación de los términos: 11 pruebas nuevas | 4 | Komatsu Dueñas, David | Done |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T90 | Configuración de l10n de la app del Verificador | `flutter_localizations` con archivos ARB en inglés (plantilla e idioma por defecto), `es_419` y `es` (332 mensajes), nombre de la app traducido y encabezado `Accept-Language` según el idioma del teléfono | 4 | Komatsu Dueñas, David | Done |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T91 | Traducción de los bounded contexts del Verificador | Componentes compartidos, fechas y errores de red; IAM, Assessment & Peer Review, Moderation & Disputes (incluidas las pantallas del Sprint 3), Recognition & Incentives y Reputation, con sus BLoCs y etiquetas del dominio | 8 | Komatsu Dueñas, David | Done |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T92 | Accesibilidad de la app del Verificador | `semanticLabel`, tooltips, `Semantics` para el lector de pantalla y áreas táctiles de 48 dp en las mismas pantallas | 6 | Komatsu Dueñas, David | Done |
+| — | Internacionalización y accesibilidad de la aplicación del Verificador | T93 | Pruebas de l10n de la app del Verificador | `l10n_test.dart` (inglés por defecto) y textos `es_419` en las pruebas del dominio y de los BLoCs | 4 | Komatsu Dueñas, David | Done |
+
+*Nota.* Las 16 tasks suman 99 horas de estimación. Al 3 de diciembre de 2026, las 16 tasks están en Done: T78 a T85, integradas en `develop` y en `main`; T86 a T93, integradas en `develop` con el PR #33 de `SkillSwap-MobileApp` (rama `feature/student-i18n-terms`) y el PR #22 de `SkillSwap-MobileApp-Flutter` (rama `feature/verifier-i18n-a11y`). T82 y T86 a T93, salvo T88, no corresponden a una historia del Product Backlog: son la identidad visual de la aplicación y los requisitos de internacionalización y accesibilidad del enunciado. Las tasks T78 a T82 se trabajaron en sesiones conjuntas del equipo (4.2.3.4). Elaboración propia.
+
+#### 4.2.3.4. Development Evidence for Sprint Review
+
+El Sprint 3 modifica el backend y las dos aplicaciones; el Landing Page solo actualiza las versiones de la tarjeta de descarga. Cada task se desarrolló en una rama de feature o de fix, con commits bajo Conventional Commits y un Pull Request hacia `develop`:
+
+* **SkillSwap-MobileApp-Flutter:** `feature/verifier-review-deadline` (PR #16, T78), `feature/verifier-disputes` (PR #17, T79), `feature/verifier-suspicious-certificates` (PR #18, T80 y T81) y `feature/verifier-app-branding` (PR #19, T82), integrados el 25 de noviembre de 2026 entre las 13:13 y las 14:20 (UTC−5); y `feature/verifier-evidence-clarity` (PR #20, T84), integrado el 2 de diciembre de 2026 y llevado a `main` con el PR #21; después, `release/v1.1.0` (PR #23, versión 1.1.0), integrado el 4 de diciembre de 2026 y llevado a `main` con el PR #24; `feature/verifier-push-notifications` (PR #25), `feature/verifier-final-demonstrations` (PR #26) y `release/v1.2.0` (PR #27, versión 1.2.0), llevados a `main` con el PR #28; y `release/v1.2.1` (PR #29, versión 1.2.1, con los videos, archivos y enlaces abiertos dentro de la app), llevado a `main` con el PR #30, todos el 4 de diciembre de 2026.
+* **SkillSwap-WebServices-Java:** `feature/credential-verification-resolution-notes` (PR #43, T83) y `feature/moderation-disputes-certificate-matches` (PR #45, T84), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #44 y #46; y `feature/verifier-push-notifications` (PR #47, notificaciones push al Verificador), integrado en `develop` y desplegado en AWS el 4 de diciembre de 2026.
+* **SkillSwap-MobileApp:** `fix/student-review-deadline` (PR #29, T83 y T85) y `chore/student-release-1-5` (PR #31, versión 1.5), integrados el 2 de diciembre de 2026 y llevados a `main` con los PR #30 y #32; después, `chore/student-release-1-6` (PR #34, versión 1.6), integrado el 3 de diciembre de 2026 y llevado a `main` con el PR #35.
+* **SkillSwap-LandingPage:** `feature/landing-version-v1.5` (PR #21, versión, tamaño y Android mínimo de las APK centralizados en `APP_INFO`) y `feature/landing-version-v1.6` (PR #23, versión 1.6 de la app del Estudiante), integrados el 3 de diciembre de 2026 y llevados a `main` con el PR #24; después, las versiones 1.1.0 (PR #25 y #26), 1.2.0 (PR #27 y #28) y 1.2.1 (PR #29 a #32) de la app del Verificador, el 4 de diciembre de 2026. La tarjeta del Estudiante pasó a la versión 1.7 con `feature/landing-version-v1.7` (PR #35), llevada a `main` con el PR #36 el 4 de diciembre de 2026.
+* **Internacionalización, accesibilidad y Términos y Condiciones:** `feature/student-i18n-terms` de `SkillSwap-MobileApp` (PR #33, 7 commits, T86 a T89) y `feature/verifier-i18n-a11y` de `SkillSwap-MobileApp-Flutter` (PR #22, 9 commits, T90 a T93), integrados en `develop` el 3 de diciembre de 2026, a las 18:16 y a las 18:15 (UTC−5), respectivamente. El de la app del Estudiante llegó a `main` con el PR #35 y se publicó en la versión 1.6; el de la app del Verificador todavía no se lleva a `main`.
+* **Reglas finales de negocio (R1 a R9), acordadas el 4 de diciembre de 2026:** `feature/rules-verifier-enablement-demo` de `SkillSwap-WebServices-Java` (PR #48), `feature/rules-student-app` de `SkillSwap-MobileApp` (PR #36) y `feature/rules-verifier-app` de `SkillSwap-MobileApp-Flutter` (PR #31), con la versión 1.3.0 de la app del Verificador en `release/v1.3.0`. La app del Estudiante con esas reglas se publicó en la versión 1.7 (`chore/student-release-1-7`, PR #38), llevada a `main` con el PR #39 el 4 de diciembre de 2026.
+
+**Tabla 37**
+
+*Commits de desarrollo en el Sprint 3*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|---|---|---|---|---|---|
+| SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `e9a85e9` | feat(assessment): read and define the review deadline of each plan | `ReviewDeadlinePolicy` y su repositorio: lectura (`GET`) y definición (`PUT`) en `/api/v1/review-deadline-policies`. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `0339f83` | feat(assessment): add ReviewDeadlineBloc with range validation | `ReviewDeadlineBloc` con la validación del rango del plazo antes de enviarlo. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `e882fed` | feat(assessment): add the activity deadline screen for senior verifiers | `review_deadline_view`: pantalla del plazo de actividad en el panel del Verificador senior. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `0c3cfce` | test(assessment): cover the review deadline model and bloc | Pruebas del modelo y del bloc del plazo. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `aea97ca` | feat(moderation): read the disputes assigned to the verifier | Modelo `Dispute` y repositorio de `GET /api/v1/disputes`. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `b45e382` | feat(moderation): add DisputesBloc for pending and resolved disputes | `DisputesBloc` con las disputas pendientes y las resueltas. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `8e333de` | feat(moderation): add the pending disputes screen to the senior panel | `disputes_view`: lista de disputas pendientes en el panel del Verificador senior. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `8b81083` | test(moderation): cover the dispute model, repository and bloc | Pruebas del modelo, del repositorio y del bloc de disputas. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `d307c41` | feat(moderation): read the evidence and resolve a dispute | Lectura de la evidencia (`GET /api/v1/disputes/{id}/evidence`) y resolución (`PATCH /api/v1/disputes/{id}/resolve`). | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `5b1f3ad` | feat(moderation): add DisputeDetailBloc with notes validation | `DisputeDetailBloc` con la validación de las notas de la resolución. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `35204f3` | feat(moderation): add the suspicious certificate screen with verify and reject | `dispute_detail_view`: pantalla del certificado sospechoso con las acciones verificar y rechazar. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `6f99ece` | test(moderation): cover the dispute evidence and resolution | Pruebas de la evidencia y de la resolución de una disputa. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `0d700a4` | feat(branding): add the SkillSwap launcher icon, launch screen and app name | Ícono de la aplicación, pantalla de lanzamiento y nombre de la app del Verificador. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `6fbe77e` | feat(branding): show a Verifier splash screen while the session is restored | `splash_view`: pantalla de bienvenida mientras se restaura la sesión. | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-app-branding | `b0978ea` | feat(branding): use the SkillSwap logo with Verifier on the login screen | Logo de SkillSwap con la marca Verifier en la pantalla de inicio de sesión. | 2026-11-25 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `5de4cf6` | feat(credential-verification): keep the reviewer's notes on a rejected certificate | El certificado rechazado al resolver su disputa conserva las observaciones del Verificador senior (hasta 500 caracteres); migración V24 (`certificates.resolution_notes`). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `126ecef` | feat(credential-verification): store the rejection reason when a certificate dispute is resolved | El motivo que el Estudiante recibe en la notificación push queda guardado en el certificado rechazado. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `cc2416e` | feat(credential-verification): expose resolutionNotes in the certificate resource | `CertificateResource` incluye `resolutionNotes` para que la app del Estudiante explique el rechazo. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `7cee134` | feat(credential-verification): find the certificates of other accounts that a certificate duplicates | `findMatchesExcludingOwner`: certificados de otras cuentas con el mismo hash de archivo, número de certificado o código de verificación. | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `4b978f7` | feat(credential-verification): expose certificate matches and the holder name comparison to reviewers | Hasta cinco certificados coincidentes, sin datos de sus dueños, y `holderNameComparison` (Match, Mismatch o NotComparable). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `65c1271` | feat(moderation-disputes): let the reviewer compare a disputed certificate with the one already registered | `GET /api/v1/disputes/{id}/evidence` agrega `matches` y `certificate.holderNameComparison` (US35). | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `03a0ba4` | feat(moderation): read the matching certificates and the holder comparison | Lectura de `matches` y `holderNameComparison` en la evidencia de la disputa. | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `5153287` | feat(moderation): show unread data, holder comparison and already registered certificates | La pantalla del certificado sospechoso muestra los datos no leídos, la comparación del titular y los certificados ya registrados. | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `4b74adf` | fix(subscription): muestra el plazo de revisión definido por el verificador senior | El plan del Estudiante muestra el plazo de revisión definido por el Verificador senior (T85). | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `9c8ad07` | feat(credential-verification): explica por qué se rechazó un certificado | Mis certificados muestra el motivo del rechazo (`resolutionNotes`) (T83). | 2026-12-02 |
+| SkillSwap-MobileApp | chore/student-release-1-5 | `eccb234` | chore(release): sube la versión a 1.5 con código 5 | Versión 1.5 (código de versión 5) de la app del Estudiante. | 2026-12-02 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `fcc9120` | feat(shared): add en-US default and es-419 string resources | Inglés por defecto en `res/values` y español latinoamericano en `res/values-b+es+419`; `Accept-Language` e idioma por aplicación en Android 13 o superior. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `29fa664` | feat(iam): show sign-in, profile, interests and wallet in the phone's language | Pantallas de IAM y billetera traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `1b9c4b2` | feat(learning-path): translate the goal, skill confirmation, path and node screens | Pantallas de Learning Path Engine traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `a482443` | feat(credential-verification): translate the certificate upload and my certificates | Pantallas de Credential Verification traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `8ade9c4` | feat(assessment): translate the quiz, result, verification case, mini-project and final demonstration | Pantallas de Assessment & Peer Review y de la demostración final traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `c017107` | feat(subscription): translate my plan, its limits and the plan limit card | Pantallas de Subscription & Billing traducidas. | 2026-12-03 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `e632ce4` | feat(iam): require accepting the terms and privacy policy at sign-up | Casilla obligatoria de Términos y Condiciones y Política de Privacidad, con enlaces al Landing Page (T88). | 2026-12-03 |
+| SkillSwap-MobileApp | chore/student-release-1-6 | `757e421` | chore(release): sube la versión a 1.6 con código 6 | Versión 1.6 (código de versión 6) de la app del Estudiante, con la internacionalización y los Términos y Condiciones. | 2026-12-03 |
+| SkillSwap-LandingPage | feature/landing-version-v1.5 | `fdffc3c` | feat(landing): centralizar versión, tamaño y Android mínimo de las APK en APP_INFO | La versión, el tamaño y el Android mínimo de cada APK se definen en un solo objeto `APP_INFO`. | 2026-12-03 |
+| SkillSwap-LandingPage | feature/landing-version-v1.6 | `0a19eec` | fix(landing): actualizar la versión de la app del Estudiante a v1.6 | La tarjeta de descarga del Estudiante muestra la versión 1.6 y 81 MB. | 2026-12-03 |
+| SkillSwap-LandingPage | feature/landing-version-v1.7 | `29ff7a5` | chore(download): mostrar la app del Estudiante v1.7 | La tarjeta de descarga del Estudiante muestra la versión 1.7. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `0e53d84` | build(l10n): add flutter_localizations with English default and es_419 ARB files | `flutter_localizations`, ARB en inglés (por defecto), `es_419` y `es`, y `Accept-Language` según el idioma del teléfono. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `e5665e1` | feat(l10n): translate the launcher name | Nombre de la aplicación traducido. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `1d028da` | feat(shared): translate shared components, dates and network errors with screen reader labels | Componentes compartidos, fechas y errores de red, con etiquetas para el lector de pantalla. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `93a1e6c` | feat(iam): translate the sign-in screen and make its fields accessible | Inicio de sesión traducido y accesible. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `0acc17d` | feat(assessment): translate cases, rubric, reevaluation and activity deadline with semantics | Casos, rúbrica, reevaluación y plazo de actividad, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `43d2b57` | feat(moderation): translate disputes and suspicious certificates with semantics | Disputas y certificados sospechosos, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7819575` | feat(recognition): translate SkillCredits, benefits store and share achievement with semantics | SkillCredits, tienda de beneficios y logro compartible, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `7afac4d` | feat(reputation): translate metrics and Verifier supervision with semantics | Métricas y supervisión de Verificadores, con `Semantics`. | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | release/v1.1.0 | `3e9f756` | chore(release): bump version to 1.1.0 | Versión 1.1.0 (código de versión 4) de la app del Verificador, con las pantallas del Sprint 3 y la internacionalización. | 2026-12-04 |
+| SkillSwap-LandingPage | feature/landing-verifier-v1.1.0 | `07896dc` | fix(landing): show Verifier app version 1.1.0 | La tarjeta de descarga del Verificador muestra la versión 1.1.0. | 2026-12-04 |
+| SkillSwap-LandingPage | feature/landing-verifier-v1.1.0 | `74f98ff` | fix(landing): show the Verifier APK size as GitHub Releases reports it | El tamaño de la APK se muestra igual que en GitHub Releases. | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/verifier-push-notifications | `b587ea2` | feat(notifications): notify verifiers when a case, dispute or certificate review is assigned | Notificación push al Verificador cuando se le asigna un caso, una disputa o la revisión de un certificado sospechoso, con el tipo y el id para abrirlo. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-push-notifications | `13473dd` | feat(push): register the verifier device for push notifications and open their target | `firebase_messaging`, registro del token del dispositivo al iniciar sesión y borrado al cerrarla, permiso de Android 13+ y apertura del caso, la disputa o el certificado al tocar la notificación. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-final-demonstrations | `6906ca3` | feat(assessment): let the verifier watch and score assigned final demonstrations | Sección «Demostraciones finales» en el inicio y pantalla para ver el video y calificarlo de 0 a 100 (se aprueba con 70; para rechazar se exige un comentario). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-final-demonstrations | `9668421` | fix(assessment): keep the demonstration screen working when the video link cannot be opened | La pantalla muestra un mensaje si el enlace del video no se puede abrir. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | release/v1.2.0 | `ae4f069` | chore(release): bump version to 1.2.0 | Versión 1.2.0 (código de versión 5) de la app del Verificador. | 2026-12-04 |
+| SkillSwap-LandingPage | feature/verifier-v1.2.0 | `aed2fed` | chore(download): show verifier app v1.2.0 | La tarjeta de descarga del Verificador muestra la versión 1.2.0. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | release/v1.2.1 | `62b5838` | feat(media): open videos, certificate files and links inside the app | Reproductor de video, visor de imágenes con zoom y visor de PDF dentro de la app; los enlaces de evidencia y la página de verificación oficial se abren en una pestaña del navegador sobre la app. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | release/v1.2.1 | `0f3ba54` | fix(media): time out stalled PDF downloads and always play the demonstration in-app | Mensaje si la descarga del PDF no responde o el enlace del video no es válido, y el video de la demostración siempre se reproduce dentro de la app. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | release/v1.2.1 | `888c260` | chore(release): bump version to 1.2.1 | Versión 1.2.1 (código de versión 6) de la app del Verificador. | 2026-12-04 |
+| SkillSwap-LandingPage | feature/verifier-v1.2.1 | `bb2bce3` | chore(download): show verifier app v1.2.1 | La tarjeta de descarga del Verificador muestra la versión 1.2.1. | 2026-12-04 |
+| SkillSwap-LandingPage | fix/verifier-v1.2.1-size | `d95d7ae` | fix(download): show the verifier APK size as GitHub Releases reports it | La tarjeta muestra 56 MB, el tamaño que indica GitHub Releases. | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `e19b893` | feat(moderation): let students report a verifier decision and sanction it | `POST /api/v1/verification-cases/{id}/report` abre una disputa `USER_REPORT` que un Verificador senior desestima o sanciona (−25 de confiabilidad) (R3). | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `7666bad` | feat(final-demonstrations): start now with a deadline, instructions and expiry | La demostración final se inicia en el momento, con plazo de 3 días (proyecto avanzado) o 24 horas (examen supervisado), y vence si no se envía el video; se retira la reprogramación (R5). | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `2cb9751` | feat(assessment): make the student wait after a failed quiz before retrying | Tras reprobar un quiz, el Estudiante espera 24 horas (plan gratuito) o 4 horas (plan mensual): `409 QuizRetryNotYetAllowed` con `retryAt` (R7). | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `796cd52` | feat(verifiers): enable verifiers only through the approved final demonstration | Aprobar la demostración final con 70 o más habilita al Estudiante como Verificador en todas las habilidades de su ruta; se retira `POST /api/v1/verifier-profiles` (R1). | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `58edf95` | feat(reputation): founding verifiers are senior with a reliability of 90 | Marca de Verificador fundador; senior significa confiabilidad de 90 o más y rango Oro o fundador (R2). | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `7d3ebf1` | feat(certificates): route certificates by risk and review medium-risk ones as cases | Riesgo bajo: verificado automáticamente; riesgo medio: caso de tipo `Certificate` para un Verificador de la habilidad; riesgo alto: disputa para un senior (R4). Migraciones V25 y V26. | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `822df8b`, `59aef4e`, `ce61498`, `21c5193` y `0a51b13` | fix(quiz) / fix(verifiers) / fix(reports) / fix(sanctions): … | Correcciones de la revisión: mensaje de espera del quiz, fundadores revocados, respuesta reducida del reporte (`UserReportResource`), `409 OwnDecisionNotReportable` y sanción en la misma transacción que la resolución. | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `6bc0154`, `e998f80`, `d44f199` y `edde47a` | fix(demonstrations) / fix(certificates): … | Límite de las instrucciones de la demostración, vencimiento concurrente sin error, `409 CaseEvidenceNotAccepted` y `409 CaseNotAppealable` en los casos de certificado. | 2026-12-04 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `a0f7179` | fix(certificates): reassess the risk of an old unverified certificate when it is linked | Un certificado `Unverified` registrado antes de estas reglas recalcula su riesgo al vincularse a un nodo. | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `a47c861` | feat(final-demonstration): start the demonstration with a deadline instead of scheduling it | Botón «Iniciar» y cuenta regresiva de la demostración final (R5). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `36f7378` | feat(assessment): remove self-enablement as Verifier and explain the real requirement | Se retira el botón para habilitarse como Verificador y se explica el requisito de la demostración final (R1). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `f7793f9` | feat(assessment): let the student report a resolved decision once | Reporte de la decisión de un caso resuelto, una sola vez por caso (R3). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `c564df0` | feat(credential-verification): show accepted, in-review and rejected certificates by risk | Estados del certificado según su riesgo y casos de tipo certificado (R4). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `a61df54` | feat(assessment): tell the student when the next quiz attempt is allowed | Mensaje con la fecha y hora del próximo intento del quiz (R7). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `ed153c3`, `93040ee` y `f0c8186` | fix(assessment) / fix(credential-verification) / fix(cases): … | Lectura del reporte de un caso y del estado del certificado vinculado; los casos de certificado no se apelan ni aceptan evidencia adicional. | 2026-12-04 |
+| SkillSwap-MobileApp | chore/student-release-1-7 | `c70e082` | chore(release): sube la versión a 1.7 con código 7 | Versión 1.7 (código de versión 7) de la app del Estudiante, con las reglas finales de negocio. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `b314334` | feat(ui): match the verifier screens to the mock-ups | Pantallas del Verificador alineadas con los Mock-ups del Capítulo III. | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `c2ebde8` | feat(assessment): show how to become a Verifier instead of the old enablement message | Pantalla «Cómo ser Verificador» con los requisitos (R1). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `ab539a4` | feat(moderation): let a senior dismiss or sanction a reported decision | Disputas por reporte de un Estudiante, que el senior desestima o sanciona (R3). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `75e290f` | feat(assessment): review medium-risk certificates as verification cases | Revisión de certificados de riesgo medio como casos de verificación (R4). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `bbb5d0e` | feat(reputation): read the optional founder flag of verifier profiles | Lectura de la marca de Verificador fundador (R2). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | release/v1.3.0 | `80d3fc5` | chore(release): bump version to 1.3.0 | Versión 1.3.0 (código de versión 7) de la app del Verificador, con las reglas finales de negocio. | 2026-12-04 |
+
+*Nota.* Los commits de las pruebas (`ada3b65`, `3281c1c` y `5a27007`) se listan en la Tabla 38. Los commits de merge de los Pull Requests no se listan. Los commits del 25 de noviembre y del 2 de diciembre de 2026 se registraron desde la cuenta de Alberca Saavedra, Víctor Manuel, y los del 3 de diciembre de 2026 (PR #33 de `SkillSwap-MobileApp` y PR #22 de `SkillSwap-MobileApp-Flutter`), desde la cuenta de Komatsu Dueñas, David, salvo el de la versión 1.6 de la app del Estudiante (`757e421`) y los del Landing Page (`fdffc3c` y `0a19eec`), de Alberca Saavedra, Víctor Manuel. Los del 4 de diciembre de 2026 se registraron desde la cuenta de Sulca Sánchez, Piero Angel, salvo el de la versión 1.7 de la app del Estudiante (`c70e082`) y el del Landing Page (`29ff7a5`), de Alberca Saavedra, Víctor Manuel. Elaboración propia.
+
+**Sesiones conjuntas del Sprint 3.** Las tasks T78 a T82 de la aplicación del Verificador se trabajaron en sesiones conjuntas de los cinco integrantes, en una misma computadora, y sus commits se registraron desde la cuenta de GitHub de Alberca Saavedra, Víctor Manuel (`Agnizzz`). Por eso el historial de Git atribuye esos 15 commits a una sola cuenta, mientras que el Sprint Backlog 3 (Tabla 36) asigna una de esas tasks a cada integrante. Las tasks T83 a T85 son de Alberca Saavedra, Víctor Manuel, y las tasks T86 a T93, de Komatsu Dueñas, David, cada una registrada desde la cuenta de su autor.
+
+#### 4.2.3.5. Testing Suite Evidence for Sprint Review
+
+El Sprint 3 agrega 30 pruebas automatizadas a la aplicación Flutter del Verificador con los PR #16 a #19: pasa de 66 a 96 pruebas en `develop`, contadas como `test`, `blocTest` y `testWidgets` en la carpeta `test`. Cubren el modelo y el bloc del plazo de actividad, y el modelo, el repositorio y los blocs de las disputas y de su resolución. El 2 de diciembre de 2026 se agregaron 7 pruebas más en la aplicación Flutter (PR #20), 2 en la aplicación nativa (PR #29) y 16 en el backend (PR #43 y #45). Al 3 de diciembre de 2026, sobre `develop`, `flutter test` ejecuta 103 pruebas, todas aprobadas; `./gradlew testDebugUnitTest` ejecuta las 89 pruebas unitarias de la aplicación nativa sin fallos; y `./mvnw test`, sin Docker, ejecuta 2843 pruebas del backend sin fallos, de las cuales 585 se omiten porque las de integración y persistencia requieren Docker (Testcontainers). Con los PR #33 y #22, integrados en `develop` el 3 de diciembre de 2026, la aplicación nativa llega a 100 pruebas unitarias (11 nuevas) y la aplicación Flutter a 112 (9 nuevas, en neto), todas aprobadas en sus ramas antes de integrarse.
+
+**Tabla 38**
+
+*Commits del Sprint 3 que incorporan pruebas automatizadas*
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Commited on (Date) |
+|---|---|---|---|---|---|
+| SkillSwap-MobileApp-Flutter | feature/verifier-review-deadline | `0c3cfce` | test(assessment): cover the review deadline model and bloc | Pruebas: `bloc_test.dart` y `domain_test.dart` (8 pruebas nuevas). | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-disputes | `8b81083` | test(moderation): cover the dispute model, repository and bloc | Pruebas: `bloc_test.dart`, `domain_test.dart` y `moderation_repository_impl_test.dart` (9 pruebas nuevas). | 2026-11-25 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-suspicious-certificates | `6f99ece` | test(moderation): cover the dispute evidence and resolution | Pruebas: `bloc_test.dart`, `domain_test.dart` y `moderation_repository_impl_test.dart` (12 pruebas nuevas). | 2026-11-25 |
+| SkillSwap-WebServices-Java | feature/credential-verification-resolution-notes | `5de4cf6`, `126ecef` y `cc2416e` | feat(credential-verification): … | Pruebas de las observaciones del certificado rechazado y de su recurso (7 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-WebServices-Java | feature/moderation-disputes-certificate-matches | `7cee134`, `4b978f7` y `65c1271` | feat(credential-verification) / feat(moderation-disputes): … | Pruebas de la búsqueda de certificados coincidentes, de la comparación del titular y de la evidencia de la disputa (9 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-evidence-clarity | `3281c1c` | test(moderation): cover the certificate matches and the unread fields | Pruebas de los certificados coincidentes y de los datos no leídos (7 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp | fix/student-review-deadline | `ada3b65` | test: cubre el plazo por política y el motivo del certificado rechazado | Pruebas del plazo de revisión y del motivo del rechazo (2 pruebas nuevas). | 2026-12-02 |
+| SkillSwap-MobileApp | feature/student-i18n-terms | `fcc9120` a `e632ce4` | feat(…): … | `LocalizationTest`, pruebas de los textos traducidos de cada bounded context y de la aceptación de los términos en `SignUpValidatorTest` (11 pruebas nuevas). | 2026-12-03 |
+| SkillSwap-MobileApp-Flutter | feature/verifier-i18n-a11y | `5a27007` | test(l10n): check es_419 texts in domain and bloc tests and cover the English default | `l10n_test.dart` (inglés por defecto, `es_419` para cualquier español, `Accept-Language` y textos del login) y textos `es_419` en las pruebas del dominio y de los blocs (9 pruebas nuevas, en neto). | 2026-12-03 |
+| SkillSwap-WebServices-Java | feature/rules-verifier-enablement-demo | `e19b893` a `284124d` | feat(…) / fix(…) / test(…): … | Pruebas de las reglas R1 a R7: habilitación por la demostración final, fundadores, reporte y sanción, ruteo de certificados por riesgo y reevaluación de los antiguos, plazo de la demostración y espera del quiz (83 pruebas nuevas; se retiran 18 del perfil de Verificador por solicitud y de la reprogramación). | 2026-12-04 |
+| SkillSwap-MobileApp | feature/rules-student-app | `a47c861` a `f0c8186` | feat(…) / fix(…): … | Pruebas de la demostración con plazo, del reporte de una decisión, de los estados del certificado y de la espera del quiz (30 pruebas nuevas). | 2026-12-04 |
+| SkillSwap-MobileApp-Flutter | feature/rules-verifier-app | `b314334` a `bbb5d0e` | feat(…): … | Pruebas de las pantallas alineadas con los Mock-ups, de las disputas por reporte, de los casos de certificado y de la marca de fundador (27 pruebas nuevas). | 2026-12-04 |
+
+*Nota.* Las 29 pruebas de los tres primeros commits y una prueba más en `widget_test.dart` suman las 30 pruebas nuevas de los PR #16 a #19. Las filas siguientes corresponden al 2, al 3 y al 4 de diciembre de 2026; con las reglas finales de negocio, el backend suma 2941 pruebas, la app del Estudiante 130 y la del Verificador 176, todas aprobadas; las pruebas del backend se cuentan como métodos `@Test` nuevos. Elaboración propia.
+
+**Figura 166**
+
+*Resultado de las pruebas de la aplicación Flutter del Verificador en el Sprint 3*
+
+<p align="center">
+  <img src="images-doc/pruebas-flutter-sprint-3.png" alt="Resultado de las pruebas de la app Flutter del Verificador en el Sprint 3" width="900">
+</p>
+
+*Nota.* Resultado de `flutter test` sobre la rama `develop` de `SkillSwap-MobileApp-Flutter`: 96 pruebas, todas aprobadas (`+96: All tests passed!`). Elaboración propia.
+
+#### 4.2.3.6. Execution Evidence for Sprint Review
+
+Esta sección presenta las vistas principales implementadas en el Sprint 3, ejecutadas en un dispositivo físico con el backend en AWS, junto con el video que muestra la navegación lograda: [Link del video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201924127_upc_edu_pe/IQCpUuDISz-NRZOYhbsO3I33AbdE144Jd7tp1R8l93dZqK0?e=0F7Tci&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D).
+
+**Figura 167**
+
+*Pantalla de disputas pendientes del Verificador*
+
+<p align="center">
+  <img src="images-doc/app-verificador-disputas-pendientes.png" alt="Pantalla de disputas pendientes del Verificador" width="300">
+</p>
+
+*Nota.* Lista de disputas pendientes asignadas al Verificador senior (T79) en la aplicación Flutter, ejecutada en un dispositivo físico. Elaboración propia.
+
+**Figura 168**
+
+*Evidencia y resolución de una disputa en la aplicación del Verificador*
+
+<p align="center">
+  <img src="images-doc/app-verificador-detalle-disputa.png" alt="Evidencia y resolución de una disputa en la aplicación del Verificador" width="300">
+</p>
+
+*Nota.* Detalle de una disputa con su evidencia y el registro de la resolución con notas (T80), en la aplicación Flutter del Verificador. Elaboración propia.
+
+**Figura 169**
+
+*Pantalla de certificados sospechosos del Verificador*
+
+<p align="center">
+  <img src="images-doc/app-verificador-certificados-sospechosos.png" alt="Pantalla de certificados sospechosos del Verificador" width="300">
+</p>
+
+*Nota.* Certificado sospechoso con las acciones verificar y rechazar (T81), en la aplicación Flutter del Verificador senior. Elaboración propia.
+
+**Figura 170**
+
+*Pantalla del plazo de actividad del Verificador*
+
+<p align="center">
+  <img src="images-doc/app-verificador-plazo-actividad.png" alt="Pantalla del plazo de actividad del Verificador" width="300">
+</p>
+
+*Nota.* Pantalla donde el Verificador senior consulta y define el plazo de revisión de cada plan (T78). Elaboración propia.
+
+**Figura 171**
+
+*Identidad visual de la aplicación del Verificador*
+
+<p align="center">
+  <img src="images-doc/app-verificador-identidad-visual.png" alt="Identidad visual de la aplicación del Verificador" width="300">
+</p>
+
+*Nota.* Pantalla de bienvenida e inicio de sesión con el logo de SkillSwap y la marca Verifier (T82). Elaboración propia.
+
+Las Figuras 167 a 171 presentan las tres pantallas del rol senior que completan la aplicación del Verificador (T78 a T81) y su nueva identidad visual (T82).
+
+#### 4.2.3.7. Services Documentation Evidence for Sprint Review
+
+El Sprint 3 no agrega endpoints: las nuevas pantallas consumen los servicios que el backend entregó en el Sprint 1 y que ya figuran en Swagger UI (`skillswap-innovify.duckdns.org/swagger-ui/index.html`): `GET /api/v1/disputes`, `GET /api/v1/disputes/{id}/evidence` y `PATCH /api/v1/disputes/{id}/resolve` de Moderation & Disputes, y `GET` y `PUT /api/v1/review-deadline-policies` de Assessment & Peer Review. La Figura 152 de 4.2.2.7 los documenta. El 2 de diciembre de 2026 cambiaron dos respuestas: `GET /api/v1/disputes/{id}/evidence` (`DisputeEvidenceResource`) agrega la lista `matches` (`CertificateMatchResource`) y, en el certificado, `holderNameComparison` (T84); y el recurso del certificado del Estudiante agrega `resolutionNotes` (T83). Al 3 de diciembre de 2026, la especificación OpenAPI publicada en AWS (`/v3/api-docs`) ya incluye `CertificateMatchResource`.
+
+#### 4.2.3.8. Software Deployment Evidence for Sprint Review
+
+El 13 de noviembre de 2026, después del cierre del AV2, se publicaron nuevas versiones de las dos aplicaciones. La versión 1.4 de la app nativa del Estudiante (código de versión 4, etiqueta `v1.4` del repositorio `SkillSwap-MobileApp`) incorpora las correcciones de experiencia de usuario del PR #26: el aviso que explica al Estudiante por qué se reabrió un nodo tras una reevaluación, los movimientos de SkillCredits en español, el Verificador asignado a la demostración mostrado por su nombre de usuario, el mensaje que indica que hace falta internet cuando un quiz no puede abrirse sin conexión, el contenido desplazable que ya no invade la barra de estado y la marca de los campos que faltan en el certificado. La versión 1.0.2 de la app Flutter del Verificador (etiqueta `v1.0.2` del repositorio `SkillSwap-MobileApp-Flutter`) incluye las correcciones del PR #13: el saludo con el primer nombre del Verificador y los movimientos de SkillCredits en español, con el signo correcto. Las dos se distribuyen como APK mediante GitHub Releases, con descarga directa desde el Landing Page, y el backend sigue desplegado en AWS (4.2.2.8).
+
+El 2 de diciembre de 2026 se publicaron los demás cambios del Sprint 3:
+
+* **Backend:** los PR #43 y #45 (T83 y T84) llegaron a `main` con los PR #44 y #46 y se desplegaron en AWS; al 3 de diciembre de 2026, la especificación OpenAPI publicada (`/v3/api-docs`) incluye `CertificateMatchResource`.
+* **Aplicación nativa del Estudiante:** la versión 1.7 (código de versión 7, etiqueta `v1.7`) se publicó en GitHub Releases el 4 de diciembre de 2026 con el archivo `skillswap-student.apk` y suma las reglas finales de negocio: la demostración final se inicia y el video se sube dentro del plazo (3 días para el proyecto avanzado y 24 horas para el examen supervisado), quien la aprueba con 70 o más queda habilitado como Verificador en las habilidades de su ruta, se puede reportar una sola vez la decisión de un caso resuelto, los certificados se muestran como aceptados, en revisión o rechazados, y el quiz indica cuándo se puede volver a intentar. Se instala sobre la 1.6 sin perder la sesión. La 1.6, del 3 de diciembre de 2026, había traído los textos en inglés (por defecto) o en español latinoamericano según el idioma del teléfono y la aceptación de los Términos y Condiciones y la Política de Privacidad para crear la cuenta; desde la 1.5 (T83 y T85) la app conserva el motivo del rechazo del certificado y el plazo de revisión en el plan. El Landing Page descarga el APK desde el enlace del último release y su tarjeta de descarga ya muestra la versión 1.7 (Figura 173).
+* **Aplicación Flutter del Verificador:** las pantallas del rol senior, la identidad visual (PR #16 a #19) y la comparación de certificados (PR #20) llegaron a `main` con el PR #21 (2 de diciembre de 2026). La versión 1.1.0 (código de versión 4, etiqueta `v1.1.0`) se publicó en GitHub Releases el 4 de diciembre de 2026 con el archivo `skillswap-verificador.apk`: el PR #23 subió la versión y el PR #24 llevó `develop` a `main`. Antes de publicarla se ejecutaron las 112 pruebas de `flutter test`, todas aprobadas, y se comprobó que el APK está firmado con el mismo certificado que la versión 1.0.2, de modo que se instala como actualización.
+* **Internacionalización, accesibilidad y Términos y Condiciones (T86 a T93):** los de la app del Estudiante (PR #33 de `SkillSwap-MobileApp`) llegaron a `main` con el PR #35 y se publicaron en la versión 1.6; los de la app del Verificador (PR #22 de `SkillSwap-MobileApp-Flutter`) llegaron a `main` con el PR #24 y se publicaron en la versión 1.1.0.
+* **Notificaciones push al Verificador y demostraciones finales (versión 1.2.0):** el backend avisa al Verificador cuando se le asigna un caso, una disputa o la revisión de un certificado sospechoso (PR #47 de `SkillSwap-WebServices-Java`, desplegado en AWS el 4 de diciembre de 2026), y la app Flutter registra el dispositivo en Firebase Cloud Messaging y, al tocar la notificación, abre lo asignado (PR #25). La misma versión agrega la revisión de las demostraciones finales asignadas: el Verificador ve el video que envió el Estudiante y lo califica de 0 a 100; se aprueba con 70 y, para rechazar, se exige un comentario (PR #26). La versión 1.2.0 (código de versión 5, etiqueta `v1.2.0`) se publicó en GitHub Releases el 4 de diciembre de 2026 con el PR #27 y llegó a `main` con el PR #28.
+* **Videos, archivos y enlaces dentro de la app (versión 1.2.1):** el video de la demostración final se reproduce en la app, con pausa y barra de avance, y el archivo del certificado sospechoso se abre en la app: las imágenes con zoom y los PDF en un visor propio, descargados sin el token de la sesión. Los enlaces de evidencia del Estudiante y la página de verificación oficial del emisor se abren en una pestaña del navegador sobre la app, sin salir de ella. La versión 1.2.1 (código de versión 6, etiqueta `v1.2.1`) se publicó en GitHub Releases el 4 de diciembre de 2026 con el PR #29 y llegó a `main` con el PR #30; antes de publicarla se ejecutaron las 149 pruebas de `flutter test`, todas aprobadas. La tarjeta de descarga del Landing Page muestra «v1.2.1 · 56 MB» (PR #29 a #32 de `SkillSwap-LandingPage`).
+* **Prueba de las notificaciones push en producción:** el 4 de diciembre de 2026 se registró una cuenta de Estudiante de prueba con un correo institucional verificado, que declaró la meta de aprender Git y respondió mal el quiz del primer nodo (0 de 5). El backend abrió el caso SK-4 y se lo asignó al Verificador; segundos después, la app del Verificador recibió la notificación «Tienes un caso nuevo por revisar» y, al tocarla, abrió el caso SK-4 con las preguntas que el Estudiante falló.
+
+**Figura 172**
+
+*Release 1.7 de la aplicación del Estudiante en GitHub Releases*
+
+<p align="center">
+  <img src="images-doc/github-release-estudiante-v1-7.png" alt="Release 1.7 de la app del Estudiante en GitHub Releases" width="900">
+</p>
+
+*Nota.* Release de la versión 1.7 (etiqueta `v1.7`, Latest, commit `15f74bf`) del repositorio `SkillSwap-MobileApp`, publicado el 4 de diciembre de 2026 con el archivo `skillswap-student.apk`: la demostración final se inicia y el video se sube dentro del plazo (3 días para el proyecto avanzado y 24 horas para el examen supervisado), quien la aprueba con 70 o más queda habilitado como Verificador en las habilidades de su ruta, se puede reportar una vez la decisión de un caso resuelto, los certificados muestran si fueron aceptados, están en revisión o fueron rechazados, y el quiz indica cuándo se puede volver a intentar. Si el teléfono tiene la 1.6, se actualiza sin perder la sesión. Elaboración propia.
+
+**Figura 173**
+
+*Tarjeta de descarga del Landing Page con la versión 1.7 de la aplicación del Estudiante*
+
+<p align="center">
+  <img src="images-doc/landing-descarga-estudiante-v1-7.png" alt="Tarjeta de descarga del Landing Page con la versión 1.7 de la app del Estudiante" width="900">
+</p>
+
+*Nota.* Tarjeta de descarga de la app del Estudiante en el Landing Page publicado en GitHub Pages (versión en español), capturada el 4 de diciembre de 2026 después de actualizarla: muestra «APK · Android 10+ · v1.7 · 81 MB», el botón «Descargar APK», que descarga el archivo del último release, y el botón «Probar vía Firebase». Antes de esta actualización la tarjeta mostraba la versión 1.6. Elaboración propia.
+
+**Figura 174**
+
+*Release 1.2.1 de la aplicación del Verificador en GitHub Releases*
+
+<p align="center">
+  <img src="images-doc/github-release-verificador-v1-2-1.png" alt="Release 1.2.1 de la app del Verificador en GitHub Releases" width="900">
+</p>
+
+*Nota.* Release de la versión 1.2.1 (etiqueta `v1.2.1`, Latest) con el archivo `skillswap-verificador.apk` de 56 MB en el repositorio `SkillSwap-MobileApp-Flutter`, publicado el 4 de diciembre de 2026: el video de la demostración final se reproduce dentro de la app, los archivos de los certificados se abren dentro de la app (imágenes con zoom y PDF) y los enlaces de evidencia y de verificación oficial se abren en una pestaña del navegador sobre la app. Se instala como actualización de la versión 1.2.0, que agregó las notificaciones push y la revisión de las demostraciones finales, y de la 1.1.0, que agregó el plazo de la actividad, las disputas pendientes, los certificados sospechosos, la identidad visual y los textos en inglés y español latinoamericano. Elaboración propia.
+
+#### 4.2.3.9. Team Collaboration Insights during Sprint
+
+Esta sección presenta los analíticos de colaboración del Sprint 3. Se cuentan los commits sin merge entre el 13 de noviembre de 2026 (tras el cierre del AV2) y el 3 de diciembre de 2026 en la rama `develop`, con los Pull Requests integrados en ese período:
+
+* **SkillSwap-MobileApp-Flutter (app del Verificador):** 15 commits en los PR #16 a #19 (25 de noviembre de 2026): el plazo de actividad (T78), las disputas pendientes y su resolución (T79 y T80), los certificados sospechosos (T81) y la identidad visual (T82), trabajados en sesiones conjuntas del equipo y registrados desde la cuenta de Alberca Saavedra, Víctor Manuel (4.2.3.4); suman 55 archivos modificados, 1967 líneas agregadas y 79 eliminadas, incluidas las 30 pruebas nuevas. Después, 3 commits de Alberca Saavedra, Víctor Manuel en el PR #20 (T84, 2 de diciembre de 2026), llevado a `main` con el PR #21, y 9 commits de Komatsu Dueñas, David en el PR #22 (`feature/verifier-i18n-a11y`, T90 a T93), integrado en `develop` el 3 de diciembre de 2026.
+* **SkillSwap-MobileApp (app del Estudiante):** 6 commits de Alberca Saavedra, Víctor Manuel en los PR #29, #31, #34 y #38 (T83, T85 y las versiones 1.5, 1.6 y 1.7, 2, 3 y 4 de diciembre de 2026), llevados a `main` con los PR #30, #32, #35 y #39, y 7 commits de Komatsu Dueñas, David en el PR #33 (`feature/student-i18n-terms`, T86 a T89), integrado en `develop` el 3 de diciembre de 2026 y llevado a `main` con el PR #35.
+* **SkillSwap-WebServices-Java:** 6 commits de Alberca Saavedra, Víctor Manuel en los PR #43 y #45 (T83 y T84, 2 de diciembre de 2026), llevados a `main` con los PR #44 y #46.
+* **SkillSwap-LandingPage:** 3 commits de Alberca Saavedra, Víctor Manuel en los PR #21, #23 y #35 (3 y 4 de diciembre de 2026): la versión, el tamaño y el Android mínimo de las APK en `APP_INFO`, y la tarjeta del Estudiante en las versiones 1.6 y 1.7; llevados a `main` con los PR #24 y #36.
+* **SkillSwap-ProjectReport:** los commits del informe se detallan en la sección Project Report Collaboration Insights (TB2).
+
+El Sprint 3 se concentró en completar la aplicación del Verificador, en sesiones conjuntas del equipo, y luego en las mejoras de la resolución de certificados sospechosos en el backend y en las dos aplicaciones, y en la internacionalización, la accesibilidad y los Términos y Condiciones de las dos aplicaciones.
+
+**Figura 175**
+
+*Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*
+
+<p align="center">
+  <img src="images-doc/github-insights-contributors-flutter-tb2.png" alt="Contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 3" width="900">
+</p>
+
+*Nota.* Gráfico de Insights → Contributors de `SkillSwap-MobileApp-Flutter`, desde el 13 de noviembre de 2026; no incluye los commits del PR #22, integrados el 3 de diciembre de 2026, y como GitHub cuenta los commits por cuenta, los de las sesiones conjuntas aparecen a nombre de Alberca Saavedra, Víctor Manuel (4.2.3.4). Elaboración propia.
 
 ## 4.3. Validation Interviews
 
@@ -6760,9 +7266,9 @@ Esta sección registra y explica las actividades de validación de SkillSwap con
 
 ### 4.3.1. Diseño de Entrevistas
 
-Cada sesión dura de 20 a 30 minutos, es individual y se hace por videollamada o de forma presencial. El participante usa los productos en un dispositivo físico con datos de prueba, piensa en voz alta mientras realiza las tareas y responde una entrevista semiestructurada al final. El moderador no sugiere la respuesta y un segundo integrante toma notas. Se pide permiso para grabar y el nombre solo se muestra si el participante lo autoriza. Por indicación del docente para este curso, el Estudiante prueba el Landing Page y la aplicación nativa (Kotlin / Jetpack Compose), y el Verificador, solo la aplicación Flutter. La Tabla 34 resume las tareas de cada segmento, los user flows de 3.1.4.4 que ejercitan y su criterio de éxito. Cada tarea se anota como completada sin ayuda, completada con ayuda o no completada, con el tiempo empleado y los errores observados.
+Cada sesión dura de 20 a 30 minutos, es individual y se hace por videollamada o de forma presencial. El participante usa los productos en un dispositivo físico con datos de prueba, piensa en voz alta mientras realiza las tareas y responde una entrevista semiestructurada al final. El moderador no sugiere la respuesta y un segundo integrante toma notas. Se pide permiso para grabar y el nombre solo se muestra si el participante lo autoriza. Por indicación del docente para este curso, el Estudiante prueba el Landing Page y la aplicación nativa (Kotlin / Jetpack Compose), y el Verificador, solo la aplicación Flutter. La Tabla 39 resume las tareas de cada segmento, los user flows de 3.1.4.4 que ejercitan y su criterio de éxito. Cada tarea se anota como completada sin ayuda, completada con ayuda o no completada, con el tiempo empleado y los errores observados.
 
-**Tabla 34**
+**Tabla 39**
 
 *Tareas de las sesiones de validación y user flows que ejercitan*
 
@@ -6785,7 +7291,7 @@ Cada sesión dura de 20 a 30 minutos, es individual y se hace por videollamada o
 
 #### Segmento objetivo #1: Personas que quieren aprender
 
-**Elementos de la sesión.** El Landing Page (propuesta de valor, cómo funciona, planes y precios, preguntas frecuentes y cómo empezar) y la aplicación nativa del Estudiante, con los user flows UF1 a UF4 y las tareas E1 a E8 de la Tabla 34. El participante parte del Landing Page, sin indicaciones, y luego recibe un dispositivo con la aplicación instalada y una cuenta de prueba con una ruta completada para la tarea E8.
+**Elementos de la sesión.** El Landing Page (propuesta de valor, cómo funciona, planes y precios, preguntas frecuentes y cómo empezar) y la aplicación nativa del Estudiante, con los user flows UF1 a UF4 y las tareas E1 a E8 de la Tabla 39. El participante parte del Landing Page, sin indicaciones, y luego recibe un dispositivo con la aplicación instalada y una cuenta de prueba con una ruta completada para la tarea E8.
 
 **Preguntas.**
 
@@ -6818,7 +7324,7 @@ Cada sesión dura de 20 a 30 minutos, es individual y se hace por videollamada o
 
 #### Segmento objetivo #2: Personas que validan el conocimiento
 
-**Elementos de la sesión.** El Landing Page y un video de la aplicación Flutter del Verificador, con el user flow UF5 y las tareas V1 a V4 de la Tabla 34. El moderador muestra el Landing Page y, en el video, las funciones del Verificador: activar la disponibilidad, revisar un caso con una rúbrica dentro de un plazo, ganar SkillCredits y canjearlos con la huella o el PIN del dispositivo, ver las métricas de confiabilidad, reevaluar un resultado o suspender a un Verificador, y compartir un logro verificado en LinkedIn. Las tareas V1 a V4 se plantean como preguntas sobre lo que el participante espera de cada función.
+**Elementos de la sesión.** El Landing Page y un video de la aplicación Flutter del Verificador, con el user flow UF5 y las tareas V1 a V4 de la Tabla 39. El moderador muestra el Landing Page y, en el video, las funciones del Verificador: activar la disponibilidad, revisar un caso con una rúbrica dentro de un plazo, ganar SkillCredits y canjearlos con la huella o el PIN del dispositivo, ver las métricas de confiabilidad, reevaluar un resultado o suspender a un Verificador, y compartir un logro verificado en LinkedIn. Las tareas V1 a V4 se plantean como preguntas sobre lo que el participante espera de cada función.
 
 **Preguntas.**
 
@@ -6865,7 +7371,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 6:37
 
-**Figura 161**
+**Figura 176**
 
 *Entrevista de validación 1: Personas que quieren aprender*
 
@@ -6892,7 +7398,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:53
 
-**Figura 162**
+**Figura 177**
 
 *Entrevista de validación 2: Personas que quieren aprender*
 
@@ -6919,7 +7425,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con estudiant
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:04
 
-**Figura 163**
+**Figura 178**
 
 *Entrevista de validación 3: Personas que quieren aprender*
 
@@ -6949,7 +7455,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:56
 
-**Figura 164**
+**Figura 179**
 
 *Entrevista de validación 1: Personas que validan el conocimiento*
 
@@ -6975,7 +7481,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 5:00
 
-**Figura 165**
+**Figura 180**
 
 *Entrevista de validación 2: Personas que validan el conocimiento*
 
@@ -7001,7 +7507,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 * **Inicio de la entrevista en el video:** 00:00:00
 * **Duración:** 7:18
 
-**Figura 166**
+**Figura 181**
 
 *Entrevista de validación 3: Personas que validan el conocimiento*
 
@@ -7015,7 +7521,7 @@ Para este segmento se realizan de 3 a 5 entrevistas de validación con personas 
 
 ### 4.3.3. Evaluaciones según Heurísticas
 
-La evaluación sigue el formato del Anexo E del enunciado y considera heurísticas de usabilidad (Nielsen, 1994), de arquitectura de información y de diseño inclusivo. La severidad se mide con la escala de la Tabla 35. Los problemas que siguen los identificó el equipo al revisar la versión actual del Landing Page, de la aplicación nativa del Estudiante y de la aplicación Flutter del Verificador, y se complementan con los que aparezcan en las sesiones de validación de 4.3.2. Entre los aspectos que sí se cumplen: las 24 imágenes del Landing Page tienen texto alternativo, la página declara el idioma español y ofrece una versión en inglés.
+La evaluación sigue el formato del Anexo E del enunciado y considera heurísticas de usabilidad (Nielsen, 1994), de arquitectura de información y de diseño inclusivo. La severidad se mide con la escala de la Tabla 40. Los problemas que siguen los identificó el equipo al revisar la versión actual del Landing Page, de la aplicación nativa del Estudiante y de la aplicación Flutter del Verificador, y se complementan con los que aparezcan en las sesiones de validación de 4.3.2. Entre los aspectos que sí se cumplen: las 24 imágenes del Landing Page tienen texto alternativo, la página declara el idioma español y ofrece una versión en inglés.
 
 **UX Heuristics & Principles Evaluation** · Usability · Inclusive Design · Information Architecture
 
@@ -7028,13 +7534,13 @@ La evaluación sigue el formato del Anexo E del enunciado y considera heurístic
 
 **SITE o APP A EVALUAR:** SkillSwap: Landing Page, aplicación nativa del Estudiante y aplicación Flutter del Verificador.
 
-**TAREAS A EVALUAR:** la evaluación revisa la usabilidad de las tareas E1 a E8 y V1 a V4 de la Tabla 34 (conocer la propuesta, registrarse e iniciar sesión, declarar la meta, subir un certificado, consultar la ruta sin conexión, resolver un quiz, entregar un miniproyecto y programar la demostración final, para el Estudiante; y activar la disponibilidad, revisar un caso con la rúbrica, reevaluar, suspender, consultar las métricas y compartir un logro, para el Verificador).
+**TAREAS A EVALUAR:** la evaluación revisa la usabilidad de las tareas E1 a E8 y V1 a V4 de la Tabla 39 (conocer la propuesta, registrarse e iniciar sesión, declarar la meta, subir un certificado, consultar la ruta sin conexión, resolver un quiz, entregar un miniproyecto y programar la demostración final, para el Estudiante; y activar la disponibilidad, revisar un caso con la rúbrica, reevaluar, suspender, consultar las métricas y compartir un logro, para el Verificador).
 
 No están incluidas en esta versión de la evaluación: 1) el canje de beneficios en la tienda de SkillCredits (T76), que se integró en la aplicación Flutter el 29 de octubre de 2026, después de esta revisión; 2) el cobro real de la suscripción, que está simulado.
 
 **ESCALA DE SEVERIDAD**
 
-**Tabla 35**
+**Tabla 40**
 
 *Escala de severidad de los problemas*
 
@@ -7049,7 +7555,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 
 **TABLA RESUMEN**
 
-**Tabla 36**
+**Tabla 41**
 
 *Resumen de los problemas de la evaluación heurística*
 
@@ -7075,7 +7581,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** En `index.html` los dos botones de la barra de navegación están dentro de un enlace a `index.html`, por lo que desde la página de inicio no se llega a `login.html` ni a `signup.html`. Además, un botón dentro de un enlace es un elemento interactivo anidado, que los lectores de pantalla pueden anunciar dos veces.
 
-**Figura 167**
+**Figura 182**
 
 *Captura del problema #1*
 
@@ -7094,7 +7600,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it usable?
 * **Problema:** Los cuatro llamados a la acción de la página (el del encabezado y los de las secciones «Sobre nosotros», «Por qué SkillSwap» y «Así se ve una ruta») enlazan a `index.html`, es decir, recargan la misma página, y la página no ofrece un enlace para descargar o instalar la aplicación (US44).
 
-**Figura 168**
+**Figura 183**
 
 *Captura del problema #2*
 
@@ -7113,7 +7619,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Ayuda para reconocer, diagnosticar y recuperarse de errores
 * **Problema:** La pantalla `Login` de la app nativa solo ofrece ingresar y crear una cuenta, y la de la app Flutter solo pide usuario y contraseña. Quien olvidó su contraseña no tiene cómo volver a entrar. El backend tampoco expone un endpoint de restablecimiento de contraseña.
 
-**Figura 169**
+**Figura 184**
 
 *Captura del problema #3*
 
@@ -7131,7 +7637,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Prevención de errores
 * **Problema:** En la pantalla de la ruta, «Salir» está junto a «Mi billetera» y ejecuta el cierre de sesión de inmediato. Un toque accidental borra la sesión guardada y obliga a volver a ingresar. En la app Flutter, el ícono de cerrar sesión de la pantalla de casos tampoco pide confirmación.
 
-**Figura 170**
+**Figura 185**
 
 *Captura del problema #4*
 
@@ -7149,7 +7655,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Information Architecture: Is it findable?
 * **Problema:** El botón de la ruta se llama «Mi billetera» y abre la pantalla del perfil, que además tiene los botones «Mi plan» y «Mis intereses». Quien busca su plan o sus intereses no sospecha que están bajo ese nombre.
 
-**Figura 171**
+**Figura 186**
 
 *Captura del problema #5*
 
@@ -7167,7 +7673,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Visibilidad del estado del sistema
 * **Problema:** Catorce pantallas muestran sus errores de red y sus confirmaciones con `Toast` (40 usos). Desaparecen en pocos segundos y no se pueden releer, por ejemplo si falla el envío del certificado o el registro. En la app Flutter, el inicio de sesión y las pantallas de revisión de casos, disponibilidad, reevaluación, supervisión y compartir un logro usan `SnackBar`, que también se cierra solo.
 
-**Figura 172**
+**Figura 187**
 
 *Captura del problema #6*
 
@@ -7185,7 +7691,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Offer choice
 * **Problema:** El tema de la app nativa y el de la app Flutter (`AppTheme.light()`) no ofrecen modo oscuro, por lo que las personas que lo prefieren, o lo necesitan por sensibilidad a la luz, no pueden cambiarlo.
 
-**Figura 173**
+**Figura 188**
 
 *Captura del problema #7*
 
@@ -7203,7 +7709,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Inclusive Design: Provide comparable experience
 * **Problema:** El Landing Page ofrece el cambio ES/EN, mientras que los textos de la aplicación están escritos en el código y el archivo `strings.xml` solo tiene una cadena, así que una persona que elige inglés en el sitio encuentra la aplicación solo en español. Las pantallas de la app Flutter también tienen sus textos escritos en español dentro del código.
 
-**Figura 174**
+**Figura 189**
 
 *Captura del problema #8*
 
@@ -7221,7 +7727,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 * **Heurística violada:** Usability: Control y libertad del usuario
 * **Problema:** Si la cuenta no tiene el rol de Verificador, la pantalla de casos solo indica que debe completar un nodo en la app del Estudiante y habilitarse, y ofrece «Volver a revisar». La app Flutter no permite habilitarse y el segmento de Verificadores usa solo esa app, por lo que quien no tiene la cuenta ya habilitada no puede continuar.
 
-**Figura 175**
+**Figura 190**
 
 *Captura del problema #9*
 
@@ -7231,7 +7737,7 @@ No están incluidas en esta versión de la evaluación: 1) el canje de beneficio
 
 *Nota.* Elaboración propia.
 
-* **Recomendación:** Agregar en la app Flutter la acción para solicitar la habilitación como Verificador de una habilidad, o aclarar en la pantalla cómo obtener el rol y usar en las sesiones una cuenta ya habilitada.
+* **Recomendación:** Agregar en la app Flutter la acción para solicitar la habilitación como Verificador de una habilidad, o aclarar en la pantalla cómo obtener el rol y usar en las sesiones una cuenta ya habilitada. Con las reglas finales de negocio del 4 de diciembre de 2026 se optó por lo segundo: la app Flutter muestra al Estudiante que aún no es Verificador la pantalla «Cómo ser Verificador», con los requisitos del rol (completar su ruta y aprobar la demostración final con 70 o más).
 
 
 ---
@@ -7259,7 +7765,7 @@ Contrastar el Problem Statement con nuestro propio diseño de arquitectura nos o
 
 **Sobre lo que el diseño no puede anticipar hasta que se construye**
 
-Al implementar Assessment & Peer Review descubrimos que nuestro propio informe tenía dos versiones contradictorias del mismo Bounded Context: una en la sección táctica (un modelo simple, de rúbrica con notas libres) y otra en el EventStorming y las User Stories (tres intentos de quiz, examen de ingreso del Verificador, rúbrica por criterio, segundo revisor). Construir el backend nos obligó a decidir entre ambas versiones, y optamos por el modelo mínimo como el oficial: es el que de verdad resuelve el flujo completo dentro del tiempo del Sprint, y mantener el modelo largo solo como "visión" sin marcarlo como tal habría dejado un documento que describía un sistema distinto al que realmente funciona. Aprendimos que un informe de arquitectura puede estar internamente contradicho sin que nadie lo note hasta que alguien intenta implementarlo literalmente — la construcción real terminó siendo, en los hechos, la revisión más rigurosa que le hicimos al propio diseño.
+Al implementar Assessment & Peer Review descubrimos que nuestro propio informe tenía dos versiones contradictorias del mismo Bounded Context: una en la sección táctica (un modelo simple, de rúbrica con notas libres) y otra en el EventStorming y las User Stories (tres intentos de quiz, examen de ingreso del Verificador, rúbrica por criterio, segundo revisor). Construir el backend nos obligó a decidir entre ambas versiones, y optamos por el modelo mínimo como el oficial: es el que de verdad resuelve el flujo completo dentro del tiempo del Sprint, y mantener el modelo largo solo como "visión" sin marcarlo como tal habría dejado un documento que describía un sistema distinto al que realmente funciona. Aprendimos que un informe de arquitectura puede estar internamente contradicho sin que nadie lo note hasta que alguien intenta implementarlo literalmente — la construcción real terminó siendo, en los hechos, la revisión más rigurosa que le hicimos al propio diseño. Al cierre del TB2, una nueva revisión del informe contra el backend y las dos aplicaciones encontró diez contradicciones de ese tipo (por ejemplo, el examen de ingreso, qué habilita a un Verificador, los intentos del quiz y quién revisa las apelaciones). Para resolverlas, el 4 de diciembre de 2026 se definieron las reglas finales de negocio: habilitación al aprobar la demostración final, Verificadores fundadores, reportes y sanciones, certificados según su nivel de riesgo, demostración final con «Iniciar» y plazo de entrega, apelaciones revisadas por otro Verificador común, espera tras reprobar un quiz, rúbrica como guía y ningún examen de ingreso; el informe las presenta ahora como el diseño final en todas sus secciones.
 
 **Sobre investigar la tecnología externa antes de comprometerla en el diseño**
 
@@ -7282,20 +7788,24 @@ La revisión del TB1 nos dejó ajustes concretos que cambiaron el informe más d
 
 Para el Sprint 2 incluimos las trece historias que seguían pendientes. Por indicación del docente, en este avance la aplicación del Estudiante debe quedar completa y la del Verificador solo en una parte, así que entraron todas las historias del Estudiante (captura del certificado, confirmación de la habilidad, uso sin conexión, evaluación práctica, acceso con biometría y demostración final) y, del Verificador, siete de sus catorce historias (el 50 %), con la reevaluación, la suspensión, las métricas, el logro compartible, la revisión de casos, la disponibilidad y el canje de SkillCredits. Las 34 tasks suman 197 horas y las repartimos entre los cinco integrantes en cargas similares, de modo que nadie concentre el backend más complejo y que cada aplicación (nativa y Flutter) tenga responsables claros. Al 30 de octubre las 34 tasks del Sprint 2 están en Done: la aplicación del Estudiante quedó completa, la del Verificador tiene sus siete pantallas integradas y el Landing Page ofrece la descarga de la app.
 
+**Sobre cerrar el Sprint 3 con las dos aplicaciones publicadas**
+
+El Sprint 3 reunió 16 tasks (T78 a T93, 99 horas) y las 16 quedaron completadas. Su meta fue completar la aplicación del Verificador, incorporar internacionalización, accesibilidad y términos de uso, y publicar los releases finales de las dos aplicaciones. En el Verificador se sumaron el plazo de la actividad, las disputas pendientes, la evidencia y resolución, los certificados sospechosos y la identidad visual, y las pruebas automatizadas de la aplicación Flutter pasaron de 66 a 96. La aplicación del Estudiante cerró en la versión 1.7, publicada el 4 de diciembre de 2026 en GitHub Releases. La 1.6, del día anterior, había traído los textos en inglés y español y la aceptación de los términos de uso, y la 1.7 sumó las reglas finales de negocio: la demostración final con plazo, el reporte de la decisión de un caso resuelto y el estado de los certificados. Aprendimos dos cosas. La primera es que un release no se da por cerrado hasta comprobar que el Landing Page apunta a esa versión: el enlace de descarga y los datos de la tarjeta se actualizaron en el mismo cambio. La segunda es que el trabajo terminado y el trabajo publicado no son lo mismo: las pantallas del Sprint 3 y la internacionalización del Verificador ya estaban en `develop` y `main`, pero quien descargaba la app seguía recibiendo la versión 1.0.2 hasta que se publicó la 1.1.0, el 4 de diciembre de 2026. Con ese release las dos aplicaciones quedaron al mismo nivel. El mismo día, la versión 1.2.1 sumó las notificaciones push al Verificador, comprobadas en producción con una cuenta de prueba, la revisión de las demostraciones finales y la apertura de videos, archivos y enlaces dentro de la app.
+
 ### Contraste con los Problem Statements, las hipótesis y los criterios de éxito
 
-El Problem Statement (1.2.2.1) plantea que los certificados informan que una persona terminó una formación, pero no cómo se desempeña ante un caso concreto. Al cierre del Sprint 2 el producto responde a esa brecha con un recorrido completo: el Estudiante registra su certificado con la cámara, resuelve un quiz, entrega un miniproyecto y, cuando la evaluación automática no basta, un Verificador habilitado revisa su caso con una rúbrica y se programa una demostración final. Las siete hipótesis de 1.2.2.3 se contrastan en la Tabla 37 con lo construido y con la tarea de 4.3.1 que la pondrá a prueba.
+El Problem Statement (1.2.2.1) plantea que los certificados informan que una persona terminó una formación, pero no cómo se desempeña ante un caso concreto. Al cierre del Sprint 2 el producto responde a esa brecha con un recorrido completo: el Estudiante registra su certificado con la cámara, resuelve un quiz, entrega un miniproyecto y, cuando la evaluación automática no basta, un Verificador habilitado revisa su caso con una rúbrica y se programa una demostración final. Las siete hipótesis de 1.2.2.3 se contrastan en la Tabla 42 con lo construido y con la tarea de 4.3.1 que la pondrá a prueba.
 
-**Tabla 37**
+**Tabla 42**
 
 *Hipótesis de Lean UX, lo construido en el Sprint 2 y la tarea que las valida*
 
-| Hipótesis | Medida de éxito | Construido al Sprint 2 | Cómo se valida (Tabla 34) |
+| Hipótesis | Medida de éxito | Construido al Sprint 2 | Cómo se valida (Tabla 39) |
 |---|---|---|---|
 | H1. Ruta estructurada por objetivo | Renovación mensual superior al 80 % | El Estudiante declara su meta, confirma la habilidad interpretada y consulta su ruta, también sin conexión (US06, US07, US08, US10) | Tareas E3 y E5; pregunta sobre pagar la suscripción |
 | H2. Registro asistido con OCR | Al menos 85 % completa el registro del certificado | Captura con la cámara, lectura con ML Kit en el dispositivo y corrección de los datos leídos (US11 a US13) | Tarea E4: se observa si lo completa sin ayuda |
 | H3. Evaluación aplicada | Menos del 30 % de los intentos requiere un Verificador | Quiz con sub-tema débil, miniproyecto con evaluación preliminar de IA y apertura de caso solo si no alcanza 70 puntos o la confianza es baja (US17 a US21) | Tareas E6 y E7 |
-| H4. Habilitación del Verificador | Menos del 3 % de las decisiones se revierte | Habilitación al completar el nodo de la habilidad, revisión con rúbrica, reevaluación y suspensión (US24, US37, US38) | Tareas V2 y V3 |
+| H4. Habilitación del Verificador | Menos del 3 % de las decisiones se revierte | Habilitación al completar el nodo de la habilidad (en las reglas finales del 04/12/2026, al aprobar la demostración final), revisión con rúbrica, reevaluación y suspensión (US24, US37, US38) | Tareas V2 y V3 |
 | H5. Asignación automática | Al menos 85 % de los casos se resuelve en 48 horas | Asignación por habilidad y disponibilidad; el Verificador activa su disponibilidad y revisa con la rúbrica (US23 a US25) | Tareas V1 y V2; pregunta sobre cómo se asignan los casos |
 | H6. SkillCredits e historial | Al menos 60 % de los Verificadores resuelve un caso al mes | SkillCredits, billetera, tienda de beneficios y logro compartible (US32, US33) | Tarea V4; pregunta sobre canjear SkillCredits |
 | H7. Apelación | Al menos 90 % de las apelaciones se resuelve en 72 horas | Backend de Moderation & Disputes desplegado; en la app nativa, el Estudiante consulta el estado de su caso y adjunta evidencia adicional (US26) | Tarea E7 |
@@ -7304,7 +7814,7 @@ El Problem Statement (1.2.2.1) plantea que los certificados informan que una per
 
 Las medidas de éxito del Problem Statement y de las hipótesis (70 % de evaluaciones completadas, 85 % de casos resueltos en 48 horas, menos del 3 % de decisiones revertidas, renovación mensual superior al 80 %) requieren uso sostenido de la plataforma. Con 3 a 5 entrevistas por segmento, las sesiones de 4.3 solo permiten comprobar si las personas entienden y completan las tareas, y si confían en la verificación; las medidas se obtienen después con las métricas de la plataforma (US40) cuando haya usuarios. Los supuestos sobre el comportamiento de los segmentos (1.2.2.2) se contrastan con los hallazgos de las entrevistas de descubrimiento (2.2.3) y se actualizan con las sesiones de validación.
 
-**Resultados de las sesiones con las personas que validan el conocimiento.** Las tres entrevistas de 4.3.2 (un estudiante de Ingeniería de Software, una estudiante de Enfermería y un contador con experiencia en auditoría interna) permiten contrastar las hipótesis H4, H5 y H6 y sus supuestos. Como los participantes vieron la aplicación en un video, sus respuestas muestran lo que esperan de cada función y no una medición de uso, de modo que los resultados son cualitativos y ninguna medida de éxito de la Tabla 37 puede darse por alcanzada con ellos.
+**Resultados de las sesiones con las personas que validan el conocimiento.** Las tres entrevistas de 4.3.2 (un estudiante de Ingeniería de Software, una estudiante de Enfermería y un contador con experiencia en auditoría interna) permiten contrastar las hipótesis H4, H5 y H6 y sus supuestos. Como los participantes vieron la aplicación en un video, sus respuestas muestran lo que esperan de cada función y no una medición de uso, de modo que los resultados son cualitativos y ninguna medida de éxito de la Tabla 42 puede darse por alcanzada con ellos.
 
 * **H4, habilitación y moderación del Verificador:** no hubo evidencia en contra. Los tres pidieron una rúbrica específica y un espacio obligatorio para dejar un feedback que explique dónde falló el trabajo, y los tres pidieron ver el historial completo (el entregable, la rúbrica llenada y la justificación) para reevaluar un resultado o suspender a un Verificador. Los tres señalaron el mismo riesgo: que alguien apruebe trabajos mediocres solo para ganar SkillCredits rápido, y coincidieron en que ese Verificador debe ser suspendido. Esto respalda la reevaluación y la suspensión como parte del proceso, pero no permite comprobar que menos del 3 % de las decisiones se revierta.
 * **H5, asignación automática:** se confirmó parcialmente. Los tres esperan que la asignación se base en su especialidad y que el sistema respete su disponibilidad, como plantea la hipótesis. Pidieron además dos cosas que la hipótesis no incluía: un botón para rechazar un caso que no dominan sin que les bajen puntos, y apagar la disponibilidad por completo en cualquier momento. La estudiante de Enfermería propuso que el caso se reasigne si no lo abre en 15 minutos, y los tres quieren un cronómetro visible y un recordatorio unas horas antes de que venza el plazo.
@@ -7332,12 +7842,15 @@ Las medidas de éxito del Problem Statement y de las hipótesis (70 % de evaluac
 ### Recomendaciones y próximos pasos
 
 1. **Corregir los problemas de severidad 3 de 4.3.3 antes del lanzamiento:** los problemas #1 y #2 del Landing Page ya están corregidos (PR #9); quedan la recuperación de contraseña y la salida de la pantalla «Aún no eres Verificador» de la app Flutter.
-2. **Completar el rol del Verificador:** quedan siete de las catorce historias del Verificador para el Sprint 3; tres de ellas (disputas pendientes, certificados sospechosos y plazo de actividad) aún no tienen pantalla.
-3. **Publicar las aplicaciones en Google Play:** hoy se distribuyen como APK con Firebase App Distribution (4.2.2.8); la publicación en la tienda se hará cuando el docente la presente en clase.
-4. **Activar el cobro real de la suscripción:** hoy está simulado, porque RevenueCat no tiene una clave de producción (4.1.4).
-5. **Mantener estable el backend en AWS:** el backend dejó de depender de los planes gratuitos de Render (su base de datos expiró el 31 de octubre de 2026) y hoy corre en una instancia EC2 `t3.small`; antes de recibir usuarios reales conviene definir copias de seguridad de la base de datos y vigilar el costo y la disponibilidad del servidor.
-6. **Medir las hipótesis con datos reales:** usar las métricas de la plataforma para comprobar los criterios de éxito de la Tabla 37.
-7. **Ampliar la accesibilidad:** agregar tema oscuro y textos en inglés a las dos aplicaciones, como recomiendan los problemas #7 y #8 de 4.3.3, y revisar con TalkBack cada pantalla nueva antes de integrarla, también cuando su código se escriba con apoyo de asistentes de IA. Un estudio reciente sobre interfaces nativas de Android generadas con modelos de lenguaje encontró que las construidas con Jetpack Compose resultaron más accesibles que las de las otras técnicas de diseño de pantallas evaluadas, pero que aun así presentaban problemas de accesibilidad, y que pedir la accesibilidad de forma explícita en el prompt con frecuencia introducía más problemas (Rabelo et al., 2026); por eso conviene verificar la accesibilidad de la app nativa sobre la pantalla real, sin darla por resuelta con el uso de Compose.
+2. **Evaluar el rol del Verificador completo:** las pantallas de disputas pendientes, certificados sospechosos y plazo de actividad se completaron en el Sprint 3 (4.2.3) y se publicaron en la versión 1.1.0 el 4 de diciembre de 2026, y la revisión de las demostraciones finales y las notificaciones push, en las versiones 1.2.0 y 1.2.1 (4.2.3.8); falta que las pantallas nuevas pasen por la evaluación heurística de 4.3.3.
+3. **Publicar las aplicaciones en Google Play:** hoy se distribuyen como APK mediante GitHub Releases y, la del Estudiante, también con Firebase App Distribution (4.2.2.8); la publicación en la tienda se hará cuando el docente la presente en clase.
+4. **Implementar las reglas finales de negocio:** las reglas acordadas el 4 de diciembre de 2026 (1.1.1 y 2.4.1) deben quedar implementadas en el backend y en las dos aplicaciones, incluida la nueva historia US46 (reporte de una decisión), y las figuras que aún muestran el diseño anterior deben actualizarse.
+5. **Activar el cobro real de la suscripción:** hoy está simulado, porque RevenueCat no tiene una clave de producción (4.1.4). El backend ya tiene el adaptador `RevenueCatGatewayAdapter` y el webhook, por lo que falta crear la cuenta de Google Play Console, agregar el SDK de RevenueCat a la aplicación del Estudiante y configurar las claves en el servidor; el dominio no cambia.
+6. **Mantener estable el backend en AWS:** el backend dejó de depender de los planes gratuitos de Render (su base de datos expiró el 31 de octubre de 2026) y hoy corre en una instancia EC2 `t3.small`; antes de recibir usuarios reales conviene definir copias de seguridad de la base de datos y vigilar el costo y la disponibilidad del servidor.
+7. **Medir las hipótesis con datos reales:** usar las métricas de la plataforma para comprobar los criterios de éxito de la Tabla 42.
+8. **Ampliar la accesibilidad:** los textos en inglés, como idioma por defecto, y en español latinoamericano de las dos aplicaciones (problema #8 de 4.3.3) y las etiquetas para el lector de pantalla de la aplicación Flutter se implementaron en el Sprint 3 (T86 a T93); ya están publicados en la versión 1.6 de la aplicación del Estudiante y en la versión 1.1.0 de la aplicación del Verificador (4.2.3.8); queda agregar el tema oscuro (problema #7) y revisar con TalkBack cada pantalla nueva antes de integrarla, también cuando su código se escriba con apoyo de asistentes de IA. Un estudio reciente sobre interfaces nativas de Android generadas con modelos de lenguaje encontró que las construidas con Jetpack Compose resultaron más accesibles que las de las otras técnicas de diseño de pantallas evaluadas, pero que aun así presentaban problemas de accesibilidad, y que pedir la accesibilidad de forma explícita en el prompt con frecuencia introducía más problemas (Rabelo et al., 2026); por eso conviene verificar la accesibilidad de la app nativa sobre la pantalla real, sin darla por resuelta con el uso de Compose.
+9. **Contratar un plan de pago para la IA:** el backend usa la API de Gemini para interpretar la meta del Estudiante, generar las rutas y los blueprints de evaluación y calificar el miniproyecto, con reintentos y modelos de respaldo. Un plan de pago daría más cuota de uso y acceso a modelos más capaces, con lo que la evaluación preliminar sería más confiable y menos casos llegarían a un Verificador, que es lo que busca la hipótesis H3 (menos del 30 % de los intentos).
+10. **Ampliar los formatos de evidencia a otras carreras:** los Verificadores de Enfermería y Contabilidad de 4.3.2 pidieron revisar videos de procedimientos, documentos en PDF, hojas de cálculo y asientos contables. Aceptar más formatos exigiría almacenamiento de pago, un límite de tamaño por archivo y revisar la privacidad de lo que se sube; abriría la plataforma a carreras que no son de tecnología, como pidieron los participantes.
 
 ## Video About the product
 
@@ -7348,7 +7861,7 @@ El video está dirigido a quienes visitan el Landing Page y quieren conocer el m
 * **URL en YouTube (incrustado en el Landing Page):** [https://youtu.be/-XpgJySK29A](https://youtu.be/-XpgJySK29A)
 * **Duración:** 01:30
 
-**Figura 176**
+**Figura 191**
 
 *Cuadro del video About the Product*
 
@@ -7358,7 +7871,7 @@ El video está dirigido a quienes visitan el Landing Page y quieren conocer el m
 
 *Nota.* Elaboración propia.
 
-**Tabla 38**
+**Tabla 43**
 
 *Pauta planificada del video About the Product*
 
@@ -7382,7 +7895,7 @@ El video presenta al equipo Innovify a través del testimonio ante cámara de ca
 * **URL en YouTube (incrustado en el Landing Page, página Sobre nosotros):** [https://youtu.be/_XDtUMnAASU](https://youtu.be/_XDtUMnAASU)
 * **Duración:** 07:26
 
-**Figura 177**
+**Figura 192**
 
 *Cuadro del video About the Team*
 
@@ -7392,7 +7905,7 @@ El video presenta al equipo Innovify a través del testimonio ante cámara de ca
 
 *Nota.* Testimonio de Alberca Saavedra, Víctor Manuel, con su nombre y código. Elaboración propia.
 
-**Tabla 39**
+**Tabla 44**
 
 *Pauta del video About the Team*
 
@@ -7575,12 +8088,17 @@ Tabla 30. *Commits del Sprint 2 que incorporan pruebas automatizadas*<br>
 Tabla 31. *Endpoints documentados en el Sprint 2*<br>
 Tabla 32. *Commits relacionados con la documentación de los Web Services en el Sprint 2*<br>
 Tabla 33. *Parámetros de distribución de las aplicaciones móviles*<br>
-Tabla 34. *Tareas de las sesiones de validación y user flows que ejercitan*<br>
-Tabla 35. *Escala de severidad de los problemas*<br>
-Tabla 36. *Resumen de los problemas de la evaluación heurística*<br>
-Tabla 37. *Hipótesis de Lean UX, lo construido en el Sprint 2 y la tarea que las valida*<br>
-Tabla 38. *Pauta planificada del video About the Product*<br>
-Tabla 39. *Pauta del video About the Team*<br>
+Tabla 34. *Sprint Planning 3*<br>
+Tabla 35. *Leadership-and-Collaboration Matrix del Sprint 3*<br>
+Tabla 36. *Sprint Backlog 3*<br>
+Tabla 37. *Commits de desarrollo en el Sprint 3*<br>
+Tabla 38. *Commits del Sprint 3 que incorporan pruebas automatizadas*<br>
+Tabla 39. *Tareas de las sesiones de validación y user flows que ejercitan*<br>
+Tabla 40. *Escala de severidad de los problemas*<br>
+Tabla 41. *Resumen de los problemas de la evaluación heurística*<br>
+Tabla 42. *Hipótesis de Lean UX, lo construido en el Sprint 2 y la tarea que las valida*<br>
+Tabla 43. *Pauta planificada del video About the Product*<br>
+Tabla 44. *Pauta del video About the Team*<br>
 
 ---
 
@@ -7745,24 +8263,39 @@ Figura 156. *Release de la app Flutter del Verificador en GitHub Releases*<br>
 Figura 157. *App nativa del Estudiante instalada en un dispositivo físico*<br>
 Figura 158. *Landing Page publicado y verificado en el Sprint 2*<br>
 Figura 159. *Historial de commits de los repositorios durante el Sprint 2*<br>
-Figura 160. *Gráficos de contribuciones de los repositorios durante el Sprint 2*<br>
-Figura 161. *Entrevista de validación 1: Personas que quieren aprender*<br>
-Figura 162. *Entrevista de validación 2: Personas que quieren aprender*<br>
-Figura 163. *Entrevista de validación 3: Personas que quieren aprender*<br>
-Figura 164. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
-Figura 165. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
-Figura 166. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
-Figura 167. *Captura del problema #1*<br>
-Figura 168. *Captura del problema #2*<br>
-Figura 169. *Captura del problema #3*<br>
-Figura 170. *Captura del problema #4*<br>
-Figura 171. *Captura del problema #5*<br>
-Figura 172. *Captura del problema #6*<br>
-Figura 173. *Captura del problema #7*<br>
-Figura 174. *Captura del problema #8*<br>
-Figura 175. *Captura del problema #9*<br>
-Figura 176. *Cuadro del video About the Product*<br>
-Figura 177. *Cuadro del video About the Team*<br>
+Figura 160. *Gráfico de contribuciones del repositorio SkillSwap-WebServices-Java durante el Sprint 2*<br>
+Figura 161. *Gráfico de contribuciones del repositorio SkillSwap-MobileApp durante el Sprint 2*<br>
+Figura 162. *Gráfico de contribuciones del repositorio SkillSwap-MobileApp-Flutter durante el Sprint 2*<br>
+Figura 163. *Gráfico de contribuciones del repositorio SkillSwap-LandingPage durante el Sprint 2*<br>
+Figura 164. *Reunión de Sprint Planning 3*<br>
+Figura 165. *Sprint Backlog 3 en Trello*<br>
+Figura 166. *Resultado de las pruebas de la aplicación Flutter del Verificador en el Sprint 3*<br>
+Figura 167. *Pantalla de disputas pendientes del Verificador*<br>
+Figura 168. *Evidencia y resolución de una disputa en la aplicación del Verificador*<br>
+Figura 169. *Pantalla de certificados sospechosos del Verificador*<br>
+Figura 170. *Pantalla del plazo de actividad del Verificador*<br>
+Figura 171. *Identidad visual de la aplicación del Verificador*<br>
+Figura 172. *Release 1.7 de la aplicación del Estudiante en GitHub Releases*<br>
+Figura 173. *Tarjeta de descarga del Landing Page con la versión 1.7 de la aplicación del Estudiante*<br>
+Figura 174. *Release 1.2.1 de la aplicación del Verificador en GitHub Releases*<br>
+Figura 175. *Gráficos de contribuciones del repositorio de la aplicación Flutter durante el Sprint 3*<br>
+Figura 176. *Entrevista de validación 1: Personas que quieren aprender*<br>
+Figura 177. *Entrevista de validación 2: Personas que quieren aprender*<br>
+Figura 178. *Entrevista de validación 3: Personas que quieren aprender*<br>
+Figura 179. *Entrevista de validación 1: Personas que validan el conocimiento*<br>
+Figura 180. *Entrevista de validación 2: Personas que validan el conocimiento*<br>
+Figura 181. *Entrevista de validación 3: Personas que validan el conocimiento*<br>
+Figura 182. *Captura del problema #1*<br>
+Figura 183. *Captura del problema #2*<br>
+Figura 184. *Captura del problema #3*<br>
+Figura 185. *Captura del problema #4*<br>
+Figura 186. *Captura del problema #5*<br>
+Figura 187. *Captura del problema #6*<br>
+Figura 188. *Captura del problema #7*<br>
+Figura 189. *Captura del problema #8*<br>
+Figura 190. *Captura del problema #9*<br>
+Figura 191. *Cuadro del video About the Product*<br>
+Figura 192. *Cuadro del video About the Team*<br>
 
 ## Anexo A. Enlaces de Acceso a la Solución
 
@@ -7770,11 +8303,11 @@ Figura 177. *Cuadro del video About the Team*<br>
 | :--- | :--- | :--- |
 | **Landing Page — Sitio desplegado** | Sitio web estático de presentación del modelo de negocio Innovify (SkillSwap), publicado en GitHub Pages. | [https://aplicaciones-dispositivos-moviles.github.io/SkillSwap-LandingPage/](https://aplicaciones-dispositivos-moviles.github.io/SkillSwap-LandingPage/) |
 | **Landing Page — Repositorio** | Código fuente del Landing Page (HTML5, CSS3 y JavaScript). | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-LandingPage](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-LandingPage) |
-| **Android Native Application** | Aplicación móvil nativa (Kotlin / Jetpack Compose) del Estudiante. Es la app del Estudiante (versión 1.3) y se descarga como APK desde GitHub Releases; también se distribuye con Firebase App Distribution. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp) |
-| **Cross-Platform Application (Flutter)** | Aplicación móvil multiplataforma (Flutter / Dart, dirigida a Android) del Verificador. Versión 1.0.1, con sus siete pantallas integradas en `develop` y su cliente apuntando al backend en AWS desde el PR #7 (9 de noviembre de 2026); se descarga como APK desde GitHub Releases. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter) |
+| **Android Native Application** | Aplicación móvil nativa (Kotlin / Jetpack Compose) del Estudiante. Es la app del Estudiante (versión 1.7, del 4 de diciembre de 2026) y se descarga como APK desde GitHub Releases; también se distribuye con Firebase App Distribution. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp) |
+| **Cross-Platform Application (Flutter)** | Aplicación móvil multiplataforma (Flutter / Dart, dirigida a Android) del Verificador. Última versión publicada: 1.2.1 (4 de diciembre de 2026), con las pantallas del Sprint 3, la internacionalización, las notificaciones push y la revisión de las demostraciones finales. Su cliente apunta al backend en AWS desde el PR #7 (9 de noviembre de 2026) y se descarga como APK desde GitHub Releases. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter) |
 | **App nativa — Firebase App Distribution** | Enlace de invitación para instalar la versión de prueba de la app del Estudiante (versión 1.2, que consume el backend en AWS, publicada según confirmó el equipo el 11 de noviembre de 2026). | [https://appdistribution.firebase.dev/i/eb345a85ef8857fa](https://appdistribution.firebase.dev/i/eb345a85ef8857fa) |
-| **App nativa — Descarga directa (GitHub Releases)** | APK de la versión 1.3 de la app del Estudiante (`skillswap-student.apk`), enlace que usa el Landing Page. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp/releases/latest/download/skillswap-student.apk](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp/releases/latest/download/skillswap-student.apk) |
-| **App Flutter del Verificador — Descarga directa (GitHub Releases)** | APK de la versión 1.0.1 de la app del Verificador (`skillswap-verificador.apk`), enlace que usa el Landing Page. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter/releases/latest/download/skillswap-verificador.apk](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter/releases/latest/download/skillswap-verificador.apk) |
+| **App nativa — Descarga directa (GitHub Releases)** | APK de la última versión (1.7) de la app del Estudiante (`skillswap-student.apk`), enlace que usa el Landing Page. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp/releases/latest/download/skillswap-student.apk](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp/releases/latest/download/skillswap-student.apk) |
+| **App Flutter del Verificador — Descarga directa (GitHub Releases)** | APK de la última versión (1.2.1) de la app del Verificador (`skillswap-verificador.apk`), enlace que usa el Landing Page. | [https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter/releases/latest/download/skillswap-verificador.apk](https://github.com/Aplicaciones-Dispositivos-Moviles/SkillSwap-MobileApp-Flutter/releases/latest/download/skillswap-verificador.apk) |
 | **Prototipo y mock-ups (Figma)** | Archivo de diseño con el prototipo y los mock-ups de la aplicación móvil para los roles Estudiante y Verificador (Capítulo III). | [https://www.figma.com/design/KPBI1lj3uu2vLccOcJOFBG/Sin-t%C3%ADtulo?node-id=3-959](https://www.figma.com/design/KPBI1lj3uu2vLccOcJOFBG/Sin-t%C3%ADtulo?node-id=3-959) |
 | **Backend — Swagger UI** | Documentación interactiva (OpenAPI) de los Web Services RESTful (Java 21 / Spring Boot), desplegados en AWS desde el 31 de octubre de 2026. | [https://skillswap-innovify.duckdns.org/swagger-ui/index.html](https://skillswap-innovify.duckdns.org/swagger-ui/index.html) |
 | **Backend — Swagger UI (Render, Sprint 1)** | Entorno en el que se desplegó el backend durante el Sprint 1; ya no está activo. | [https://skillswap-webservices-java.onrender.com/swagger-ui/index.html](https://skillswap-webservices-java.onrender.com/swagger-ui/index.html) |
@@ -7792,7 +8325,7 @@ Figura 177. *Cuadro del video About the Team*<br>
 | **AV1** | **Nombre del archivo:** upc-pre-202620-1acc0238-4948-Innovify-expo-av1.mp4 <br> **Duración:** | |
 | **TB1** | **Nombre del archivo:** upc-pre-202620-1acc0238-4948-Innovify-expo-tb1.mp4 <br> **Duración:** | |
 | **AV2** | **Nombre del archivo:** upc-pre-202620-1acc0238-4948-Innovify-expo-av2.mp4 <br> **Duración:** No aplica. | No aplica: el docente indicó que en la entrega AV2 no se presenta video de exposición. |
-| **TB2** | **Nombre del archivo:** upc-pre-202620-1acc0238-4948-Innovify-expo-tb2.mp4 <br> **Duración:** | |
+| **TB2** | **Nombre del archivo:** upc-pre-202620-1acc0238-4948-Innovify-expo-tb2.mp4 <br> **Duración:** | [Link del video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201924127_upc_edu_pe/IQDX9AuPpFubSak70sgJ6BYNAd_DCOr2lP1Y-sy3e1Lcv5E?e=JrHWtV&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 
 <div style="page-break-after: always;"></div>
 
